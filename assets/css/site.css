@@ -264,3 +264,10 @@ h1, h2, h3, .quote, .moment, .choice, .btn, .soon { hyphens: auto; overflow-wrap
 .hero__grid > *, .follow__grid > *, .layouts__grid > *, .private__grid > *, .plans > *, .choices > *, .moments > * { min-width: 0; }
 @media (max-width: 400px) { .hero__title { font-size: 2.3rem; } h2, .final h2 { font-size: 1.75rem; } .nav__inner .brand span { font-size: .95rem; } .plan__price { font-size: 2.6rem; } }
 .plan { min-width: 0; overflow-wrap: anywhere; } .plans { grid-template-columns: minmax(0, 1fr); } @media (min-width: 720px) { .plans { grid-template-columns: repeat(2, minmax(0, 1fr)); } } .ticks li, .checks li { overflow-wrap: anywhere; }
+
+/* The app itself */
+.shots { display: grid; gap: 18px; }
+.shot img { display: block; width: 100%; height: auto; border-radius: 12px; border: 1px solid rgb(127 110 90 / .28); direction: ltr; }
+@media (min-width: 800px) { .shots { grid-template-columns: 1fr 1fr; gap: 24px; } .shot:first-child { grid-column: 1 / -1; } }
+/* A whole Mac window is too small to read on a phone: leave it out until there are iPhone pictures. */
+@media (max-width: 699px) { .devices { display: none; } }

@@ -14,8 +14,11 @@ store:
   url: ""                 # https://apps.apple.com/app/id<app_id>
   app_id: ""
 
-# Real app screenshots for the devices section; empty hides the section.
-screens: []
+# Real app screenshots (assets/img/screens/<name>-<light|dark>-<1000|2000>.webp), shown in this order; alt names a text key.
+screens:
+  - { name: speech, alt: layouts }
+  - { name: speaking-phrases, alt: follow }
+  - { name: import, alt: sources }
 
 contact:
   endpoint: https://read-my-speech-api.wwarby.com/contact

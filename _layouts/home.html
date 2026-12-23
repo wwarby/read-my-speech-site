@@ -90,7 +90,17 @@ layout: base
 
 {%- if site.screens.size > 0 %}
 <section class="devices"><div class="wrap">
-  {%- for s in site.screens %}<img src="/assets/img/screens/{{ s.file }}" width="{{ s.width }}" height="{{ s.height }}" alt="{app}" loading="lazy" class="shot shot--{{ s.kind }}">{% endfor %}
+  <header class="head"><h2>{{ t.store.devices }}</h2></header>
+  <div class="shots">
+  {%- for s in site.screens %}{%- assign path = '/assets/img/screens/' | append: s.name %}
+    <figure class="shot">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="{{ path }}-dark-1000.webp 1000w, {{ path }}-dark-2000.webp 2000w" sizes="(min-width: 800px) 1160px, 100vw">
+        <img src="{{ path }}-light-1000.webp" srcset="{{ path }}-light-1000.webp 1000w, {{ path }}-light-2000.webp 2000w" sizes="(min-width: 800px) 1160px, 100vw" width="2000" height="1286" alt="{{ t[s.alt].title }}" loading="lazy" decoding="async">
+      </picture>
+    </figure>
+  {%- endfor %}
+  </div>
 </div></section>
 {%- endif %}
 
