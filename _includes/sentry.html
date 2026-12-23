@@ -1,6 +1,6 @@
 {%- comment -%}
   Error reporting (Sentry, william-warby org, EU region): the standard include for every
-  marketing site (claude-config skills/app-telemetry). Copy it unchanged to _includes/sentry.html,
+  marketing site. Lives in _includes/sentry.html;
   set `sentry.project` and `sentry.loader_key` (the project's public DSN key) in _config.yml and
   include it once, just before </body>. Production builds only; the loader fetches the SDK only
   when an error happens.
