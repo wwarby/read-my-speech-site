@@ -91,7 +91,7 @@ layout: base
 {%- if site.screens.size > 0 %}
 <section class="devices"><div class="wrap">
   <header class="head"><h2>{{ t.store.devices }}</h2></header>
-  <div class="shots">
+  <div class="shots shots--wide">
   {%- for s in site.screens %}{%- assign path = '/assets/img/screens/' | append: s.name %}
     <figure class="shot">
       <picture>
@@ -101,6 +101,15 @@ layout: base
     </figure>
   {%- endfor %}
   </div>
+  {%- assign handhelds = "iphone,ipad" | split: "," %}
+  {%- for d in handhelds %}
+  {%- if d == "iphone" %}{% assign small = 440 %}{% assign big = 880 %}{% assign tall = 1912 %}{% assign fit = "50vw" %}{% else %}{% assign small = 800 %}{% assign big = 1600 %}{% assign tall = 2133 %}{% assign fit = "(min-width: 1000px) 280px, 50vw" %}{% endif %}
+  <div class="shots shots--{{ d }}">
+  {%- for s in site.screens_handheld %}{%- assign path = '/assets/img/screens/' | append: d | append: '-' | append: s.name %}
+    <figure class="shot"><img src="{{ path }}-{{ small }}.webp" srcset="{{ path }}-{{ small }}.webp {{ small }}w, {{ path }}-{{ big }}.webp {{ big }}w" sizes="{{ fit }}" width="{{ big }}" height="{{ tall }}" alt="{{ t[s.alt].title }}" loading="lazy" decoding="async"></figure>
+  {%- endfor %}
+  </div>
+  {%- endfor %}
 </div></section>
 {%- endif %}
 

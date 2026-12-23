@@ -268,6 +268,11 @@ h1, h2, h3, .quote, .moment, .choice, .btn, .soon { hyphens: auto; overflow-wrap
 /* The app itself */
 .shots { display: grid; gap: 18px; }
 .shot img { display: block; width: 100%; height: auto; border-radius: 12px; border: 1px solid rgb(127 110 90 / .28); direction: ltr; }
-@media (min-width: 800px) { .shots { grid-template-columns: 1fr 1fr; gap: 24px; } .shot:first-child { grid-column: 1 / -1; } }
-/* A whole Mac window is too small to read on a phone: leave it out until there are iPhone pictures. */
-@media (max-width: 699px) { .devices { display: none; } }
+@media (min-width: 800px) { .shots--wide { grid-template-columns: 1fr 1fr; gap: 24px; } .shots--wide .shot:first-child { grid-column: 1 / -1; } }
+/* Each kind of device sees its own screenshots. */
+.shots--iphone, .shots--ipad { display: none; grid-template-columns: 1fr 1fr; gap: 12px; align-items: start; }
+.shots--iphone .shot img { border-radius: 13% / 6%; }
+.shots--ipad .shot img { border-radius: 4% / 3%; }
+@media (max-width: 699px) { .shots--wide { display: none; } .shots--iphone { display: grid; } }
+@media (min-width: 700px) and (max-width: 1099px), (min-width: 700px) and (pointer: coarse) { .shots--wide { display: none; } .shots--ipad { display: grid; gap: 20px; } }
+@media (min-width: 1000px) { .shots--ipad { grid-template-columns: repeat(4, 1fr); } }

@@ -20,6 +20,13 @@ screens:
   - { name: speaking-phrases, alt: follow }
   - { name: import, alt: sources }
 
+# iPhone and iPad screenshots (assets/img/screens/<iphone|ipad>-<name>-<width>.webp): phones and tablets see these instead.
+screens_handheld:
+  - { name: follow, alt: follow }
+  - { name: cards, alt: layouts }
+  - { name: speech, alt: layouts }
+  - { name: import, alt: sources }
+
 contact:
   endpoint: https://read-my-speech-api.wwarby.com/contact
   turnstile_site_key: 0x4AAAAAAG-X1x0GYSY12x-x
