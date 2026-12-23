@@ -124,23 +124,36 @@ class Stage {
   }
 }
 
-const stages = Object.fromEntries([...document.querySelectorAll("[data-stage]")].map((el) => [el.dataset.stage, new Stage(el)]));
+// The hero plays at once; the others are built when they come near, so loading the page stays light.
+const stages = {};
+function start(el) {
+  const role = el.dataset.stage;
+  const stage = (stages[role] ??= new Stage(el));
+  // A moment holds until another is chosen; reading off screen never resumes it by itself.
+  if (role === "follow" && !stage.held) {
+    const play = stage.play.bind(stage);
+    stage.play = () => { if (stage.mode === "read" || stage.mode === "noise") play(); };
+    stage.held = true;
+  }
+  return stage;
+}
+const near = new IntersectionObserver((entries) => {
+  for (const entry of entries) if (entry.isIntersecting) { near.unobserve(entry.target); start(entry.target); }
+}, { rootMargin: "400px" });
+for (const el of document.querySelectorAll("[data-stage]")) el.dataset.stage === "hero" ? start(el) : near.observe(el);
+const stageNamed = (role) => start(document.querySelector(`[data-stage="${role}"]`));
 
-// A moment holds until another is chosen; reading off screen never resumes it by itself.
-const follow = stages.follow;
-const play = follow.play.bind(follow);
-follow.play = () => { if (follow.mode === "read" || follow.mode === "noise") play(); };
 for (const button of document.querySelectorAll("[data-moment]")) {
   button.addEventListener("click", () => {
     for (const other of document.querySelectorAll("[data-moment]")) other.setAttribute("aria-pressed", other === button);
-    follow.act(button.dataset.moment);
+    stageNamed("follow").act(button.dataset.moment);
     document.querySelector("[data-caption]").textContent = button.querySelector("span").textContent;
   });
 }
 for (const button of document.querySelectorAll("[data-layout-choice]")) {
   button.addEventListener("click", () => {
     for (const other of document.querySelectorAll("[data-layout-choice]")) other.setAttribute("aria-pressed", other === button);
-    const stage = stages.layouts;
+    const stage = stageNamed("layouts");
     stage.el.dataset.layout = button.dataset.layoutChoice;
     stage.scroll.style.transition = "none";
     stage.render();
@@ -148,7 +161,8 @@ for (const button of document.querySelectorAll("[data-layout-choice]")) {
   });
 }
 document.querySelector("[data-size]")?.addEventListener("input", (event) => {
-  stages.layouts.el.style.setProperty("--size", event.target.value / 100);
-  stages.layouts.render();
+  const stage = stageNamed("layouts");
+  stage.el.style.setProperty("--size", event.target.value / 100);
+  stage.render();
 });
 document.fonts?.ready.then(() => Object.values(stages).forEach((s) => s.render()));
