@@ -242,7 +242,7 @@ privacy:
     - Si envies un missatge des de l’app o des d’aquest lloc web, rebem el que escrius, el teu nom i la teva adreça de correu si els dones, qualsevol imatge o fitxer que adjuntis i, des de l’app, la seva versió, el model del dispositiu, el sistema operatiu i l’idioma; des del lloc web, el navegador i el país. El missatge s’entrega a la nostra bústia a través de Cloudflare i Resend. El guardem mentre ens calgui per ajudar-te, i l’esborrem si ho demanes.
   - h: Aquest lloc web
     p:
-    - El lloc està allotjat a GitHub Pages, que registra les adreces IP dels visitants per seguretat. El formulari de contacte fa servir Cloudflare Turnstile per evitar el correu brossa. Si alguna cosa d’una pàgina falla, un informe d’error va a Sentry sense dades personals.
+    - El lloc està allotjat a GitHub Pages, que registra les adreces IP dels visitants per seguretat. El formulari de contacte fa servir Cloudflare Turnstile per evitar el correu brossa. Si alguna cosa d’una pàgina falla, un informe d’error va al nostre propi servidor sense dades personals.
     - 'Comptem les visites amb les nostres estadístiques sense galetes a Cloudflare: quines pàgines es llegeixen, de quin lloc i país, i en quina mida de pantalla. No es guarda res al teu dispositiu i res no t’identifica. No posem galetes.'
     - Si tries un idioma del menú, el navegador el recorda al teu dispositiu.
   - h: Els teus drets

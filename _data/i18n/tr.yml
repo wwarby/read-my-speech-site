@@ -241,7 +241,7 @@ privacy:
     - Uygulamadan ya da bu web sitesinden bir mesaj gönderirseniz, yazdığınızı, verirseniz adınızı ve e-posta adresinizi, eklediğiniz fotoğraf ya da dosyaları alırız. Uygulamadan ayrıca sürümünü, cihaz modelinizi, işletim sistemini ve dilini; web sitesinden ise tarayıcınızı ve ülkenizi alırız. Mesaj, Cloudflare ve Resend aracılığıyla posta kutumuza iletilir. Size yardımcı olmak için gerektiği sürece saklarız ve istenince sileriz.
   - h: Bu web sitesi
     p:
-    - Site GitHub Pages üzerinde barındırılır; GitHub, güvenlik için ziyaretçilerin IP adreslerini kaydeder. İletişim formu, spam'i engellemek için Cloudflare Turnstile kullanır. Bir sayfada bir şey bozulursa, kişisel veri içermeyen bir hata raporu Sentry'ye gönderilir.
+    - Site GitHub Pages üzerinde barındırılır; GitHub, güvenlik için ziyaretçilerin IP adreslerini kaydeder. İletişim formu, spam'i engellemek için Cloudflare Turnstile kullanır. Bir sayfada bir şey bozulursa, kişisel veri içermeyen bir hata raporu kendi sunucumuza gönderilir.
     - 'Ziyaretleri, Cloudflare üzerinde kendi çerez kullanmayan istatistiklerimizle sayarız: hangi sayfaların okunduğu, hangi siteden ve ülkeden gelindiği ve ekran boyutu. Cihazınızda hiçbir şey saklanmaz ve sizi tanımlayan bir bilgi yoktur. Hiçbir çerez kullanmayız.'
     - Menüden bir dil seçerseniz, tarayıcınız bunu cihazınızda hatırlar.
   - h: Haklarınız

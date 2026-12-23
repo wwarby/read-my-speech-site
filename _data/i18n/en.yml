@@ -254,7 +254,7 @@ privacy:
         - "If you send a message from the app or this website, we receive what you write, your name and email address if you give them, any pictures or files you attach, and, from the app, its version, your device model, operating system and language; from the website, your browser and country. The message is delivered to our mailbox through Cloudflare and Resend. We keep it for as long as we need it to help you, and delete it on request."
     - h: This website
       p:
-        - "The site is hosted on GitHub Pages, which logs visitors’ IP addresses for security. The contact form uses Cloudflare Turnstile to keep out spam. If something on a page breaks, an error report goes to Sentry without personal data."
+        - "The site is hosted on GitHub Pages, which logs visitors’ IP addresses for security. The contact form uses Cloudflare Turnstile to keep out spam. If something on a page breaks, an error report goes to our own server without personal data."
         - "We count visits with our own cookie-free statistics on Cloudflare: which pages are read, from which site and country, and on what size of screen. Nothing is stored on your device and nothing identifies you. We set no cookies."
         - "If you pick a language from the menu, your browser remembers it on your device."
     - h: Your rights

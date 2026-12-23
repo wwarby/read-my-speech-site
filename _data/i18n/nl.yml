@@ -242,7 +242,7 @@ privacy:
     - Als je een bericht stuurt vanuit de app of deze website, ontvangen wij wat je schrijft, je naam en e-mailadres als je die opgeeft, eventuele foto's of bestanden die je bijvoegt, en, vanuit de app, de versie, het apparaatmodel, het besturingssysteem en de taal; vanaf de website je browser en land. Het bericht wordt via Cloudflare en Resend in onze mailbox afgeleverd. We bewaren het zolang we het nodig hebben om je te helpen, en verwijderen het op verzoek.
   - h: Deze website
     p:
-    - De site wordt gehost op GitHub Pages, dat om veiligheidsredenen IP-adressen van bezoekers logt. Het contactformulier gebruikt Cloudflare Turnstile om spam tegen te houden. Als er iets op een pagina misgaat, gaat een foutrapport naar Sentry zonder persoonsgegevens.
+    - De site wordt gehost op GitHub Pages, dat om veiligheidsredenen IP-adressen van bezoekers logt. Het contactformulier gebruikt Cloudflare Turnstile om spam tegen te houden. Als er iets op een pagina misgaat, gaat een foutrapport naar onze eigen server zonder persoonsgegevens.
     - 'We tellen bezoeken met onze eigen cookievrije statistieken op Cloudflare: welke pagina''s worden gelezen, vanaf welke site en in welk land, en op welk schermformaat. Er wordt niets op je apparaat opgeslagen en niets identificeert je. We plaatsen geen cookies.'
     - Als je een taal kiest in het menu, onthoudt je browser die op je apparaat.
   - h: Je rechten

@@ -241,7 +241,7 @@ privacy:
     - Ak pošlete správu z aplikácie alebo z tejto webovej stránky, dostaneme to, čo napíšete, vaše meno a e-mailovú adresu, ak ich uvediete, prípadné fotografie alebo súbory, ktoré priložíte, a z aplikácie aj jej verziu, model vášho zariadenia, operačný systém a jazyk; z webovej stránky váš prehliadač a krajinu. Správa sa k nám dostane cez Cloudflare a Resend. Uchovávame ju tak dlho, ako ju potrebujeme na pomoc, a na žiadosť ju vymažeme.
   - h: Táto webová stránka
     p:
-    - Stránka je hostovaná na GitHub Pages, ktoré z bezpečnostných dôvodov zaznamenáva IP adresy návštevníkov. Kontaktný formulár používa Cloudflare Turnstile na odfiltrovanie spamu. Ak sa niečo na stránke pokazí, správa o chybe ide na Sentry bez osobných údajov.
+    - Stránka je hostovaná na GitHub Pages, ktoré z bezpečnostných dôvodov zaznamenáva IP adresy návštevníkov. Kontaktný formulár používa Cloudflare Turnstile na odfiltrovanie spamu. Ak sa niečo na stránke pokazí, správa o chybe ide na náš vlastný server bez osobných údajov.
     - 'Návštevy počítame vlastnou štatistikou bez cookies na Cloudflare: ktoré stránky sa čítajú, z akej stránky a krajiny a na akej veľkej obrazovke. Nič sa neukladá vo vašom zariadení a nič vás neidentifikuje. Nenastavujeme žiadne cookies.'
     - Ak vyberiete jazyk z ponuky, váš prehliadač si ho zapamätá vo vašom zariadení.
   - h: Vaše práva

@@ -242,7 +242,7 @@ privacy:
     - Jos lähetät viestin sovelluksesta tai tältä verkkosivustolta, saamme kirjoittamasi viestin, nimesi ja sähköpostiosoitteesi, jos annat ne, mahdolliset liitetyt kuvat tai tiedostot sekä sovelluksesta sen version, laitemallin, käyttöjärjestelmän ja kielen; verkkosivustolta selaimesi ja maasi. Viesti toimitetaan postilaatikkoomme Cloudflaren ja Resendin kautta. Säilytämme sitä niin kauan kuin tarvitsemme sitä auttaaksemme sinua, ja poistamme pyynnöstä.
   - h: Tämä verkkosivusto
     p:
-    - Sivusto on GitHub Pagesissa, joka kirjaa kävijöiden IP-osoitteet turvallisuussyistä. Yhteydenottolomake käyttää Cloudflare Turnstilea roskapostin estämiseen. Jos jokin sivulla hajoaa, virheraportti menee Sentryyn ilman henkilötietoja.
+    - Sivusto on GitHub Pagesissa, joka kirjaa kävijöiden IP-osoitteet turvallisuussyistä. Yhteydenottolomake käyttää Cloudflare Turnstilea roskapostin estämiseen. Jos jokin sivulla hajoaa, virheraportti menee omaan palvelimeemme ilman henkilötietoja.
     - 'Laskemme käynnit omalla evästeettömällä tilastoinnillamme Cloudflaressa: mitä sivuja luetaan, mistä sivustolta ja maasta, ja millä näytön koolla. Mitään ei tallenneta laitteellesi, eikä mikään tunnista sinua. Emme aseta evästeitä.'
     - Jos valitset kielen valikosta, selaimesi muistaa sen laitteellasi.
   - h: Oikeutesi

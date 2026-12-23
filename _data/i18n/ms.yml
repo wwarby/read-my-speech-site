@@ -242,7 +242,7 @@ privacy:
     - Jika anda menghantar mesej daripada aplikasi atau laman web ini, kami menerima apa yang anda tulis, nama dan e-mel anda jika anda memberikannya, sebarang gambar atau fail yang dilampirkan, dan, daripada aplikasi, versinya, model peranti, sistem operasi dan bahasa; daripada laman web, pelayar dan negara anda. Mesej dihantar ke peti mel kami melalui Cloudflare dan Resend. Kami menyimpannya selagi diperlukan untuk membantu anda, dan memadamnya apabila diminta.
   - h: Laman web ini
     p:
-    - Laman web ini dihoskan di GitHub Pages, yang merekodkan alamat IP pelawat demi keselamatan. Borang hubungi menggunakan Cloudflare Turnstile untuk menapis spam. Jika sesuatu pada halaman rosak, laporan ralat dihantar ke Sentry tanpa data peribadi.
+    - Laman web ini dihoskan di GitHub Pages, yang merekodkan alamat IP pelawat demi keselamatan. Borang hubungi menggunakan Cloudflare Turnstile untuk menapis spam. Jika sesuatu pada halaman rosak, laporan ralat dihantar ke pelayan kami sendiri tanpa data peribadi.
     - 'Kami mengira lawatan dengan statistik kami sendiri pada Cloudflare yang tidak menggunakan kuki: halaman yang dibaca, dari laman web dan negara mana, dan saiz skrin. Tiada apa-apa disimpan pada peranti anda dan tiada apa-apa yang mengenal pasti anda. Kami tidak menetapkan sebarang kuki.'
     - Jika anda memilih bahasa daripada menu, pelayar anda akan mengingatnya pada peranti anda.
   - h: Hak anda

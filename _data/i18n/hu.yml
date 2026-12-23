@@ -242,7 +242,7 @@ privacy:
     - Ha üzenetet küld az alkalmazásból vagy ebből a weboldalból, megkapjuk, amit írt, a nevét és e-mail-címét, ha megadja őket, a csatolt képeket vagy fájlokat, és az alkalmazásból az annak verzióját, a készülék típusát, az operációs rendszert és a nyelvet; a weboldalról a böngészőjét és az országát. Az üzenet a Cloudflare és a Resend közreműködésével jut el a postafiókunkba. Addig őrizzük, amíg szükségünk van rá, hogy segíthessünk, és kérésére töröljük.
   - h: Ez a weboldal
     p:
-    - Az oldal a GitHub Pages szolgáltatáson fut, amely biztonsági okokból naplózza a látogatók IP-címeit. A kapcsolatfelvételi űrlap a Cloudflare Turnstile segítségével szűri ki a spamet. Ha valami hibásan működik az oldalon, a hibajelentés személyes adatok nélkül a Sentryhez kerül.
+    - Az oldal a GitHub Pages szolgáltatáson fut, amely biztonsági okokból naplózza a látogatók IP-címeit. A kapcsolatfelvételi űrlap a Cloudflare Turnstile segítségével szűri ki a spamet. Ha valami hibásan működik az oldalon, a hibajelentés személyes adatok nélkül a saját szerverünkre kerül.
     - 'A látogatásokat saját, sütik nélküli statisztikánkkal számoljuk a Cloudflare-en: mely oldalakat olvassák, melyik oldalról és országból, milyen méretű képernyőn. Semmi nem tárolódik az eszközén, és semmi nem azonosítja Önt. Nem állítunk be sütiket.'
     - Ha nyelvet választ a menüből, a böngészője ezt az eszközén megjegyzi.
   - h: Az Ön jogai

@@ -242,7 +242,7 @@ privacy:
     - Jika Anda mengirim pesan dari aplikasi atau situs ini, kami menerima apa yang Anda tulis, nama dan alamat email jika Anda memberikannya, gambar atau berkas yang Anda lampirkan, serta, dari aplikasi, versinya, model perangkat, sistem operasi, dan bahasa; dari situs, peramban dan negara Anda. Pesan dikirim ke kotak surat kami melalui Cloudflare dan Resend. Kami menyimpannya selama masih diperlukan untuk membantu Anda, dan menghapusnya atas permintaan.
   - h: Situs ini
     p:
-    - Situs ini di-hosting di GitHub Pages, yang mencatat alamat IP pengunjung demi keamanan. Formulir kontak memakai Cloudflare Turnstile untuk mencegah spam. Jika ada yang rusak di halaman, laporan kesalahan dikirim ke Sentry tanpa data pribadi.
+    - Situs ini di-hosting di GitHub Pages, yang mencatat alamat IP pengunjung demi keamanan. Formulir kontak memakai Cloudflare Turnstile untuk mencegah spam. Jika ada yang rusak di halaman, laporan kesalahan dikirim ke server kami sendiri tanpa data pribadi.
     - 'Kami menghitung kunjungan dengan statistik kami sendiri di Cloudflare tanpa cookie: halaman yang dibaca, dari situs dan negara mana, serta ukuran layar. Tidak ada yang disimpan di perangkat Anda dan tidak ada yang mengidentifikasi Anda. Kami tidak memasang cookie.'
     - Jika Anda memilih bahasa dari menu, peramban Anda akan mengingatnya di perangkat Anda.
   - h: Hak Anda

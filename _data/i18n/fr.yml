@@ -243,7 +243,7 @@ privacy:
     - Si vous envoyez un message depuis l’application ou ce site, nous recevons ce que vous écrivez, votre nom et votre adresse e-mail si vous les indiquez, les photos ou fichiers joints et, depuis l’application, sa version, le modèle de votre appareil, son système d’exploitation et sa langue ; depuis le site, votre navigateur et votre pays. Le message est livré à notre boîte aux lettres via Cloudflare et Resend. Nous le conservons aussi longtemps que nécessaire pour vous aider, et le supprimons sur demande.
   - h: Ce site
     p:
-    - Le site est hébergé par GitHub Pages, qui enregistre les adresses IP des visiteurs pour des raisons de sécurité. Le formulaire de contact utilise Cloudflare Turnstile pour éviter le spam. Si quelque chose casse sur une page, un rapport d’erreur sans donnée personnelle est envoyé à Sentry.
+    - Le site est hébergé par GitHub Pages, qui enregistre les adresses IP des visiteurs pour des raisons de sécurité. Le formulaire de contact utilise Cloudflare Turnstile pour éviter le spam. Si quelque chose casse sur une page, un rapport d’erreur sans donnée personnelle est envoyé à notre propre serveur.
     - 'Nous comptons les visites avec nos propres statistiques sans cookies, sur Cloudflare : quelles pages sont lues, depuis quel site et quel pays, et sur quelle taille d’écran. Rien n’est stocké sur votre appareil et rien ne vous identifie. Nous ne déposons aucun cookie.'
     - Si vous choisissez une langue dans le menu, votre navigateur la mémorise sur votre appareil.
   - h: Vos droits

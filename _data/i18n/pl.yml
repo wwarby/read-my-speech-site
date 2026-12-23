@@ -242,7 +242,7 @@ privacy:
     - Jeśli wyślesz wiadomość z aplikacji lub tej strony, otrzymujemy to, co napiszesz, Twoje imię i adres e-mail, jeśli je podasz, wszelkie załączone zdjęcia lub pliki, a z aplikacji także jej wersję, model urządzenia, system operacyjny i język; ze strony internetowej przeglądarkę i kraj. Wiadomość trafia do naszej skrzynki przez Cloudflare i Resend. Przechowujemy ją tak długo, jak potrzebujemy, by Ci pomóc, i usuwamy na żądanie.
   - h: Ta strona
     p:
-    - Strona jest hostowana na GitHub Pages, który ze względów bezpieczeństwa zapisuje adresy IP odwiedzających. Formularz kontaktowy używa Cloudflare Turnstile, aby powstrzymać spam. Jeśli coś na stronie się zepsuje, raport o błędzie trafia do Sentry bez danych osobowych.
+    - Strona jest hostowana na GitHub Pages, który ze względów bezpieczeństwa zapisuje adresy IP odwiedzających. Formularz kontaktowy używa Cloudflare Turnstile, aby powstrzymać spam. Jeśli coś na stronie się zepsuje, raport o błędzie trafia do naszego własnego serwera bez danych osobowych.
     - 'Odwiedziny liczymy we własnej statystyce bez plików cookie, na Cloudflare: które strony są czytane, z jakiego serwisu i kraju oraz na jakim rozmiarze ekranu. Na urządzeniu niczego nie zapisujemy i nic nie pozwala Cię zidentyfikować. Nie ustawiamy plików cookie.'
     - Jeśli wybierzesz język z menu, przeglądarka zapamięta go na Twoim urządzeniu.
   - h: Twoje prawa

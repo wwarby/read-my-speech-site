@@ -242,7 +242,7 @@ privacy:
     - Ako pošaljete poruku iz aplikacije ili s ove web-stranice, primamo ono što napišete, vaše ime i e-adresu ako ih navedete, sve slike ili datoteke koje priložite te, iz aplikacije, njezinu verziju, model uređaja, operacijski sustav i jezik; s web-stranice vaš preglednik i državu. Poruka nam stiže u poštansko sanduče preko Cloudflarea i Resenda. Čuvamo je onoliko dugo koliko nam je potrebno da vam pomognemo i brišemo je na zahtjev.
   - h: Ova web-stranica
     p:
-    - Stranica je smještena na GitHub Pages, koji iz sigurnosnih razloga bilježi IP adrese posjetitelja. Obrazac za kontakt koristi Cloudflare Turnstile da zadrži neželjenu poštu. Ako se nešto na stranici pokvari, izvješće o pogrešci odlazi u Sentry bez osobnih podataka.
+    - Stranica je smještena na GitHub Pages, koji iz sigurnosnih razloga bilježi IP adrese posjetitelja. Obrazac za kontakt koristi Cloudflare Turnstile da zadrži neželjenu poštu. Ako se nešto na stranici pokvari, izvješće o pogrešci odlazi na naš vlastiti poslužitelj bez osobnih podataka.
     - 'Posjete brojimo vlastitom statistikom bez kolačića na Cloudflareu: koje se stranice čitaju, s koje stranice i iz koje države te na kojoj veličini zaslona. Ništa se ne pohranjuje na vašem uređaju i ništa vas ne identificira. Ne postavljamo kolačiće.'
     - Ako odaberete jezik iz izbornika, vaš ga preglednik pamti na vašem uređaju.
   - h: Vaša prava

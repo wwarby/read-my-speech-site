@@ -242,7 +242,7 @@ privacy:
     - Se enviar uma mensagem a partir da aplicação ou deste site, recebemos o que escreve, o seu nome e endereço de email se os indicar, quaisquer imagens ou ficheiros anexados e, a partir da aplicação, a versão, o modelo do dispositivo, o sistema operativo e o idioma; a partir do site, o navegador e o país. A mensagem chega à nossa caixa de correio através da Cloudflare e da Resend. Guardamo-la enquanto for necessária para o ajudar, e apagamo-la a pedido.
   - h: Este site
     p:
-    - O site está alojado no GitHub Pages, que regista os endereços IP dos visitantes por motivos de segurança. O formulário de contacto usa o Cloudflare Turnstile para afastar spam. Se algo numa página falhar, um relatório de erro é enviado para o Sentry, sem dados pessoais.
+    - O site está alojado no GitHub Pages, que regista os endereços IP dos visitantes por motivos de segurança. O formulário de contacto usa o Cloudflare Turnstile para afastar spam. Se algo numa página falhar, um relatório de erro é enviado para o nosso próprio servidor, sem dados pessoais.
     - 'Contamos as visitas com as nossas próprias estatísticas, sem cookies, na Cloudflare: que páginas são lidas, de que site e país, e em que tamanho de ecrã. Nada é guardado no seu dispositivo e nada o identifica. Não usamos cookies.'
     - Se escolher um idioma no menu, o seu navegador guarda-o no dispositivo.
   - h: Os seus direitos

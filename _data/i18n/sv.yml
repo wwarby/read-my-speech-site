@@ -242,7 +242,7 @@ privacy:
     - Om du skickar ett meddelande från appen eller den här webbplatsen tar vi emot det du skriver, ditt namn och din e-postadress om du anger dem, eventuella bilder eller filer du bifogar, och från appen dess version, enhetsmodell, operativsystem och språk; från webbplatsen din webbläsare och ditt land. Meddelandet levereras till vår brevlåda via Cloudflare och Resend. Vi sparar det så länge vi behöver det för att hjälpa dig, och raderar det på begäran.
   - h: Den här webbplatsen
     p:
-    - Webbplatsen är värd på GitHub Pages, som loggar besökares IP-adresser av säkerhetsskäl. Kontaktformuläret använder Cloudflare Turnstile för att hålla borta skräppost. Om något på en sida går sönder skickas en felrapport till Sentry utan personuppgifter.
+    - Webbplatsen är värd på GitHub Pages, som loggar besökares IP-adresser av säkerhetsskäl. Kontaktformuläret använder Cloudflare Turnstile för att hålla borta skräppost. Om något på en sida går sönder skickas en felrapport till vår egen server utan personuppgifter.
     - 'Vi räknar besök med vår egen cookiefria statistik på Cloudflare: vilka sidor som läses, från vilken webbplats och vilket land, och på vilken skärmstorlek. Ingenting lagras på din enhet och inget identifierar dig. Vi använder inga cookies.'
     - Om du väljer ett språk i menyn kommer din webbläsare ihåg det på din enhet.
   - h: Dina rättigheter

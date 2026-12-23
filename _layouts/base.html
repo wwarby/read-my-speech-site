@@ -7,6 +7,7 @@ layout: null
 <html lang="{{ lang.hreflang }}" dir="{{ lang.dir }}">
 <head>
   <meta charset="utf-8">
+  <script>window.usageErrors=[];addEventListener('error',function(e){usageErrors.push(e)},true);addEventListener('unhandledrejection',function(e){usageErrors.push(e)})</script>
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>{{ page_title }}</title>
   <meta name="description" content="{{ page_desc }}">
@@ -72,8 +73,7 @@ layout: null
       <p class="footer__legal">{{ t.footer.copyright | replace: ph_year, year }}<br>{{ t.footer.trademark }}</p>
     </div>
   </footer>
-  {%- include sentry.html %}
-  <script defer src="https://i.wwarby.com/s.js" data-site="read-my-speech-site"></script>
+  <script defer src="https://i.wwarby.com/s.js" data-site="read-my-speech-site" data-errors data-version="{{ site.time | date: '%Y%m%d' }}"></script>
   <script src="/assets/js/site.js?v={{ site.time | date: '%s' }}" defer></script>
   {%- if page.key == 'home' %}
   <script type="application/json" id="demo">{"speech": {{ t.demo.speech | jsonify }}, "adlib": {{ t.demo.adlib | jsonify }}, "listening": {{ t.demo.mic_listening | jsonify }}, "pace": {{ t.demo.mic_pace | jsonify }}, "waiting": {{ t.demo.mic_waiting | jsonify }}, "off": {{ t.demo.mic_off | jsonify }}}</script>

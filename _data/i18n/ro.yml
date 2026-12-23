@@ -242,7 +242,7 @@ privacy:
     - Dacă trimiteți un mesaj din aplicație sau de pe acest site, primim ce scrieți, numele și adresa de e-mail, dacă le dați, orice fotografii sau fișiere atașate și, din aplicație, versiunea acesteia, modelul dispozitivului, sistemul de operare și limba; de pe site, browserul și țara. Mesajul ajunge în căsuța noastră de e-mail prin Cloudflare și Resend. Îl păstrăm atât cât avem nevoie ca să vă ajutăm și îl ștergem la cerere.
   - h: Acest site
     p:
-    - Site-ul este găzduit de GitHub Pages, care înregistrează adresele IP ale vizitatorilor din motive de securitate. Formularul de contact folosește Cloudflare Turnstile pentru a ține departe spamul. Dacă ceva nu funcționează pe o pagină, un raport de eroare ajunge la Sentry fără date personale.
+    - Site-ul este găzduit de GitHub Pages, care înregistrează adresele IP ale vizitatorilor din motive de securitate. Formularul de contact folosește Cloudflare Turnstile pentru a ține departe spamul. Dacă ceva nu funcționează pe o pagină, un raport de eroare ajunge la serviciul nostru propriu fără date personale.
     - 'Numărăm vizitele cu propria noastră statistică fără cookie-uri, pe Cloudflare: ce pagini sunt citite, de pe ce site și din ce țară și pe ce dimensiune de ecran. Nimic nu este stocat pe dispozitivul dumneavoastră și nimic nu vă identifică. Nu setăm cookie-uri.'
     - Dacă alegeți o limbă din meniu, browserul dumneavoastră o reține pe dispozitiv.
   - h: Drepturile dumneavoastră

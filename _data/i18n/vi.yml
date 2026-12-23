@@ -243,7 +243,7 @@ privacy:
     - Nếu bạn gửi tin nhắn từ ứng dụng hoặc trang web này, chúng tôi nhận được những gì bạn viết, tên và email nếu bạn cung cấp, ảnh hoặc tệp đính kèm. Từ ứng dụng, chúng tôi nhận phiên bản, mẫu thiết bị, hệ điều hành và ngôn ngữ; từ trang web, trình duyệt và quốc gia. Tin nhắn được chuyển tới hộp thư của chúng tôi qua Cloudflare và Resend. Chúng tôi giữ nó chừng nào còn cần để giúp bạn, và xóa khi bạn yêu cầu.
   - h: Trang web này
     p:
-    - Trang được lưu trên GitHub Pages, nơi ghi lại địa chỉ IP của khách truy cập vì lý do bảo mật. Biểu mẫu liên hệ dùng Cloudflare Turnstile để chặn thư rác. Nếu có lỗi trên trang, báo cáo lỗi được gửi tới Sentry mà không có dữ liệu cá nhân.
+    - Trang được lưu trên GitHub Pages, nơi ghi lại địa chỉ IP của khách truy cập vì lý do bảo mật. Biểu mẫu liên hệ dùng Cloudflare Turnstile để chặn thư rác. Nếu có lỗi trên trang, báo cáo lỗi được gửi tới máy chủ riêng của chúng tôi mà không có dữ liệu cá nhân.
     - 'Chúng tôi đếm lượt truy cập bằng thống kê riêng không dùng cookie trên Cloudflare: trang nào được đọc, từ trang web và quốc gia nào, và kích thước màn hình. Không có gì được lưu trên thiết bị của bạn và không có gì nhận diện bạn. Chúng tôi không đặt cookie.'
     - Nếu bạn chọn ngôn ngữ từ menu, trình duyệt sẽ ghi nhớ trên thiết bị của bạn.
   - h: Quyền của bạn
