@@ -26,6 +26,7 @@ hero:
   lede: '{app} hört zu, während du deine Rede hältst, und hält die Worte im Takt mit deiner Stimme. Schau auf, wann immer du magst. Wenn du wieder hinschaust, ist deine Stelle hell markiert.'
   note: Kostenlos testen. Eine Zahlung von {price} schaltet alles frei. Kein Abo.
   see: Sieh, wie es einer Stimme folgt
+  languages: Die App folgt Reden auf Englisch, Französisch, Deutsch, Spanisch, Italienisch, Portugiesisch, Japanisch, Koreanisch, Mandarin und Hindi.
 demo:
   label: Eine Vorführung der Sprechansicht
   titles:
@@ -167,7 +168,7 @@ faq:
   - q: Brauche ich Internet?
     a: 'Nur zum Vorbereiten: Dein Gerät muss die Sprache der Spracherkennung von Apple womöglich einmal herunterladen. Danach funktioniert es ganz ohne Empfang, was im Gemeindesaal praktisch ist.'
   - q: Welche Sprachen kann es verfolgen?
-    a: Die App erkennt, in welcher Sprache deine Rede ist, und bietet die an, die sie auf deinem Gerät verfolgen kann. Du kannst sie auf der Seite der Rede ändern und vor dem Tag kostenlos ausprobieren.
+    a: Die App folgt Reden auf Englisch, Französisch, Deutsch, Spanisch, Italienisch, Portugiesisch, Japanisch, Koreanisch, Mandarin und Hindi. Die App erkennt, in welcher Sprache deine Rede ist, und bietet die an, die sie auf deinem Gerät verfolgen kann. Du kannst sie auf der Seite der Rede ändern und vor dem Tag kostenlos ausprobieren.
   - q: Was, wenn der Raum laut ist?
     a: Halte das Telefon nah, oder steck dir ein kleines Mikrofon an die Kleidung. Wenn es dich nicht hört, laufen die Worte in deinem üblichen Tempo weiter, bis es dich hört.
   - q: Ist es ein Abo?

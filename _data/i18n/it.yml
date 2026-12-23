@@ -26,6 +26,7 @@ hero:
   lede: '{app} ti ascolta mentre tieni il discorso e tiene le parole in sintonia con la tua voce. Alza lo sguardo quando vuoi. Quando torni a guardare, il tuo punto è illuminato.'
   note: Provalo gratis. Un pagamento unico di {price} sblocca tutto. Nessun abbonamento.
   see: Guarda come segue una voce
+  languages: Segue i discorsi in inglese, francese, tedesco, spagnolo, italiano, portoghese, giapponese, coreano, cinese mandarino e hindi.
 demo:
   label: Una dimostrazione della schermata del discorso
   titles:
@@ -166,7 +167,7 @@ faq:
   - q: Serve internet?
     a: 'Solo per prepararsi: il tuo dispositivo potrebbe dover scaricare una volta la lingua vocale di Apple. Dopo funziona senza segnale, utile nelle sale comunali dove non c’è campo.'
   - q: Quali lingue può seguire?
-    a: L’app capisce in quale lingua è il tuo discorso e propone quelle che sa seguire sul tuo dispositivo. Puoi cambiarla nella pagina del discorso e verificarla con una prova gratuita prima del giorno.
+    a: Segue i discorsi in inglese, francese, tedesco, spagnolo, italiano, portoghese, giapponese, coreano, cinese mandarino e hindi. L’app capisce in quale lingua è il tuo discorso e propone quelle che sa seguire sul tuo dispositivo. Puoi cambiarla nella pagina del discorso e verificarla con una prova gratuita prima del giorno.
   - q: E se la sala è rumorosa?
     a: Tieni il telefono vicino, o aggancia un piccolo microfono ai vestiti. Se non ti sente, le parole vanno avanti alla tua velocità abituale finché non ti sente.
   - q: È un abbonamento?

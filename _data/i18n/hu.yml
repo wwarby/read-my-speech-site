@@ -26,6 +26,7 @@ hero:
   lede: A {app} végighallgatja a beszédét, és a szavakat a hangjához igazítja. Nyugodtan felnézhet, amikor csak akar. Ha visszanéz, a helye ki van világítva.
   note: Ingyen kipróbálható. Egyszeri {price} vásárlással minden funkció feloldható. Előfizetés nincs.
   see: Nézze meg, ahogy követi a hangot
+  languages: Az angol, francia, német, spanyol, olasz, portugál, japán, koreai, mandarin kínai és hindi nyelvű beszédeket követi.
 demo:
   label: A beszélő képernyő bemutatója
   titles:
@@ -166,7 +167,7 @@ faq:
   - q: Kell internet?
     a: 'Csak a felkészüléshez: a készülék egyszer letöltheti az Apple beszédnyelvét. Utána jel nélkül is működik, ami jól jön a falusi művelődési házakban.'
   - q: Milyen nyelveket tud követni?
-    a: Az alkalmazás felismeri, milyen nyelven van a beszéde, és felajánlja azokat, amelyeket a készülékén követni tud. A beszéd oldalán módosíthatja, és a nagy nap előtt ingyen kipróbálhatja.
+    a: Az angol, francia, német, spanyol, olasz, portugál, japán, koreai, mandarin kínai és hindi nyelvű beszédeket követi. Az alkalmazás felismeri, milyen nyelven van a beszéde, és felajánlja azokat, amelyeket a készülékén követni tud. A beszéd oldalán módosíthatja, és a nagy nap előtt ingyen kipróbálhatja.
   - q: Mi van, ha zajos a terem?
     a: Tartsa közel a telefont, vagy tűzzön a ruhájára egy kis mikrofont. Ha nem hallja Önt, a szavak a megszokott tempóban haladnak tovább, amíg meg nem hallja.
   - q: Ez előfizetés?

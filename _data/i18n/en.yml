@@ -31,6 +31,7 @@ store:
   devices: For iPhone, iPad and Mac
 
 hero:
+  languages: "It follows speeches in English, French, German, Spanish, Italian, Portuguese, Japanese, Korean, Mandarin Chinese and Hindi."
   title: "Stand up, start talking, <em>never lose your place.</em>"
   lede: "{app} listens while you give your speech and keeps the words in step with your voice. Look up whenever you like. When you look back, your place is lit."
   note: "Free to try. One payment of {price} unlocks it all. No subscription."
@@ -173,7 +174,7 @@ faq:
     - q: Do I need the internet?
       a: "Only to get ready: your device may need to download Apple’s speech language once. After that, it works with no signal, which is handy in village halls."
     - q: Which languages can it follow?
-      a: "The app works out which language your speech is in and offers the ones it can follow on your device. You can change it on the speech’s page, and check it with a free try before the day."
+      a: "It follows speeches in English, French, German, Spanish, Italian, Portuguese, Japanese, Korean, Mandarin Chinese and Hindi. The app works out which language your speech is in and offers the ones it can follow on your device. You can change it on the speech’s page, and check it with a free try before the day."
     - q: What if the room is noisy?
       a: "Keep the phone close, or clip a small microphone to your clothes. If it can’t hear you, the words move on at your usual pace until it can."
     - q: Is it a subscription?

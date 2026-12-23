@@ -26,6 +26,7 @@ hero:
   lede: '{app} mendengar semasa anda berucap dan memastikan perkataan seiring dengan suara anda. Pandang ke atas bila-bila masa. Apabila anda menoleh semula, tempat anda akan menyala.'
   note: Percubaan percuma. Bayar sekali {price} untuk membuka semuanya. Tiada langganan.
   see: Lihat ia mengikut suara
+  languages: Ia mengikuti ucapan dalam bahasa Inggeris, Perancis, Jerman, Sepanyol, Itali, Portugis, Jepun, Korea, Mandarin dan Hindi.
 demo:
   label: Contoh skrin ucapan
   titles:
@@ -166,7 +167,7 @@ faq:
   - q: Adakah saya perlukan internet?
     a: 'Hanya untuk bersedia: peranti anda mungkin perlu memuat turun bahasa pengecaman pertuturan Apple sekali sahaja. Selepas itu, ia berfungsi tanpa isyarat, sangat berguna di dewan kampung.'
   - q: Bahasa apa yang boleh diikutinya?
-    a: Aplikasi ini mengenal pasti bahasa ucapan anda dan menawarkan bahasa yang boleh diikutinya pada peranti anda. Anda boleh menukarnya di halaman ucapan, dan menyemaknya dengan percubaan percuma sebelum hari itu.
+    a: Ia mengikuti ucapan dalam bahasa Inggeris, Perancis, Jerman, Sepanyol, Itali, Portugis, Jepun, Korea, Mandarin dan Hindi. Aplikasi ini mengenal pasti bahasa ucapan anda dan menawarkan bahasa yang boleh diikutinya pada peranti anda. Anda boleh menukarnya di halaman ucapan, dan menyemaknya dengan percubaan percuma sebelum hari itu.
   - q: Bagaimana jika biliknya bising?
     a: Dekatkan telefon, atau kepitkan mikrofon kecil pada pakaian anda. Jika ia tidak dapat mendengar anda, perkataan akan terus bergerak pada kelajuan biasa anda sehingga ia dapat mendengar.
   - q: Adakah ini langganan?

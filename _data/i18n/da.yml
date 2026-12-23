@@ -26,6 +26,7 @@ hero:
   lede: '{app} lytter, mens du holder din tale, og holder ordene i takt med din stemme. Kig op, når du vil. Når du kigger tilbage, er din plads oplyst.'
   note: Gratis at prøve. Én betaling på {price} låser alt op. Intet abonnement.
   see: Se den følge en stemme
+  languages: Den følger taler på engelsk, fransk, tysk, spansk, italiensk, portugisisk, japansk, koreansk, mandarin og hindi.
 demo:
   label: En demonstration af talevisningen
   titles:
@@ -166,7 +167,7 @@ faq:
   - q: Skal jeg have internet?
     a: 'Kun for at blive klar: din enhed skal måske hente Apples talesprog én gang. Derefter virker det uden signal, hvilket er praktisk i forsamlingshuse.'
   - q: Hvilke sprog kan den følge?
-    a: Appen finder ud af, hvilket sprog din tale er på, og tilbyder de sprog, den kan følge på din enhed. Du kan ændre det på talens side og tjekke det med en gratis prøve før dagen.
+    a: Den følger taler på engelsk, fransk, tysk, spansk, italiensk, portugisisk, japansk, koreansk, mandarin og hindi. Appen finder ud af, hvilket sprog din tale er på, og tilbyder de sprog, den kan følge på din enhed. Du kan ændre det på talens side og tjekke det med en gratis prøve før dagen.
   - q: Hvad hvis lokalet er støjende?
     a: Hold telefonen tæt på, eller klip en lille mikrofon fast på tøjet. Hvis den ikke kan høre dig, fortsætter ordene i dit sædvanlige tempo, indtil den kan.
   - q: Er det et abonnement?

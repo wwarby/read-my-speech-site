@@ -26,6 +26,7 @@ hero:
   lede: '{app} luistert terwijl je je speech houdt en houdt de woorden in de pas met je stem. Kijk gerust even op. Als je terugkijkt, staat je plek verlicht.'
   note: Gratis uit te proberen. Eén betaling van {price} ontgrendelt alles. Geen abonnement.
   see: Zie hoe het je stem volgt
+  languages: De app volgt toespraken in het Engels, Frans, Duits, Spaans, Italiaans, Portugees, Japans, Koreaans, Mandarijn en Hindi.
 demo:
   label: Een demonstratie van het sprekersscherm
   titles:
@@ -166,7 +167,7 @@ faq:
   - q: Heb ik internet nodig?
     a: 'Alleen om je voor te bereiden: je apparaat moet misschien eenmalig Apples spraaktaal downloaden. Daarna werkt het zonder signaal, wat handig is in dorpshuizen.'
   - q: Welke talen kan het volgen?
-    a: De app bepaalt in welke taal je speech is en biedt de talen aan die hij op je apparaat kan volgen. Je kunt de taal wijzigen op de pagina van de speech en controleren met een gratis proefrun vóór de dag zelf.
+    a: De app volgt toespraken in het Engels, Frans, Duits, Spaans, Italiaans, Portugees, Japans, Koreaans, Mandarijn en Hindi. De app bepaalt in welke taal je speech is en biedt de talen aan die hij op je apparaat kan volgen. Je kunt de taal wijzigen op de pagina van de speech en controleren met een gratis proefrun vóór de dag zelf.
   - q: Wat als de zaal lawaaierig is?
     a: Houd de telefoon dicht bij je, of speld een kleine microfoon op je kleding. Als het je niet kan horen, lopen de woorden door in je gewone tempo tot het je wel hoort.
   - q: Is het een abonnement?

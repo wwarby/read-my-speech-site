@@ -26,6 +26,7 @@ hero:
   lede: '{app} kuuntelee, kun pidät puheesi, ja pitää sanat äänesi tahdissa. Katso ylös niin usein kuin haluat. Kun katsot takaisin, paikkasi on valaistu.'
   note: Kokeile ilmaiseksi. Yksi maksu {price} avaa kaiken. Ei tilausta.
   see: Katso, miten se seuraa ääntä
+  languages: Se seuraa puheita englanniksi, ranskaksi, saksaksi, espanjaksi, italiaksi, portugaliksi, japaniksi, koreaksi, mandariinikiinaksi ja hindiksi.
 demo:
   label: Esimerkki puhenäkymästä
   titles:
@@ -166,7 +167,7 @@ faq:
   - q: Tarvitsenko internetiä?
     a: 'Vain valmistautuessa: laitteesi saattaa tarvita Applen puhekielen latauksen kerran. Sen jälkeen se toimii ilman signaalia, mikä on kätevää kyläsalissa.'
   - q: Mitä kieliä se osaa seurata?
-    a: Sovellus selvittää, millä kielellä puheesi on, ja tarjoaa kielet, joita se osaa seurata laitteellasi. Voit vaihtaa kielen puheen sivulla ja tarkistaa sen ilmaisella kokeilulla ennen päivää.
+    a: Se seuraa puheita englanniksi, ranskaksi, saksaksi, espanjaksi, italiaksi, portugaliksi, japaniksi, koreaksi, mandariinikiinaksi ja hindiksi. Sovellus selvittää, millä kielellä puheesi on, ja tarjoaa kielet, joita se osaa seurata laitteellasi. Voit vaihtaa kielen puheen sivulla ja tarkistaa sen ilmaisella kokeilulla ennen päivää.
   - q: Entä jos huone on meluisa?
     a: Pidä puhelin lähellä tai kiinnitä pieni mikrofoni vaatteeseesi. Jos se ei kuule sinua, sanat etenevät tavallisella tahdillasi, kunnes se kuulee.
   - q: Onko tämä tilaus?

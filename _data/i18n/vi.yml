@@ -26,6 +26,7 @@ hero:
   lede: '{app} lắng nghe khi bạn đọc bài phát biểu và giữ chữ đi cùng giọng nói của bạn. Ngước lên bất cứ lúc nào. Khi bạn nhìn lại, chỗ đang đọc sẽ được làm sáng.'
   note: Dùng thử miễn phí. Thanh toán một lần {price} để mở khóa toàn bộ. Không đăng ký.
   see: Xem chữ chạy theo giọng nói
+  languages: Ứng dụng theo được bài phát biểu bằng tiếng Anh, Pháp, Đức, Tây Ban Nha, Ý, Bồ Đào Nha, Nhật, Hàn, Quan Thoại và Hindi.
 demo:
   label: Minh họa màn hình khi đang nói
   titles:
@@ -167,7 +168,7 @@ faq:
   - q: Tôi có cần Internet không?
     a: 'Chỉ để chuẩn bị: thiết bị của bạn có thể cần tải ngôn ngữ nhận dạng giọng nói của Apple một lần. Sau đó, nó hoạt động không cần sóng, rất tiện ở hội trường làng.'
   - q: Nó có thể theo những ngôn ngữ nào?
-    a: Ứng dụng tự nhận ra bài phát biểu của bạn bằng ngôn ngữ nào và đề xuất các ngôn ngữ nó có thể theo trên thiết bị. Bạn có thể đổi trên trang của bài phát biểu, và kiểm tra bằng bản dùng thử miễn phí trước ngày diễn.
+    a: Ứng dụng theo được bài phát biểu bằng tiếng Anh, Pháp, Đức, Tây Ban Nha, Ý, Bồ Đào Nha, Nhật, Hàn, Quan Thoại và Hindi. Ứng dụng tự nhận ra bài phát biểu của bạn bằng ngôn ngữ nào và đề xuất các ngôn ngữ nó có thể theo trên thiết bị. Bạn có thể đổi trên trang của bài phát biểu, và kiểm tra bằng bản dùng thử miễn phí trước ngày diễn.
   - q: Nếu phòng ồn thì sao?
     a: Giữ điện thoại gần, hoặc kẹp một micrô nhỏ vào áo. Nếu không nghe được bạn, chữ sẽ chạy tiếp theo nhịp thường ngày cho đến khi nghe được.
   - q: Đây có phải là đăng ký không?

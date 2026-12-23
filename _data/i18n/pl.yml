@@ -26,6 +26,7 @@ hero:
   lede: '{app} słucha, gdy wygłaszasz mowę, i trzyma słowa w rytmie Twojego głosu. Patrz na publiczność, kiedy chcesz. Gdy spojrzysz z powrotem w tekst, miejsce będzie podświetlone.'
   note: Wypróbuj za darmo. Jedna płatność {price} odblokowuje wszystko. Bez subskrypcji.
   see: Zobacz, jak podąża za głosem
+  languages: Śledzi przemówienia po angielsku, francusku, niemiecku, hiszpańsku, włosku, portugalsku, japońsku, koreańsku, po mandaryńsku i w hindi.
 demo:
   label: Pokaz ekranu wygłaszania mowy
   titles:
@@ -166,7 +167,7 @@ faq:
   - q: Czy potrzebuję internetu?
     a: 'Tylko na przygotowanie: urządzenie może raz pobrać język rozpoznawania mowy Apple. Potem działa bez zasięgu, co przydaje się w salach bez połączenia.'
   - q: Jakie języki potrafi śledzić?
-    a: Aplikacja rozpoznaje, w jakim języku jest mowa, i proponuje te, które potrafi śledzić na urządzeniu. Język zmienisz na stronie mowy i sprawdzisz go bezpłatnym testem przed dniem wystąpienia.
+    a: Śledzi przemówienia po angielsku, francusku, niemiecku, hiszpańsku, włosku, portugalsku, japońsku, koreańsku, po mandaryńsku i w hindi. Aplikacja rozpoznaje, w jakim języku jest mowa, i proponuje te, które potrafi śledzić na urządzeniu. Język zmienisz na stronie mowy i sprawdzisz go bezpłatnym testem przed dniem wystąpienia.
   - q: Co, jeśli w sali jest głośno?
     a: Trzymaj telefon blisko albo przypnij do ubrania mały mikrofon. Jeśli aplikacja nie słyszy, słowa przesuwają się dalej w zwykłym tempie, dopóki nie usłyszy.
   - q: Czy to subskrypcja?

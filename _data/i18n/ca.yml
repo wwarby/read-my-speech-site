@@ -26,6 +26,7 @@ hero:
   lede: '{app} escolta mentre dones el teu discurs i manté les paraules al ritme de la teva veu. Mira cap a la gent quan vulguis. Quan tornis al text, el teu lloc és il·luminat.'
   note: Prova’l gratis. Un pagament de {price} ho desbloqueja tot. Sense subscripció.
   see: Mira’l seguir una veu
+  languages: Segueix discursos en anglès, francès, alemany, castellà, italià, portuguès, japonès, coreà, xinès mandarí i hindi.
 demo:
   label: Demostració de la pantalla de parlar
   titles:
@@ -166,7 +167,7 @@ faq:
   - q: Necessito internet?
     a: 'Només per preparar-ho: el teu dispositiu pot necessitar descarregar una vegada l’idioma de veu d’Apple. Després funciona sense senyal, cosa útil a les sales de poble.'
   - q: Quins idiomes pot seguir?
-    a: L’app detecta en quin idioma és el teu discurs i ofereix els que pot seguir al teu dispositiu. Pots canviar-lo a la pàgina del discurs i provar-ho gratis abans del dia.
+    a: Segueix discursos en anglès, francès, alemany, castellà, italià, portuguès, japonès, coreà, xinès mandarí i hindi. L’app detecta en quin idioma és el teu discurs i ofereix els que pot seguir al teu dispositiu. Pots canviar-lo a la pàgina del discurs i provar-ho gratis abans del dia.
   - q: Què passa si la sala és sorollosa?
     a: Mantén el telèfon a prop o fixa un micròfon petit a la roba. Si no et pot sentir, les paraules avancen al teu ritme habitual fins que pugui.
   - q: És una subscripció?
