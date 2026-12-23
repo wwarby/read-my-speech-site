@@ -1,0 +1,277 @@
+meta:
+  locale: tr_TR
+  title: '{app}: sesinizi izleyen teleprompter'
+  description: Düğün konuşması, nutuk ya da veda konuşması için sesinizle birlikte kayan teleprompter. iPhone, iPad ve Mac'te. Tek ödeme, abonelik yok.
+  og_title: Ayağa kalkın, konuşmaya başlayın, yerinizi asla kaybetmeyin
+  og_description: Konuşmanız telefonunuzda, sesinizle birlikte hareket ediyor. Sağdıçlar, düğün sahiplerinin anne babası, veda konuşmaları, emeklilik ve iş sunumları için.
+  og_image_alt: Okunan kelimenin aydınlandığı, telefondaki bir konuşma
+  privacy_description: '{app} ve bu web sitesinin bilgilerinizle ne yaptığı. Kısaca: konuşmanız ve sesiniz cihazınızda kalır.'
+  terms_description: '{app} ve bu web sitesini kullanma koşulları.'
+  support_description: '{app} ile ilgili yardım, sık sorulan sorular ve bize ulaşmak için bir form.'
+nav:
+  skip: İçeriğe geç
+  home: '{app} ana sayfası'
+  how: Nasıl çalışır
+  layouts: Görünümler
+  pricing: Fiyat
+  faq: Sorular
+  support: Destek
+  language: Dil
+store:
+  soon: Yakında App Store'da
+  download: App Store'dan indirin
+  devices: iPhone, iPad ve Mac için
+hero:
+  title: Ayağa kalkın, konuşmaya başlayın, <em>yerinizi asla kaybetmeyin.</em>
+  lede: '{app} konuşmanızı yaparken dinler ve kelimeleri sesinizle uyumlu tutar. İstediğiniz zaman yukarı bakın. Tekrar baktığınızda yeriniz aydınlanmış olur.'
+  note: Denemek ücretsiz. {price} tutarındaki tek ödemeyle hepsi açılır. Abonelik yok.
+  see: Bir sesi nasıl takip ettiğini görün
+demo:
+  label: Konuşma ekranının bir gösterimi
+  titles:
+  - Sağdıç konuşması
+  - Emeklilik veda konuşması
+  - Yıldönümü kadeh kaldırma
+  speech:
+  - Değerli misafirler,
+  - beni tanımayanlarınız için,
+  - adım Can,
+  - ve Emre'nin en yakın arkadaşı olma
+  - ayrıcalığını yirmi iki yıldır
+  - taşıyorum.
+  - ''
+  - Emre'yle ilk kez tanıştığımızda
+  - ilk okul gününde karşılaştık.
+  - Üç beden fazla büyük
+  - bir kazak giymişti,
+  - ve bana tüm özgüveniyle
+  - astronot olacağını söyledi.
+  - ''
+  - Astronot olmadı.
+  - Ama tanıdığım en sadık dost,
+  - bir insanın isteyebileceği en iyi dost.
+  - ''
+  - Bu yüzden lütfen ayağa kalkın
+  - ve kadehlerinizi kaldırın.
+  - Emre ve Elif'e!
+  adlib: “…ve dürüst olmak gerekirse, o kazağı görmeliydiniz.”
+  mic_listening: Hâlâ dinliyor
+  mic_pace: Temponuzu koruyor
+  mic_waiting: Sizi bekliyor
+  mic_off: Sizi dinliyor
+follow:
+  kicker: Sizi takip eder
+  title: Kelimeler siz hareket ettiğinizde hareket eder
+  intro: 'Kaydırma hızı ayarlamanız, kumanda ya da notlarınızı tutan biri gerekmez. Deneyin: her gerçek konuşmada aynı anlar yaşanır.'
+  read: Yüksek sesle okuyun
+  read_text: Söylediğiniz kelime aydınlanır ve bir sonraki satır, nasıl konuşursanız konuşun, sizin hızınızda size doğru gelir.
+  pause: Bir kahkaha için durun
+  pause_text: Bir kahkaha, bir yudum su, boğazdaki bir düğüm. Devam edene kadar kelimeler tam olduğu yerde kalır.
+  adlib: Metnin dışına çıkın
+  adlib_text: Yazılı olmayan bir şey söyleyin. Kelimeler yerinde durur ve konuşmanıza döndüğünüzde sizi yeniden bulur.
+  noise: Salon gürültülü olur
+  noise_text: Alkışın arasında sizi duyamazsa kelimeler olağan hızınızda ilerler, sizi tekrar duyduğunda da yerine oturur.
+  note: Kelimelere dokunur ya da kaydırırsanız, sizi tekrar duyana kadar kendi kendilerine hareket etmezler. Klavye ya da slayt kumandası da çalışır.
+layouts:
+  kicker: Kendi biçiminizde okuyun
+  title: Aynı kelimeleri görmenin dört yolu
+  intro: Bir bakışta yerinizi bulabileceğiniz görünümü seçin. Bakarken metnin boyutunu değiştirebilirsiniz.
+  phrases: İfadeler
+  phrases_text: Her nefes için bir satır
+  thought: Tek bir düşünce
+  thought_text: Yalnızca şu anda söylediğiniz
+  cards: Kartlar
+  cards_text: Kendisi döner, her seferinde bir fikir
+  page: Tam sayfa
+  page_text: Normal paragraflar
+  size: Metin boyutu
+sources:
+  kicker: Konuşmanızı ekleyin
+  title: Şu an nerede olursa olsun
+  intro: Uygulama konuşmanızın nerede olduğunu günlük dille sorar ve doğru aracı açar.
+  copied: Kopyaladım
+  copied_text: Notlardan, bir mesajdan ya da başka bir yerden yapıştırın.
+  file: Bir dosyada
+  file_text: Word, PDF, PowerPoint konuşma notları, web sayfaları, e-kitaplar ve daha fazlası.
+  email: E-posta veya mesajda
+  email_text: İhtiyacınız olan iki ya da üç dokunuşu gösterir.
+  paper: Kağıt üzerinde
+  paper_text: Sayfaları iPhone ya da iPad kameranızla tarayın ve sonucu kontrol edin.
+  photo: Bir fotoğrafta
+  photo_text: Sayfaların fotoğraflarını sırayla seçin.
+  write: Henüz yazılmadı
+  write_text: Hemen orada yazın ya da dikte edin.
+occasions:
+  kicker: Önemli tek bir konuşma
+  title: Yalnızca bir kez yaşanan güne özel
+  intro: '{app} kullanan çoğu kişi konuşmacı değil. Tek bir konuşmaları var ve iyi geçmesini istiyorlar.'
+  items:
+  - name: Sağdıç ve nedime
+    line: Aranızda beni tanımayanlar olduğunu biliyorum…
+  - name: Düğün sahiplerinin anne babası
+    line: Sizi doğduğunuz günden beri…
+  - name: Veda konuşması
+    line: Hepimize kısa tutmamızı söylerdi.
+  - name: Emeklilik
+    line: Otuz yıl, ve yalnızca bir bozuk yazıcı.
+  - name: Ödüller
+    line: Burada durmayı hiç beklemiyordum.
+  - name: Konuşmalar ve vaazlar
+    line: On sekiz ay önce basit bir soru sorduk.
+private:
+  kicker: Sizin
+  title: Kelimeleriniz telefonunuzdan asla çıkmaz
+  text: Dinleme cihazınızda, Apple'ın konuşma tanıma özelliğiyle yapılır. Hesap yok, konuşmanızın ya da sesinizin yüklenmesi yok, dilinizi hazır hale getirdikten sonra da çevrimdışı çalışır.
+  one: Hesap yok
+  two: Reklam yok
+  three: Çevrimdışı çalışır
+check:
+  title: Ayağa kalkmadan önce hızlı bir kontrol
+  items:
+  - name: Mikrofon
+    line: Sizi duyabiliyor.
+  - name: Konuşmanız
+    line: Burada kayıtlı, internet gerekmez.
+  - name: Pil
+    line: Sizi sonuna kadar götürmeye yeter.
+  - name: Sizin için bir şey
+    line: Sessiz Mod ve Rahatsız Etmeyin'i açın.
+  text: Siz konuşurken ekran açık kalır.
+pricing:
+  kicker: Fiyat
+  title: Tek bir konuşma için bir kez ödeyin
+  free_name: Ücretsiz
+  free_price: Ücretsiz
+  free_points:
+  - Dilediğiniz kadar konuşma ekleyin, içe aktarın ve düzenleyin
+  - Dört görünümün tamamı
+  - Her konuşmanın ilk {words} kelimesinde sesinizi takip eder
+  full_name: Hepsi
+  full_price: '{price}'
+  full_once: bir kez
+  full_points:
+  - Son kelimesine kadar sesinizi takip eder
+  - iPhone, iPad ve Mac, tek satın alma ile
+  - Aile Paylaşımı ile ailenizle paylaşılır
+  - Abonelik yok, asla
+  note: Fiyatlar ülkeye göre değişir; App Store sizin ülkenizdeki fiyatı gösterir.
+faq:
+  title: Sorular
+  items:
+  - q: Bu bir teleprompter mı?
+    a: 'Evet, kaydırma hızı ayarlamanız ya da kumanda gerektirmeyen bir teleprompter. Tek bir kişinin konuşması için tasarlandı: sağdıç ya da nedime konuşması, kadeh kaldırma, veda konuşması, vaaz ya da iş yerinde bir sunum. Kartlar yerine kendi kelimeleriniz var ve yeriniz aydınlanıyor.'
+  - q: Gerçekten sesimi takip ediyor mu?
+    a: Evet. Cihazınızda dinler ve söylediklerinizi metninizle eşleştirir; böylece sizin hızınızda ilerler, duraklarınızda bekler ve bir doğaçlamadan sonra sizi yeniden bulur.
+  - q: İnternete ihtiyacım var mı?
+    a: 'Yalnızca hazırlanmak için: cihazınızın Apple''ın konuşma dilini bir kez indirmesi gerekebilir. Bundan sonra sinyal olmadan çalışır, bu da salonlarda işe yarar.'
+  - q: Hangi dilleri takip edebilir?
+    a: Uygulama konuşmanızın hangi dilde olduğunu anlar ve cihazınızda takip edebildiği dilleri önerir. Bunu konuşmanın sayfasından değiştirebilir, gün gelmeden ücretsiz bir denemeyle kontrol edebilirsiniz.
+  - q: Salon gürültülüyse ne olur?
+    a: Telefonu yakın tutun ya da kıyafetinize küçük bir mikrofon takın. Sizi duyamazsa kelimeler, duyana kadar olağan hızınızda ilerler.
+  - q: Bu bir abonelik mi?
+    a: Hayır. Denemek ücretsiz, {price} tutarındaki tek bir ödeme tüm cihazlarınızdaki her konuşmanın tamamını açar.
+  - q: Konuşmam nereye gidiyor?
+    a: Hiçbir yere. Konuşmalarınız ve sesiniz cihazınızda kalır. Dışarı çıkan tek şey, isterseniz göndereceğiniz bir destek mesajıdır.
+  - q: Video ya da sunum için kullanabilir miyim?
+    a: Bir odada konuşmak için tasarlandı. Video kaydetmez ve altyazı yapmaz. PowerPoint konuşma notlarınızı bununla okuyabilirsiniz.
+final:
+  title: Gidin ve konuşun
+  text: Mutfak masasında prova yapın, sonra yerinizi kaybetmeyeceğinizi bilerek ayağa kalkın.
+footer:
+  more_by: William Warby'nin diğer uygulamaları
+  privacy: Gizlilik
+  terms: Koşullar
+  support: Destek
+  copyright: © {year} {developer}
+  trademark: iPhone, iPad, Mac ve App Store, Apple Inc. şirketinin ticari markalarıdır.
+support:
+  title: Destek
+  intro: Bir şey çalışmıyor ya da uygulamanın bir şey yapmasını mı istersiniz? Bize anlatın. Her mesajı bir kişi okur.
+  questions: Sık sorulan sorular
+  form_title: Mesaj gönderin
+  kind: Konu
+  kind_question: Soru
+  kind_bug: Sorun
+  kind_idea: Fikir
+  name: Adınız
+  email: E-posta adresiniz
+  message: Mesaj
+  message_hint: Ne oldu ve ne bekliyordunuz?
+  files: Fotoğraflar ya da dosyalar
+  files_add: Dosya ekleyin
+  files_hint: 'En fazla 5 dosya, toplam 10 MB: fotoğraf, video, PDF ya da zip.'
+  remove: Kaldır
+  send: Gönder
+  sending: Gönderiliyor…
+  privacy_note: Gönderdiklerinizi yalnızca size yanıt vermek için kullanırız.
+  sent_title: Mesaj gönderildi
+  sent_text: Teşekkürler. E-postayla yanıt vereceğiz.
+  again: Bir mesaj daha gönderin
+  err_required: Lütfen adınızı, e-posta adresinizi ve mesajınızı yazın.
+  err_email: Bu e-posta adresi doğru görünmüyor.
+  err_big: 'Dosyalar çok büyük: en fazla 5 dosya ve 10 MB.'
+  err_type: Bu tür dosya gönderilemez.
+  err_captcha: İnsan olduğunuzu doğrulayamadık. Lütfen tekrar deneyin.
+  err_rate: Şu an çok fazla mesaj geldi. Lütfen bir dakika bekleyin.
+  err_failed: Gönderilemedi. Lütfen tekrar deneyin.
+  err_offline: Gönderilemedi. Bağlantınızı kontrol edip tekrar deneyin.
+notfound:
+  title: Sayfa bulunamadı
+  body: Bu sayfa konudan uzaklaşmış.
+  home: Başa dön
+privacy:
+  title: Gizlilik
+  updated: 'Son güncelleme: {date}'
+  lede: Konuşmanız ve sesiniz cihazınızda kalır. Hesap yok, reklam yok. Ayrıntılar aşağıda.
+  sections:
+  - h: Biz kimiz
+    p:
+    - '{app}, Birleşik Krallık''ta bağımsız bir geliştirici olan {developer} tarafından yapılır. Burada anlatılan küçük miktardaki bilginin veri sorumlusudur. İletişime geçmek için destek sayfasındaki formu kullanın.'
+  - h: Uygulama
+    p:
+    - Konuşmalarınız cihazınızda saklanır. Sesinizi takip etmek için uygulama mikrofonunuzu ve Apple'ın cihaz üzerindeki konuşma tanımasını kullanır. Söylediklerinizi bize göndermez, saklamayız da. Cihazınızın bir konuşma dili gerekiyorsa, bunu Apple'dan indirir.
+    - Kamera yalnızca sayfaları taramayı seçerseniz, fotoğraflar ise yalnızca onları seçerseniz kullanılır. Taramalar ve fotoğraflar cihazınızda okunur.
+    - Satın almalar Apple tarafından yönetilir. Ödeme bilgilerinizi asla görmeyiz.
+  - h: Deneme sürümleri
+    p:
+    - TestFlight ile yüklenen deneme sürümleri, uygulamayı geliştirmek için sesinizi ve metnin nasıl hareket ettiğini kaydedebilir. Bir kayıttan sonra, göndermeyi ya da silmeyi siz seçersiniz. App Store sürümleri hiçbir zaman kayıt yapmaz.
+  - h: Destek mesajları
+    p:
+    - Uygulamadan ya da bu web sitesinden bir mesaj gönderirseniz, yazdığınızı, verirseniz adınızı ve e-posta adresinizi, eklediğiniz fotoğraf ya da dosyaları alırız. Uygulamadan ayrıca sürümünü, cihaz modelinizi, işletim sistemini ve dilini; web sitesinden ise tarayıcınızı ve ülkenizi alırız. Mesaj, Cloudflare ve Resend aracılığıyla posta kutumuza iletilir. Size yardımcı olmak için gerektiği sürece saklarız ve istenince sileriz.
+  - h: Bu web sitesi
+    p:
+    - Site GitHub Pages üzerinde barındırılır; GitHub, güvenlik için ziyaretçilerin IP adreslerini kaydeder. İletişim formu, spam'i engellemek için Cloudflare Turnstile kullanır. Bir sayfada bir şey bozulursa, kişisel veri içermeyen bir hata raporu Sentry'ye gönderilir.
+    - 'Ziyaretleri, Cloudflare üzerinde kendi çerez kullanmayan istatistiklerimizle sayarız: hangi sayfaların okunduğu, hangi siteden ve ülkeden gelindiği ve ekran boyutu. Cihazınızda hiçbir şey saklanmaz ve sizi tanımlayan bir bilgi yoktur. Hiçbir çerez kullanmayız.'
+    - Menüden bir dil seçerseniz, tarayıcınız bunu cihazınızda hatırlar.
+  - h: Haklarınız
+    p:
+    - Birleşik Krallık ve AB veri koruma hukukuna göre, hakkınızdaki bilgilerin bir kopyasını isteyebilir, bunların düzeltilmesini ya da silinmesini isteyebilir ya da kullanımına itiraz edebilirsiniz. Size yanıt vermek, siteyi işletmek ve güvende tutmak için meşru menfaatimize dayanırız. Birleşik Krallık'ta Information Commissioner's Office'e ya da yerel makamınıza şikâyette bulunabilirsiniz.
+  - h: Değişiklikler
+    p:
+    - Bu değişirse, bu sayfayı ve yukarıdaki tarihi güncelleyeceğiz.
+  optout: Ziyaretlerimi sayma
+  optout_done: Ziyaretleriniz artık sayılmıyor.
+terms:
+  title: Kullanım koşulları
+  updated: 'Son güncelleme: {date}'
+  lede: '{app} ve bu web sitesini kullanmak için sade koşullar.'
+  sections:
+  - h: Uygulama
+    p:
+    - '{app}, Apple''ın Standart Son Kullanıcı Lisans Sözleşmesi kapsamında size lisanslanır; bu sözleşme bu koşullarla birlikte geçerlidir. Tek bir satın alma, Apple hesabınıza bağlı Apple cihazlarınızdaki her konuşma için sesi takip etmeyi açar; Aile Paylaşımı ile ailenizinkini de.'
+  - h: Kullanım
+    p:
+    - Sesi takip etme; cihazınıza, dilinize, mikrofonunuza ve odaya bağlıdır. Yerini kaybedebilir. Gün gelmeden kendi konuşmanızla prova yapın, tarama ya da içe aktarmadan sonra metni kontrol edin ve önemli her şeyin basılı bir kopyasını saklayın.
+    - Söylediklerinizden ve eklediğiniz metni kullanma hakkına sahip olmanızdan siz sorumlusunuz.
+  - h: Satın almalar ve iadeler
+    p:
+    - Ödeme ve iadeler, App Store koşulları uyarınca Apple tarafından yönetilir. Apple'dan reportaproblem.apple.com adresinden iade isteyebilirsiniz.
+  - h: Sorumluluk
+    p:
+    - '{app} için özen gösteriyoruz, ancak olduğu gibi sunulur. Yasanın izin verdiği ölçüde, gün gelip çalışmaması nedeniyle oluşan kayıplardan sorumlu değiliz. Burada tüketici olarak sahip olduğunuz haklar hiçbir şekilde sınırlanmaz.'
+  - h: Bu web sitesi
+    p:
+    - Metin, fotoğraflar ve tasarım bizimdir; lütfen izin sormadan kopyalamayın. Diğer sitelere verilen bağlantılardan sorumlu değiliz.
+  - h: Hukuk
+    p:
+    - Bu koşullar İngiltere ve Galler hukukuna tabidir. Başka bir ülkede yaşıyorsanız, kendi hukukunuzun size tanıdığı korumalara sahip olmaya devam edersiniz.

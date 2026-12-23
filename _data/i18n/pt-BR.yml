@@ -1,0 +1,278 @@
+meta:
+  locale: pt_BR
+  title: '{app}: teleprompter que acompanha sua voz'
+  description: Teleprompter que acompanha sua voz no discurso de casamento, brinde ou elogio fúnebre. Funciona no iPhone, iPad e Mac. Pagamento único, sem assinatura.
+  og_title: Levante-se, comece a falar e nunca perca o seu lugar
+  og_description: Seu discurso no celular, acompanhando a sua voz. Para padrinhos, pais dos noivos, elogios fúnebres, aposentadorias e palestras de trabalho.
+  og_image_alt: Um discurso em um celular com a palavra falada iluminada
+  privacy_description: 'O que o {app} e este site fazem com as suas informações. Resumo: seu discurso e sua voz ficam no seu dispositivo.'
+  terms_description: Os termos de uso do {app} e deste site.
+  support_description: Ajuda com o {app}, respostas para as dúvidas comuns e um formulário para entrar em contato.
+nav:
+  skip: Pular para o conteúdo
+  home: Início do {app}
+  how: Como funciona
+  layouts: Visualizações
+  pricing: Preço
+  faq: Perguntas
+  support: Suporte
+  language: Idioma
+store:
+  soon: Em breve na App Store
+  download: Baixar na App Store
+  devices: Para iPhone, iPad e Mac
+hero:
+  title: Levante-se, comece a falar, <em>e nunca perca o seu lugar.</em>
+  lede: O {app} escuta enquanto você faz o seu discurso e mantém as palavras no ritmo da sua voz. Olhe para a plateia quando quiser. Quando voltar ao texto, o seu lugar estará iluminado.
+  note: Teste grátis. Um pagamento único de {price} desbloqueia tudo. Sem assinatura.
+  see: Veja ele acompanhar uma voz
+demo:
+  label: Uma demonstração da tela de discurso
+  titles:
+  - Discurso do padrinho
+  - Despedida de aposentadoria
+  - Brinde de aniversário de casamento
+  speech:
+  - Senhoras e senhores,
+  - para quem não me conhece,
+  - meu nome é Tiago,
+  - e tive o grande privilégio
+  - de ser o melhor amigo do Daniel
+  - por vinte e dois anos.
+  - ''
+  - Conheci o Daniel
+  - no primeiro dia de aula.
+  - Ele estava usando um suéter
+  - três tamanhos maior,
+  - e me disse,
+  - com toda a confiança do mundo,
+  - que ia ser astronauta.
+  - ''
+  - Ele não é astronauta.
+  - Mas é o amigo mais leal
+  - que alguém poderia desejar.
+  - ''
+  - Então, por favor, levantem-se
+  - e ergam suas taças.
+  - Ao Daniel e à Sofia.
+  adlib: “…e sinceramente, vocês deveriam ter visto aquele suéter.”
+  mic_listening: Ainda ouvindo
+  mic_pace: Mantendo seu ritmo
+  mic_waiting: Esperando você
+  mic_off: Ouvindo você
+follow:
+  kicker: Ele acompanha você
+  title: As palavras se movem quando você se move
+  intro: 'Nada de velocidade de rolagem para ajustar, nada de controle remoto, ninguém segurando suas anotações. Experimente: os mesmos momentos acontecem em todo discurso de verdade.'
+  read: Leia em voz alta
+  read_text: A palavra que você está dizendo se acende e a próxima linha vem ao seu encontro, no seu ritmo, do jeito que você fala.
+  pause: Pare para uma risada
+  pause_text: Uma risada, um gole d’água, um nó na garganta. As palavras ficam exatamente onde estão até você continuar.
+  adlib: Saia do roteiro
+  adlib_text: Diga algo que não está escrito. As palavras param e, quando você voltar ao discurso, ele encontra você.
+  noise: A sala fica barulhenta
+  noise_text: Se não conseguir ouvir você em meio aos aplausos, as palavras seguem no seu ritmo habitual e voltam ao seu lugar quando ele ouvir você de novo.
+  note: Se você tocar ou rolar as palavras, elas param de se mover sozinhas até ele ouvir você de novo. Um teclado ou controle de slides também funciona.
+layouts:
+  kicker: Leia do seu jeito
+  title: Quatro maneiras de ver as mesmas palavras
+  intro: Escolha a que você consiga olhar de relance e encontrar seu lugar na hora. Mude o tamanho do texto enquanto olha.
+  phrases: Frases
+  phrases_text: Uma linha para cada respiração
+  thought: Uma ideia
+  thought_text: Só o que você está dizendo agora
+  cards: Cartões
+  cards_text: Avança sozinho, uma ideia por vez
+  page: Página inteira
+  page_text: Parágrafos comuns
+  size: Tamanho do texto
+sources:
+  kicker: Trazendo seu discurso para o app
+  title: Onde quer que ele esteja agora
+  intro: O app pergunta, em palavras do dia a dia, onde está o seu discurso e abre a ferramenta certa.
+  copied: Já copiei
+  copied_text: Cole a partir de notas, uma mensagem ou qualquer outro lugar.
+  file: Em um arquivo
+  file_text: Word, PDF, anotações do apresentador do PowerPoint, páginas da web, e-books e mais.
+  email: Em um e-mail ou mensagem
+  email_text: Ele mostra os dois ou três toques de que você precisa.
+  paper: No papel
+  paper_text: Escaneie as páginas com a câmera do iPhone ou do iPad e confira o resultado.
+  photo: Em uma foto
+  photo_text: Escolha as fotos das páginas, na ordem.
+  write: Ainda não escrito
+  write_text: Digite ou dite ali mesmo.
+occasions:
+  kicker: Um discurso que importa
+  title: Feito para o dia que você só vive uma vez
+  intro: A maioria das pessoas que usam o {app} não são oradoras. Têm um discurso e querem que ele dê certo.
+  items:
+  - name: Padrinho e madrinha
+    line: Para quem ainda não me conhece…
+  - name: Pais dos noivos
+    line: Desde o dia em que você nasceu…
+  - name: Elogio fúnebre
+    line: Ela teria dito a cada um de nós para sermos breves.
+  - name: Aposentadoria
+    line: Trinta anos, e só uma impressora quebrada.
+  - name: Premiações
+    line: Eu não esperava estar aqui em pé.
+  - name: Palestras e sermões
+    line: Há dezoito meses, fizemos uma pergunta simples.
+private:
+  kicker: Seu
+  title: Suas palavras nunca saem do seu celular
+  text: A escuta acontece no seu dispositivo, usando o reconhecimento de voz da Apple. Sem conta, sem envio do seu discurso ou da sua voz, e funciona offline assim que o seu idioma estiver pronto.
+  one: Sem conta
+  two: Sem anúncios
+  three: Funciona offline
+check:
+  title: Uma checagem rápida antes de se levantar
+  items:
+  - name: Microfone
+    line: Ele consegue ouvir você.
+  - name: Seu discurso
+    line: Salvo aqui, sem precisar de internet.
+  - name: Bateria
+    line: Carga suficiente para o discurso todo.
+  - name: Uma para você
+    line: Ative o Modo Silencioso e Não Perturbe.
+  text: A tela fica acesa enquanto você fala.
+pricing:
+  kicker: Preço
+  title: Pague uma vez, pelo discurso único
+  free_name: Grátis
+  free_price: Grátis
+  free_points:
+  - Adicione, importe e edite quantos discursos quiser
+  - Todas as quatro visualizações
+  - Acompanha sua voz nas primeiras {words} palavras de cada discurso
+  full_name: Tudo
+  full_price: '{price}'
+  full_once: uma vez
+  full_points:
+  - Acompanha sua voz até a última palavra
+  - iPhone, iPad e Mac, com uma só compra
+  - Compartilhado com sua família pelo Compartilhamento em Família
+  - Sem assinatura, nunca
+  note: Os preços variam de país para país; a App Store mostra o seu.
+faq:
+  title: Perguntas
+  items:
+  - q: É um teleprompter?
+    a: 'Sim, um que não precisa de velocidade de rolagem nem de controle remoto. Foi feito para uma pessoa que faz um discurso: um discurso de padrinho ou madrinha, um brinde, um elogio fúnebre, um sermão ou uma palestra no trabalho. Em vez de cartões, você tem as suas próprias palavras, com o seu lugar iluminado.'
+  - q: Ele realmente acompanha minha voz?
+    a: Sim. Ele escuta no seu dispositivo e compara o que você diz com o seu texto, então se move no seu ritmo, espera quando você faz uma pausa e encontra você de novo depois de uma improvisação.
+  - q: Preciso de internet?
+    a: 'Só para se preparar: o seu dispositivo pode precisar baixar uma vez o idioma de voz da Apple. Depois disso, funciona sem sinal, o que é útil em salões paroquiais.'
+  - q: Quais idiomas ele acompanha?
+    a: O app descobre em qual idioma está o seu discurso e oferece os que consegue acompanhar no seu dispositivo. Você pode mudar isso na página do discurso e testar de graça antes do grande dia.
+  - q: E se o ambiente for barulhento?
+    a: Deixe o celular perto ou prenda um microfone pequeno na roupa. Se ele não ouvir você, as palavras seguem no seu ritmo habitual até conseguir ouvir.
+  - q: É uma assinatura?
+    a: Não. Dá para testar de graça, e um pagamento único de {price} desbloqueia o discurso inteiro, em todos os seus dispositivos.
+  - q: Para onde vai o meu discurso?
+    a: Para lugar nenhum. Seus discursos e sua voz ficam no seu dispositivo. A única coisa que sai é uma mensagem de suporte, se você optar por enviar uma.
+  - q: Posso usar para um vídeo ou uma apresentação?
+    a: Ele foi feito para falar em uma sala. Não grava vídeo nem gera legendas. Você pode ler com ele as anotações do apresentador do seu PowerPoint.
+final:
+  title: Vá e arrase
+  text: Ensaie na mesa da cozinha e depois se levante sabendo que não vai perder o seu lugar.
+footer:
+  more_by: Mais de William Warby
+  privacy: Privacidade
+  terms: Termos
+  support: Suporte
+  copyright: © {year} {developer}
+  trademark: iPhone, iPad, Mac e App Store são marcas registradas da Apple Inc.
+support:
+  title: Suporte
+  intro: Algo não está funcionando, ou você gostaria que o app fizesse outra coisa? Conte para a gente. Uma pessoa lê cada mensagem.
+  questions: Perguntas comuns
+  form_title: Enviar uma mensagem
+  kind: Sobre o que é
+  kind_question: Pergunta
+  kind_bug: Problema
+  kind_idea: Ideia
+  name: Seu nome
+  email: Seu e-mail
+  message: Mensagem
+  message_hint: O que aconteceu e o que você esperava?
+  files: Fotos ou arquivos
+  files_add: Adicionar arquivos
+  files_hint: 'Até 5 arquivos, 10 MB no total: fotos, vídeo, PDF ou zip.'
+  remove: Remover
+  send: Enviar
+  sending: Enviando…
+  privacy_note: Usamos o que você envia apenas para responder a você.
+  sent_title: Mensagem enviada
+  sent_text: Obrigado. Responderemos por e-mail.
+  again: Enviar outra
+  err_required: Preencha seu nome, seu e-mail e a mensagem.
+  err_email: Esse e-mail não parece estar certo.
+  err_big: 'Os arquivos são grandes demais: no máximo 5 arquivos e 10 MB.'
+  err_type: Esse tipo de arquivo não pode ser enviado.
+  err_captcha: Não conseguimos confirmar que você é uma pessoa. Tente novamente.
+  err_rate: Muitas mensagens agora. Aguarde um minuto.
+  err_failed: Não foi enviado. Tente novamente.
+  err_offline: Não foi enviado. Verifique sua conexão e tente novamente.
+notfound:
+  title: Página não encontrada
+  body: Essa página saiu do roteiro.
+  home: Voltar ao início
+privacy:
+  title: Privacidade
+  updated: 'Última atualização: {date}'
+  lede: Seu discurso e sua voz ficam no seu dispositivo. Não há conta nem anúncios. Os detalhes vêm a seguir.
+  sections:
+  - h: Quem somos
+    p:
+    - O {app} é feito por {developer}, um desenvolvedor independente do Reino Unido, que é o responsável pelas poucas informações descritas aqui. Para entrar em contato, use o formulário da página de suporte.
+  - h: O app
+    p:
+    - Seus discursos ficam guardados no seu dispositivo. Para acompanhar sua voz, o app usa o microfone e o reconhecimento de voz da Apple, no próprio dispositivo. O que você fala não é enviado para nós nem armazenado por nós. Se o seu dispositivo precisar de um idioma de voz, ele o baixa da Apple.
+    - A câmera só é usada se você escolher escanear páginas, e as fotos só se você as selecionar. Escaneamentos e fotos são lidos no seu dispositivo.
+    - As compras são processadas pela Apple. Nunca vemos seus dados de pagamento.
+  - h: Versões de teste
+    p:
+    - As versões de teste do app, como as instaladas pelo TestFlight, podem gravar sua voz e a forma como o texto se moveu, para melhorar o app. Depois de uma gravação, você decide se a envia ou a apaga. As versões da App Store nunca gravam.
+  - h: Mensagens de suporte
+    p:
+    - Se você enviar uma mensagem pelo app ou por este site, recebemos o que você escreve, seu nome e e-mail, se você informar, quaisquer fotos ou arquivos anexados e, pelo app, a versão, o modelo do seu aparelho, o sistema operacional e o idioma; pelo site, seu navegador e seu país. A mensagem chega à nossa caixa de entrada pela Cloudflare e pela Resend. Guardamos enquanto precisarmos para ajudar você, e apagamos sob pedido.
+  - h: Este site
+    p:
+    - O site é hospedado no GitHub Pages, que registra os endereços IP dos visitantes por segurança. O formulário de contato usa o Cloudflare Turnstile para barrar spam. Se algo em uma página quebrar, um relatório de erro vai para o Sentry, sem dados pessoais.
+    - 'Contamos as visitas com as nossas próprias estatísticas sem cookies, na Cloudflare: quais páginas são lidas, de qual site e país, e em que tamanho de tela. Nada fica salvo no seu dispositivo e nada identifica você. Não usamos cookies.'
+    - Se você escolher um idioma no menu, seu navegador o lembra no seu dispositivo.
+  - h: Seus direitos
+    p:
+    - Pela legislação de proteção de dados do Reino Unido e da UE, você pode pedir uma cópia das informações que temos sobre você, pedir que as corrijamos ou apaguemos, ou se opor ao seu uso. Baseamo-nos em nosso interesse legítimo em responder a você, manter o site e mantê-lo seguro. Você pode reclamar à Information Commissioner’s Office, no Reino Unido, ou à autoridade local do seu país.
+  - h: Mudanças
+    p:
+    - Se isso mudar, atualizaremos esta página e a data acima.
+  optout: Não contar minhas visitas
+  optout_done: Suas visitas não são mais contadas.
+terms:
+  title: Termos de uso
+  updated: 'Última atualização: {date}'
+  lede: Termos simples para usar o {app} e este site.
+  sections:
+  - h: O app
+    p:
+    - O {app} é licenciado para você sob o contrato de licença de usuário final padrão da Apple, que se aplica junto com estes termos. Uma única compra desbloqueia o acompanhamento de voz para todos os discursos nos dispositivos Apple conectados à sua conta, e nos da sua família pelo Compartilhamento em Família.
+  - h: Como usar
+    p:
+    - O acompanhamento de voz depende do seu dispositivo, do seu idioma, do seu microfone e da sala. Ele pode perder o lugar. Ensaie com o seu próprio discurso antes do dia, confira o texto depois de escanear ou importar, e tenha uma cópia impressa de tudo o que for importante.
+    - Você é responsável pelo que diz e por ter o direito de usar o texto que adiciona.
+  - h: Compras e reembolsos
+    p:
+    - Pagamentos e reembolsos são tratados pela Apple, de acordo com os termos da App Store. Você pode pedir um reembolso à Apple em reportaproblem.apple.com.
+  - h: Responsabilidade
+    p:
+    - Cuidamos do {app}, mas ele é fornecido no estado em que se encontra. Na medida permitida pela lei, não somos responsáveis por perdas causadas por uma falha no dia. Nada disto limita os direitos que você tem como consumidor.
+  - h: Este site
+    p:
+    - Os textos, imagens e o design são nossos; por favor, não os copie sem pedir. Links para outros sites não são de nossa responsabilidade.
+  - h: Lei aplicável
+    p:
+    - Estes termos são regidos pela lei da Inglaterra e do País de Gales. Se você morar em outro lugar, mantém as proteções que a sua própria lei lhe dá.

@@ -1,0 +1,278 @@
+meta:
+  locale: nb_NO
+  title: '{app}: teleprompter-app som følger stemmen din'
+  description: Teleprompter som følger stemmen din til bryllupstalen, skålen eller minnetalen. Ordene følger deg på iPhone, iPad og Mac. Ett kjøp, ingen abonnement.
+  og_title: Reis deg, begynn å snakke, mist aldri plassen din
+  og_description: Talen din på telefonen, som beveger seg med stemmen din. For forlovere, brudeforeldre, minnetaler, pensjonsfester og foredrag på jobb.
+  og_image_alt: En tale på en telefon med ordet som sies lyst opp
+  privacy_description: 'Hva {app} og denne nettsiden gjør med opplysningene dine. Kort fortalt: talen din og stemmen din blir på enheten din.'
+  terms_description: Vilkårene for bruk av {app} og denne nettsiden.
+  support_description: Hjelp med {app}, svar på vanlige spørsmål, og et skjema for å ta kontakt.
+nav:
+  skip: Hopp til innholdet
+  home: Forsiden til {app}
+  how: Slik fungerer det
+  layouts: Visninger
+  pricing: Pris
+  faq: Spørsmål
+  support: Støtte
+  language: Språk
+store:
+  soon: Kommer snart til App Store
+  download: Last ned fra App Store
+  devices: For iPhone, iPad og Mac
+hero:
+  title: Reis deg, begynn å snakke, <em>mist aldri plassen din.</em>
+  lede: '{app} lytter mens du holder talen din, og holder ordene i takt med stemmen din. Se opp så ofte du vil. Når du ser ned igjen, er plassen din lyst opp.'
+  note: Gratis å prøve. Ett kjøp på {price} låser opp alt. Ingen abonnement.
+  see: Se den følge en stemme
+demo:
+  label: En demonstrasjon av talevisningen
+  titles:
+  - Forlovertale
+  - Avskjedstale ved pensjonering
+  - Skål for jubileet
+  speech:
+  - Kjære venner,
+  - for dere som ikke kjenner meg,
+  - heter jeg Tom,
+  - og jeg har hatt den store æren
+  - av å være Daniels forlover
+  - i tjueto år.
+  - ''
+  - Jeg møtte Daniel
+  - første skoledag.
+  - Han hadde på seg en genser
+  - tre størrelser for stor,
+  - og han fortalte meg,
+  - med full selvtillit,
+  - at han skulle bli astronaut.
+  - ''
+  - Han ble ikke astronaut.
+  - Men han er den mest lojale vennen
+  - noen kunne ønske seg.
+  - ''
+  - Så vær så snill, reis dere
+  - og løft glassene.
+  - Skål for Daniel og Sofie.
+  adlib: “…og ærlig talt, dere skulle sett den genseren.”
+  mic_listening: Lytter fortsatt
+  mic_pace: Holder tempoet ditt
+  mic_waiting: Venter på deg
+  mic_off: Lytter til deg
+follow:
+  kicker: Den følger deg
+  title: Ordene beveger seg når du gjør det
+  intro: 'Ingen rullefart å stille inn, ingen fjernkontroll, ingen som holder notatene dine. Prøv det: de samme øyeblikkene skjer i hver ekte tale.'
+  read: Les høyt
+  read_text: Ordet du sier, lyser opp, og neste linje kommer deg i møte, i ditt tempo, uansett hvordan du sier den.
+  pause: Stans for en latter
+  pause_text: En latter, en slurk vann, en klump i halsen. Ordene blir stående akkurat der de er til du fortsetter.
+  adlib: Forlat manuset
+  adlib_text: Si noe som ikke står skrevet ned. Ordene står stille, og når du kommer tilbake til talen, finner den deg igjen.
+  noise: Rommet blir høyt
+  noise_text: Hvis den ikke kan høre deg over applausen, fortsetter ordene i ditt vanlige tempo, og faller så tilbake til plassen din når den hører deg igjen.
+  note: Rører du ved eller ruller over ordene, slutter de å bevege seg av seg selv til den hører deg igjen. Et tastatur eller en presenter-fjernkontroll fungerer også.
+layouts:
+  kicker: Les det på din måte
+  title: Fire måter å se de samme ordene på
+  intro: Velg den du kan kaste et blikk på og finne plassen din i med en gang. Endre tekststørrelsen mens du ser.
+  phrases: Fraser
+  phrases_text: En linje for hvert pust
+  thought: Én tanke
+  thought_text: Bare det du sier nå
+  cards: Kort
+  cards_text: Snur seg selv, én tanke om gangen
+  page: Hel side
+  page_text: Vanlige avsnitt
+  size: Tekststørrelse
+sources:
+  kicker: Få talen din inn
+  title: Uansett hvor den er nå
+  intro: Appen spør hvor talen din er, med vanlige ord, og åpner det riktige verktøyet.
+  copied: Jeg har kopiert den
+  copied_text: Lim den inn fra notater, en melding eller et annet sted.
+  file: I en fil
+  file_text: Word, PDF, talenotater i PowerPoint, nettsider, e-bøker og mer.
+  email: I en e-post eller melding
+  email_text: Den viser deg de to eller tre trykkene du trenger.
+  paper: På papir
+  paper_text: Skann sidene med kameraet på iPhone eller iPad, og kontroller resultatet.
+  photo: På et bilde
+  photo_text: Velg bilder av sidene, i rekkefølge.
+  write: Ikke skrevet ned ennå
+  write_text: Skriv den inn eller dikter den rett der.
+occasions:
+  kicker: En tale som betyr noe
+  title: Laget for dagen du bare får én gang
+  intro: De fleste som bruker {app} er ikke talere. De har én tale, og de vil at den skal gå bra.
+  items:
+  - name: Forlover og brudepike
+    line: For dere som ikke kjenner meg…
+  - name: Brudeforeldrene
+    line: Fra den dagen du ble født…
+  - name: Minnetale
+    line: Hun ville ha bedt hver og en av oss om å holde det kort.
+  - name: Pensjonering
+    line: Tretti år, og bare én ødelagt skriver.
+  - name: Priser
+    line: Jeg trodde ikke jeg skulle stå her.
+  - name: Foredrag og preken
+    line: For atten måneder siden stilte vi et enkelt spørsmål.
+private:
+  kicker: Din
+  title: Ordene dine forlater aldri telefonen
+  text: Lyttingen skjer på enheten din, ved hjelp av Apples talegjenkjenning. Ingen konto, ingen opplasting av talen eller stemmen din, og den fungerer uten nett når språket ditt er klart.
+  one: Ingen konto
+  two: Ingen reklame
+  three: Fungerer uten nett
+check:
+  title: En rask sjekk før du reiser deg
+  items:
+  - name: Mikrofon
+    line: Den kan høre deg.
+  - name: Talen din
+    line: Lagret her, uten behov for internett.
+  - name: Batteri
+    line: Nok til å komme gjennom.
+  - name: En ting for deg
+    line: Slå på Stillemodus og Ikke forstyrr.
+  text: Skjermen holder seg våken mens du taler.
+pricing:
+  kicker: Pris
+  title: Betal én gang, for den ene talen
+  free_name: Gratis
+  free_price: Gratis
+  free_points:
+  - Legg til, importer og rediger så mange taler du vil
+  - Alle fire visningene
+  - Den følger stemmen din for de første {words} ordene i hver tale
+  full_name: Alt
+  full_price: '{price}'
+  full_once: én gang
+  full_points:
+  - Den følger stemmen din helt til siste ord
+  - iPhone, iPad og Mac, med ett kjøp
+  - Deles med familien din via Familiedeling
+  - Ingen abonnement, noensinne
+  note: Prisene varierer etter land; App Store viser din.
+faq:
+  title: Spørsmål
+  items:
+  - q: Er dette en teleprompter?
+    a: 'Ja, en som verken trenger rullefart eller fjernkontroll. Den er laget for én person som holder en tale: forlovertale eller skåltale, minnetale, preken eller et foredrag på jobb. I stedet for stikkordkort har du dine egne ord, med plassen din lyst opp.'
+  - q: Følger den virkelig stemmen min?
+    a: Ja. Den lytter på enheten din og matcher det du sier med manuset ditt, så den beveger seg i ditt tempo, venter når du tar pauser og finner deg igjen etter at du har improvisert.
+  - q: Trenger jeg internett?
+    a: 'Bare for å gjøre deg klar: enheten din må kanskje laste ned Apples talespråk én gang. Etterpå fungerer den uten signal, noe som er nyttig i forsamlingslokaler.'
+  - q: Hvilke språk kan den følge?
+    a: Appen finner ut hvilket språk talen din er på, og tilbyr dem den kan følge på enheten din. Du kan endre det på talens side, og sjekke det med en gratis prøvekjøring før dagen.
+  - q: Hva om rommet er støyende?
+    a: Hold telefonen nær deg, eller fest en liten mikrofon på klærne. Hvis den ikke kan høre deg, beveger ordene seg videre i ditt vanlige tempo til den kan.
+  - q: Er det et abonnement?
+    a: Nei. Den er gratis å prøve, og ett kjøp på {price} låser opp hele hver tale på alle enhetene dine.
+  - q: Hvor går talen min?
+    a: Ingen steder. Talene dine og stemmen din blir på enheten din. Det eneste som forlater den er en supportmelding, hvis du velger å sende en.
+  - q: Kan jeg bruke den til en video eller presentasjon?
+    a: Den er laget for å tale i et rom. Den tar ikke opp video og lager ikke undertekster. Du kan lese talenotatene dine fra PowerPoint med den.
+final:
+  title: Gå og hold den
+  text: Øv ved kjøkkenbordet, og reis deg så med visshet om at du ikke mister plassen din.
+footer:
+  more_by: Mer fra William Warby
+  privacy: Personvern
+  terms: Vilkår
+  support: Støtte
+  copyright: © {year} {developer}
+  trademark: iPhone, iPad, Mac og App Store er varemerker for Apple Inc.
+support:
+  title: Støtte
+  intro: Noe fungerer ikke, eller er det noe du ønsker at appen skal kunne? Si fra. Et menneske leser hver melding.
+  questions: Vanlige spørsmål
+  form_title: Send en melding
+  kind: Hva gjelder det
+  kind_question: Spørsmål
+  kind_bug: Problem
+  kind_idea: Idé
+  name: Navnet ditt
+  email: E-postadressen din
+  message: Melding
+  message_hint: Hva skjedde, og hva forventet du?
+  files: Bilder eller filer
+  files_add: Legg til filer
+  files_hint: 'Opptil 5 filer, 10 MB til sammen: bilder, video, PDF eller zip.'
+  remove: Fjern
+  send: Send
+  sending: Sender…
+  privacy_note: Vi bruker det du sender, bare til å svare deg.
+  sent_title: Meldingen er sendt
+  sent_text: Takk. Vi svarer på e-post.
+  again: Send en ny
+  err_required: Fyll inn navnet, e-postadressen og meldingen din.
+  err_email: Den e-postadressen ser ikke riktig ut.
+  err_big: 'Filene er for store: 5 filer og 10 MB til sammen, maks.'
+  err_type: Den typen fil kan ikke sendes.
+  err_captcha: Vi kunne ikke bekrefte at du er et menneske. Prøv igjen.
+  err_rate: For mange meldinger akkurat nå. Vent et minutt.
+  err_failed: Det gikk ikke gjennom. Prøv igjen.
+  err_offline: Det gikk ikke gjennom. Sjekk tilkoblingen og prøv igjen.
+notfound:
+  title: Fant ikke siden
+  body: Den siden har gått fra manuset.
+  home: Tilbake til start
+privacy:
+  title: Personvern
+  updated: Sist oppdatert {date}
+  lede: Talen din og stemmen din blir på enheten din. Det finnes ingen konto og ingen reklame. Detaljene følger.
+  sections:
+  - h: Hvem vi er
+    p:
+    - '{app} lages av {developer}, en uavhengig utvikler i Storbritannia, som er ansvarlig for de små opplysningene som beskrives her. For å ta kontakt, bruk skjemaet på støttesiden.'
+  - h: Appen
+    p:
+    - Talene dine lagres på enheten din. For å følge stemmen din bruker appen mikrofonen din og Apples talegjenkjenning på enheten. Det du sier, sendes ikke til oss og lagres ikke av oss. Hvis enheten din trenger et talespråk, laster den det ned fra Apple.
+    - Kameraet brukes bare hvis du velger å skanne sider, og bilder bare hvis du velger dem. Skanninger og bilder leses på enheten din.
+    - Kjøp håndteres av Apple. Vi ser aldri betalingsopplysningene dine.
+  - h: Testversjoner
+    p:
+    - Testversjoner av appen, for eksempel de som installeres via TestFlight, kan ta opp stemmen din og hvordan teksten beveget seg, for å forbedre appen. Etter et opptak velger du selv om du vil sende det eller slette det. Versjoner fra App Store tar aldri opp.
+  - h: Supportmeldinger
+    p:
+    - 'Hvis du sender en melding fra appen eller denne nettsiden, mottar vi det du skriver, navnet og e-postadressen din hvis du oppgir dem, eventuelle bilder eller filer du legger ved, og fra appen: versjonen, enhetsmodellen, operativsystemet og språket; fra nettsiden: nettleseren og landet. Meldingen leveres til postkassen vår via Cloudflare og Resend. Vi beholder den så lenge vi trenger den for å hjelpe deg, og sletter den på forespørsel.'
+  - h: Denne nettsiden
+    p:
+    - Nettstedet er driftet på GitHub Pages, som logger besøkendes IP-adresser av sikkerhetsgrunner. Kontaktskjemaet bruker Cloudflare Turnstile for å holde spam ute. Hvis noe på en side feiler, sendes en feilrapport til Sentry uten personopplysninger.
+    - 'Vi teller besøk med vår egen statistikk på Cloudflare, uten informasjonskapsler: hvilke sider som leses, fra hvilket nettsted og land, og på hvilken skjermstørrelse. Ingenting lagres på enheten din, og ingenting identifiserer deg. Vi setter ingen informasjonskapsler.'
+    - Hvis du velger et språk fra menyen, husker nettleseren din det på enheten din.
+  - h: Dine rettigheter
+    p:
+    - Etter personvernlovgivningen i Storbritannia og EU kan du be om en kopi av opplysninger om deg, be oss rette eller slette dem, eller protestere mot bruken av dem. Vi bygger på vår berettigede interesse i å svare deg, drive nettstedet og holde det trygt. Du kan klage til Information Commissioner’s Office i Storbritannia eller til din lokale myndighet.
+  - h: Endringer
+    p:
+    - Hvis dette endrer seg, oppdaterer vi denne siden og datoen over.
+  optout: Ikke tell besøkene mine
+  optout_done: Besøkene dine telles ikke lenger.
+terms:
+  title: Brukervilkår
+  updated: Sist oppdatert {date}
+  lede: Enkle vilkår for bruk av {app} og denne nettsiden.
+  sections:
+  - h: Appen
+    p:
+    - '{app} lisensieres til deg under Apples standard lisensavtale for sluttbrukere, som gjelder sammen med disse vilkårene. Ett kjøp låser opp stemmefølging for alle taler på Apple-enhetene som er logget inn på kontoen din, og for familiens enheter via Familiedeling.'
+  - h: Bruk
+    p:
+    - Stemmefølging avhenger av enheten din, språket ditt, mikrofonen din og rommet. Den kan miste plassen sin. Øv med din egen tale før dagen, kontroller teksten etter skanning eller import, og ha en utskrift av alt som betyr noe.
+    - Du er ansvarlig for det du sier, og for at du har rett til å bruke teksten du legger til.
+  - h: Kjøp og refusjon
+    p:
+    - Betaling og refusjon håndteres av Apple under App Stores vilkår. Du kan be Apple om refusjon på reportaproblem.apple.com.
+  - h: Ansvar
+    p:
+    - Vi tar omsorg for {app}, men den leveres slik den er. Så langt loven tillater, er vi ikke ansvarlige for tap som følger av at den svikter på dagen. Ingenting her begrenser rettighetene du har som forbruker.
+  - h: Denne nettsiden
+    p:
+    - Teksten, bildene og designet er våre; kopier dem gjerne ikke uten å spørre. Lenker til andre nettsteder er ikke vårt ansvar.
+  - h: Lov
+    p:
+    - Disse vilkårene er underlagt lovene i England og Wales. Hvis du bor et annet sted, beholder du beskyttelsen som din egen lov gir deg.

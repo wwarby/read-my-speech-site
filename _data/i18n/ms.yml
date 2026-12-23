@@ -1,0 +1,278 @@
+meta:
+  locale: ms_MY
+  title: '{app}: teleprompter yang mengikut suara anda'
+  description: Teleprompter yang mengikut suara anda untuk ucapan perkahwinan, ucapan majlis atau eulogi. Di iPhone, iPad dan Mac. Bayar sekali sahaja, tanpa langganan.
+  og_title: Bangun, mula bercakap, jangan sekali-kali hilang tempat
+  og_description: Ucapan anda di telefon, bergerak mengikut suara anda. Untuk pengapit pengantin, ibu bapa pengantin, eulogi, persaraan dan ucapan di tempat kerja.
+  og_image_alt: Ucapan di telefon dengan perkataan yang sedang dituturkan menyala
+  privacy_description: 'Apa yang {app} dan laman web ini lakukan dengan maklumat anda. Ringkasnya: ucapan dan suara anda kekal pada peranti anda.'
+  terms_description: Terma penggunaan {app} dan laman web ini.
+  support_description: Bantuan untuk {app}, jawapan kepada soalan lazim, dan borang untuk menghubungi kami.
+nav:
+  skip: Langkau ke kandungan
+  home: Laman utama {app}
+  how: Cara ia berfungsi
+  layouts: Reka letak
+  pricing: Harga
+  faq: Soalan
+  support: Sokongan
+  language: Bahasa
+store:
+  soon: Akan datang ke App Store
+  download: Muat turun dari App Store
+  devices: Untuk iPhone, iPad dan Mac
+hero:
+  title: Bangun, mula bercakap, <em>jangan sekali-kali hilang tempat anda.</em>
+  lede: '{app} mendengar semasa anda berucap dan memastikan perkataan seiring dengan suara anda. Pandang ke atas bila-bila masa. Apabila anda menoleh semula, tempat anda akan menyala.'
+  note: Percubaan percuma. Bayar sekali {price} untuk membuka semuanya. Tiada langganan.
+  see: Lihat ia mengikut suara
+demo:
+  label: Contoh skrin ucapan
+  titles:
+  - Ucapan pengapit pengantin lelaki
+  - Ucapan persaraan
+  - Ucapan ulang tahun perkahwinan
+  speech:
+  - Tuan-tuan dan puan-puan,
+  - untuk mereka yang belum mengenali saya,
+  - nama saya Tom,
+  - dan saya amat berbesar hati
+  - kerana menjadi sahabat baik Daniel
+  - selama dua puluh dua tahun.
+  - ''
+  - Saya mula-mula berjumpa Daniel
+  - pada hari pertama di sekolah.
+  - Dia memakai baju sejuk
+  - yang tiga saiz terlalu besar,
+  - dan dia memberitahu saya,
+  - dengan penuh yakin,
+  - bahawa dia akan menjadi angkasawan.
+  - ''
+  - Dia bukan angkasawan.
+  - Tetapi dia sahabat paling setia
+  - yang boleh diharapkan oleh sesiapa.
+  - ''
+  - Jadi, sila bangun
+  - dan angkat gelas anda.
+  - Untuk Daniel dan Sophie.
+  adlib: “…sejujurnya, anda patut tengok baju sejuk tu.”
+  mic_listening: Masih mendengar
+  mic_pace: Mengekalkan rentak anda
+  mic_waiting: Menunggu anda
+  mic_off: Mendengar anda
+follow:
+  kicker: Ia mengikut anda
+  title: Perkataan bergerak apabila anda bergerak
+  intro: 'Tiada kelajuan skrol untuk ditetapkan, tiada alat kawalan jauh, tiada siapa memegang nota anda. Cubalah: detik yang sama berlaku dalam setiap ucapan sebenar.'
+  read: Baca dengan kuat
+  read_text: Perkataan yang anda sebut akan menyala dan baris seterusnya datang menemui anda, mengikut kelajuan anda, dengan cara apa sekalipun anda bercakap.
+  pause: Berhenti untuk ketawa
+  pause_text: Ketawa, teguk air, atau sebak di kerongkong. Perkataan kekal tepat di tempatnya sehingga anda menyambung semula.
+  adlib: Lari daripada skrip
+  adlib_text: Sebutkan sesuatu yang tidak tertulis. Perkataan kekal diam, dan apabila anda kembali ke ucapan, ia akan menemui anda.
+  noise: Bilik yang bising
+  noise_text: Jika ia tidak dapat mendengar anda di tengah tepukan, perkataan terus bergerak pada kelajuan biasa anda, dan kembali ke tempatnya apabila ia mendengar anda semula.
+  note: Sentuh atau skrol perkataan dan ia akan berhenti bergerak sendiri sehingga ia mendengar anda semula. Papan kekunci atau alat slaid juga berfungsi.
+layouts:
+  kicker: Baca mengikut cara anda
+  title: Empat cara melihat perkataan yang sama
+  intro: Pilih yang anda boleh jeling dan cari tempat anda serta-merta. Tukar saiz teks semasa anda melihat.
+  phrases: Frasa
+  phrases_text: Satu baris untuk setiap nafas
+  thought: Satu fikiran
+  thought_text: Hanya apa yang anda ucapkan sekarang
+  cards: Kad
+  cards_text: Bergerak sendiri, satu idea setiap kali
+  page: Halaman penuh
+  page_text: Perenggan biasa
+  size: Saiz teks
+sources:
+  kicker: Memasukkan ucapan anda
+  title: Di mana sahaja ia berada sekarang
+  intro: Aplikasi bertanya di mana ucapan anda, dalam bahasa harian, dan membuka alat yang sesuai.
+  copied: Saya sudah salin
+  copied_text: Tampal dari nota, mesej atau di mana-mana.
+  file: Dalam fail
+  file_text: Word, PDF, nota penceramah PowerPoint, laman web, e-buku dan banyak lagi.
+  email: Dalam e-mel atau mesej
+  email_text: Ia menunjukkan dua atau tiga ketukan yang anda perlukan.
+  paper: Atas kertas
+  paper_text: Imbas halaman dengan kamera iPhone atau iPad anda dan semak hasilnya.
+  photo: Dalam foto
+  photo_text: Pilih gambar halaman, mengikut susunan.
+  write: Belum ditulis
+  write_text: Taip atau dikte terus di situ.
+occasions:
+  kicker: Satu ucapan yang penting
+  title: Dibuat untuk hari yang hanya datang sekali
+  intro: Kebanyakan pengguna {app} bukan penceramah. Mereka hanya ada satu ucapan dan mahu ia berjalan dengan baik.
+  items:
+  - name: Pengapit pengantin lelaki dan perempuan
+    line: Untuk mereka yang belum mengenali saya…
+  - name: Ibu bapa pengantin
+    line: Sejak hari kamu dilahirkan…
+  - name: Eulogi
+    line: Dia pasti akan menyuruh kita semua bercakap ringkas.
+  - name: Persaraan
+    line: Tiga puluh tahun, dan hanya satu pencetak yang rosak.
+  - name: Anugerah
+    line: Saya tidak sangka akan berdiri di sini.
+  - name: Ceramah dan khutbah
+    line: Lapan belas bulan lalu, kami bertanya satu soalan mudah.
+private:
+  kicker: Milik anda
+  title: Kata-kata anda tidak pernah meninggalkan telefon anda
+  text: Pendengaran berlaku pada peranti anda, menggunakan pengecaman pertuturan Apple. Tanpa akaun, tiada muat naik ucapan atau suara anda, dan ia berfungsi luar talian apabila bahasa anda sudah sedia.
+  one: Tiada akaun
+  two: Tiada iklan
+  three: Berfungsi luar talian
+check:
+  title: Semakan pantas sebelum anda bangun
+  items:
+  - name: Mikrofon
+    line: Ia boleh mendengar anda.
+  - name: Ucapan anda
+    line: Disimpan di sini, tanpa perlu internet.
+  - name: Bateri
+    line: Cukup untuk menemani anda hingga habis.
+  - name: Satu untuk anda
+    line: Hidupkan Mod Senyap dan Jangan Ganggu.
+  text: Skrin kekal terjaga semasa anda bercakap.
+pricing:
+  kicker: Harga
+  title: Bayar sekali, untuk satu ucapan
+  free_name: Percuma
+  free_price: Percuma
+  free_points:
+  - Tambah, import dan sunting seberapa banyak ucapan yang anda mahu
+  - Keempat-empat reka letak
+  - Ia mengikut suara anda untuk {words} perkataan pertama setiap ucapan
+  full_name: Semua
+  full_price: '{price}'
+  full_once: sekali
+  full_points:
+  - Ia mengikut suara anda hingga perkataan terakhir
+  - iPhone, iPad dan Mac, dengan satu pembelian
+  - Dikongsi dengan keluarga anda melalui Perkongsian Keluarga
+  - Tiada langganan, selamanya
+  note: Harga berbeza mengikut negara; App Store menunjukkan harga anda.
+faq:
+  title: Soalan
+  items:
+  - q: Adakah ini teleprompter?
+    a: 'Ya, yang tidak perlukan kelajuan skrol dan tiada alat kawalan jauh. Ia direka untuk seorang yang berucap: ucapan pengapit pengantin, ucapan majlis, eulogi, khutbah atau ucapan di tempat kerja. Daripada kad isyarat, anda ada kata-kata anda sendiri dengan tempat anda yang menyala.'
+  - q: Adakah ia benar-benar mengikut suara saya?
+    a: Ya. Ia mendengar pada peranti anda dan memadankan apa yang anda sebut dengan skrip, jadi ia bergerak mengikut kelajuan anda, menunggu semasa anda berhenti dan menemui anda semula selepas anda lari daripada skrip.
+  - q: Adakah saya perlukan internet?
+    a: 'Hanya untuk bersedia: peranti anda mungkin perlu memuat turun bahasa pengecaman pertuturan Apple sekali sahaja. Selepas itu, ia berfungsi tanpa isyarat, sangat berguna di dewan kampung.'
+  - q: Bahasa apa yang boleh diikutinya?
+    a: Aplikasi ini mengenal pasti bahasa ucapan anda dan menawarkan bahasa yang boleh diikutinya pada peranti anda. Anda boleh menukarnya di halaman ucapan, dan menyemaknya dengan percubaan percuma sebelum hari itu.
+  - q: Bagaimana jika biliknya bising?
+    a: Dekatkan telefon, atau kepitkan mikrofon kecil pada pakaian anda. Jika ia tidak dapat mendengar anda, perkataan akan terus bergerak pada kelajuan biasa anda sehingga ia dapat mendengar.
+  - q: Adakah ini langganan?
+    a: Tidak. Ia percuma untuk dicuba, dan sekali bayar {price} membuka keseluruhan setiap ucapan pada semua peranti anda.
+  - q: Ke mana perginya ucapan saya?
+    a: Tiada ke mana-mana. Ucapan dan suara anda kekal pada peranti anda. Satu-satunya yang keluar ialah mesej sokongan, jika anda memilih untuk menghantarnya.
+  - q: Bolehkah saya gunakannya untuk video atau pembentangan?
+    a: Ia direka untuk bercakap di dalam bilik. Ia tidak merakam video atau membuat sari kata. Anda boleh membaca nota penceramah PowerPoint dengannya.
+final:
+  title: Pergi dan sampaikannya
+  text: Berlatih di meja dapur, kemudian berdiri dengan yakin bahawa anda tidak akan hilang tempat.
+footer:
+  more_by: Lagi karya William Warby
+  privacy: Privasi
+  terms: Terma
+  support: Sokongan
+  copyright: © {year} {developer}
+  trademark: iPhone, iPad, Mac dan App Store ialah cap dagangan Apple Inc.
+support:
+  title: Sokongan
+  intro: Ada yang tidak berfungsi, atau anda mahu aplikasi ini melakukan sesuatu? Beritahu kami. Seorang manusia membaca setiap mesej.
+  questions: Soalan lazim
+  form_title: Hantar mesej
+  kind: Mengenai
+  kind_question: Soalan
+  kind_bug: Masalah
+  kind_idea: Idea
+  name: Nama anda
+  email: Alamat e-mel anda
+  message: Mesej
+  message_hint: Apa yang berlaku, dan apa yang anda harapkan?
+  files: Gambar atau fail
+  files_add: Tambah fail
+  files_hint: 'Sehingga 5 fail, jumlah 10 MB: gambar, video, PDF atau zip.'
+  remove: Buang
+  send: Hantar
+  sending: Menghantar…
+  privacy_note: Kami hanya menggunakan apa yang anda hantar untuk membalas anda.
+  sent_title: Mesej dihantar
+  sent_text: Terima kasih. Kami akan membalas melalui e-mel.
+  again: Hantar mesej lain
+  err_required: Sila isi nama, alamat e-mel dan mesej anda.
+  err_email: Alamat e-mel itu nampaknya tidak betul.
+  err_big: 'Fail terlalu besar: paling banyak 5 fail dan 10 MB.'
+  err_type: Jenis fail itu tidak boleh dihantar.
+  err_captcha: Kami tidak dapat mengesahkan bahawa anda manusia. Sila cuba lagi.
+  err_rate: Terlalu banyak mesej sekarang. Sila tunggu seminit.
+  err_failed: Tidak berjaya dihantar. Sila cuba lagi.
+  err_offline: Tidak berjaya dihantar. Semak sambungan anda dan cuba lagi.
+notfound:
+  title: Halaman tidak dijumpai
+  body: Halaman itu sudah lari daripada skrip.
+  home: Kembali ke permulaan
+privacy:
+  title: Privasi
+  updated: Kemas kini terakhir {date}
+  lede: Ucapan dan suara anda kekal pada peranti anda. Tiada akaun dan tiada iklan. Butirannya menyusul.
+  sections:
+  - h: Siapa kami
+    p:
+    - '{app} dibuat oleh {developer}, pembangun bebas di United Kingdom, yang merupakan pengawal bagi maklumat kecil yang diterangkan di sini. Untuk menghubungi kami, gunakan borang di halaman sokongan.'
+  - h: Aplikasi
+    p:
+    - Ucapan anda disimpan pada peranti anda. Untuk mengikut suara anda, aplikasi menggunakan mikrofon anda dan pengecaman pertuturan Apple pada peranti. Apa yang anda sebut tidak dihantar kepada kami atau disimpan oleh kami. Jika peranti anda memerlukan bahasa ucapan, ia memuat turunnya daripada Apple.
+    - Kamera hanya digunakan jika anda memilih untuk mengimbas halaman, dan foto hanya jika anda memilihnya. Imbasan dan foto dibaca pada peranti anda.
+    - Pembelian dikendalikan oleh Apple. Kami tidak pernah melihat butiran pembayaran anda.
+  - h: Versi ujian
+    p:
+    - Versi ujian aplikasi, seperti yang dipasang melalui TestFlight, boleh merakam suara anda dan cara teks bergerak untuk memperbaik aplikasi. Selepas rakaman, anda memilih sama ada untuk menghantar atau memadamnya. Versi daripada App Store tidak pernah merakam.
+  - h: Mesej sokongan
+    p:
+    - Jika anda menghantar mesej daripada aplikasi atau laman web ini, kami menerima apa yang anda tulis, nama dan e-mel anda jika anda memberikannya, sebarang gambar atau fail yang dilampirkan, dan, daripada aplikasi, versinya, model peranti, sistem operasi dan bahasa; daripada laman web, pelayar dan negara anda. Mesej dihantar ke peti mel kami melalui Cloudflare dan Resend. Kami menyimpannya selagi diperlukan untuk membantu anda, dan memadamnya apabila diminta.
+  - h: Laman web ini
+    p:
+    - Laman web ini dihoskan di GitHub Pages, yang merekodkan alamat IP pelawat demi keselamatan. Borang hubungi menggunakan Cloudflare Turnstile untuk menapis spam. Jika sesuatu pada halaman rosak, laporan ralat dihantar ke Sentry tanpa data peribadi.
+    - 'Kami mengira lawatan dengan statistik kami sendiri pada Cloudflare yang tidak menggunakan kuki: halaman yang dibaca, dari laman web dan negara mana, dan saiz skrin. Tiada apa-apa disimpan pada peranti anda dan tiada apa-apa yang mengenal pasti anda. Kami tidak menetapkan sebarang kuki.'
+    - Jika anda memilih bahasa daripada menu, pelayar anda akan mengingatnya pada peranti anda.
+  - h: Hak anda
+    p:
+    - Di bawah undang-undang perlindungan data United Kingdom dan EU, anda boleh meminta salinan maklumat tentang anda, meminta kami membetulkan atau memadamnya, atau membantah penggunaannya. Kami bergantung pada kepentingan sah kami untuk menjawab anda, menjalankan laman web dan memastikannya selamat. Anda boleh membuat aduan kepada Information Commissioner’s Office di UK atau pihak berkuasa tempatan anda.
+  - h: Perubahan
+    p:
+    - Jika ini berubah, kami akan mengemas kini halaman ini dan tarikh di atas.
+  optout: Jangan kira lawatan saya
+  optout_done: Lawatan anda tidak lagi dikira.
+terms:
+  title: Terma penggunaan
+  updated: Kemas kini terakhir {date}
+  lede: Terma ringkas untuk menggunakan {app} dan laman web ini.
+  sections:
+  - h: Aplikasi
+    p:
+    - '{app} dilesenkan kepada anda di bawah perjanjian lesen pengguna akhir piawai Apple, yang terpakai bersama terma ini. Satu pembelian membuka kunci ikutan suara untuk setiap ucapan pada peranti Apple yang log masuk ke akaun anda, dan untuk keluarga anda melalui Perkongsian Keluarga.'
+  - h: Penggunaan
+    p:
+    - Ikutan suara bergantung pada peranti, bahasa, mikrofon dan bilik anda. Ia boleh hilang tempat. Berlatihlah dengan ucapan anda sendiri sebelum hari itu, semak teks selepas mengimbas atau mengimport, dan simpan salinan bercetak untuk apa-apa yang penting.
+    - Anda bertanggungjawab atas apa yang anda sebut dan atas hak anda menggunakan teks yang anda tambah.
+  - h: Pembelian dan bayaran balik
+    p:
+    - Pembayaran dan bayaran balik dikendalikan oleh Apple di bawah terma App Store. Anda boleh meminta bayaran balik daripada Apple di reportaproblem.apple.com.
+  - h: Liabiliti
+    p:
+    - Kami menjaga {app} dengan teliti, tetapi ia disediakan seadanya. Setakat yang dibenarkan undang-undang, kami tidak bertanggungjawab atas kerugian yang disebabkan oleh kegagalannya pada hari itu. Tiada apa di sini mengehadkan hak yang anda miliki sebagai pengguna.
+  - h: Laman web ini
+    p:
+    - Teks, gambar dan reka bentuk adalah milik kami; sila jangan menyalinnya tanpa bertanya. Pautan ke laman lain bukan tanggungjawab kami.
+  - h: Undang-undang
+    p:
+    - Terma ini ditadbir oleh undang-undang England dan Wales. Jika anda tinggal di tempat lain, anda kekal dengan perlindungan yang diberikan oleh undang-undang negara anda.

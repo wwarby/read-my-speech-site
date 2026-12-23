@@ -1,0 +1,278 @@
+meta:
+  locale: ro_RO
+  title: '{app}: teleprompter care urmărește vocea'
+  description: 'Teleprompter pentru discursul de nuntă, toast sau elogiul funebru: textul urmărește vocea pe iPhone, iPad și Mac. O plată, fără abonament.'
+  og_title: Ridicați-vă, începeți să vorbiți și nu vă pierdeți niciodată locul
+  og_description: Discursul dumneavoastră pe telefon, în ritmul vocii. Pentru cavaleri și domnișoare de onoare, părinții mirilor, elogii funebre, pensionări și discursuri de la serviciu.
+  og_image_alt: Un discurs pe telefon, cu cuvântul rostit luminat
+  privacy_description: 'Ce fac {app} și acest site cu informațiile dumneavoastră. Pe scurt: discursul și vocea dumneavoastră rămân pe dispozitiv.'
+  terms_description: Termenii de utilizare a {app} și ai acestui site.
+  support_description: Ajutor pentru {app}, răspunsuri la întrebările frecvente și un formular de contact.
+nav:
+  skip: Treceți la conținut
+  home: Pagina principală {app}
+  how: Cum funcționează
+  layouts: Afișări
+  pricing: Preț
+  faq: Întrebări
+  support: Asistență
+  language: Limba
+store:
+  soon: În curând în App Store
+  download: Descărcați din App Store
+  devices: Pentru iPhone, iPad și Mac
+hero:
+  title: Ridicați-vă, începeți să vorbiți, <em>și nu vă pierdeți niciodată locul.</em>
+  lede: '{app} vă ascultă cât timp țineți discursul și păstrează cuvintele în ritm cu vocea dumneavoastră. Priviți în sus oricând doriți. Când reveniți la text, locul dumneavoastră este luminat.'
+  note: Gratuit de încercat. O plată de {price} le deblochează pe toate. Fără abonament.
+  see: Vedeți cum urmărește o voce
+demo:
+  label: O demonstrație a ecranului de vorbire
+  titles:
+  - Discurs de cavaler de onoare
+  - Rămas bun la pensionare
+  - Toast de aniversare
+  speech:
+  - Doamnelor și domnilor,
+  - pentru cei dintre dumneavoastră care nu mă cunoașteți,
+  - numele meu este Andrei,
+  - și am avut marea onoare
+  - să fiu cel mai bun prieten al lui Daniel
+  - de douăzeci și doi de ani.
+  - ''
+  - L-am cunoscut pe Daniel
+  - în prima zi de școală.
+  - Purta un pulover
+  - cu trei mărimi prea mare,
+  - și mi-a spus,
+  - cu deplină încredere,
+  - că va deveni astronaut.
+  - ''
+  - Nu este astronaut.
+  - Dar este cel mai loial prieten
+  - pe care și-l poate dori cineva.
+  - ''
+  - Așadar, vă rog să vă ridicați
+  - și să ridicați paharele.
+  - Pentru Daniel și Ioana!
+  adlib: „…și sincer, ar fi trebuit să vedeți puloverul acela.”
+  mic_listening: Încă ascultă
+  mic_pace: Vă păstrez ritmul
+  mic_waiting: Vă aștept
+  mic_off: Așteaptă să vorbiți
+follow:
+  kicker: Vă urmărește
+  title: Cuvintele se mișcă atunci când vă mișcați dumneavoastră
+  intro: 'Nu trebuie setată nicio viteză de derulare, nu există telecomandă și nimeni nu vă ține notițele. Încercați: aceleași momente apar în orice discurs real.'
+  read: Citiți cu voce tare
+  read_text: Cuvântul pe care îl rostiți se aprinde, iar rândul următor vine spre dumneavoastră, în ritmul dumneavoastră, oricum ați vorbi.
+  pause: Faceți o pauză pentru râs
+  pause_text: Un râs, o înghițitură de apă, un nod în gât. Cuvintele rămân exact unde sunt până continuați.
+  adlib: Ieșiți din text
+  adlib_text: Spuneți ceva care nu este scris. Cuvintele stau pe loc și, când reveniți la discurs, acesta vă regăsește.
+  noise: Sala se animă
+  noise_text: Dacă nu vă aude peste aplauze, cuvintele merg mai departe în ritmul obișnuit și se așază din nou la locul lor când vă aude din nou.
+  note: Atingeți sau derulați cuvintele și acestea nu se mai mișcă singure până când vă aude din nou. Funcționează și o tastatură sau un telecomandă de prezentare.
+layouts:
+  kicker: Citiți-l cum vă place
+  title: Patru moduri de a vedea aceleași cuvinte
+  intro: Alegeți-l pe cel la care vă puteți uita rapid și vă puteți regăsi locul. Schimbați dimensiunea textului în timp ce priviți.
+  phrases: Fraze
+  phrases_text: Un rând pentru fiecare respirație
+  thought: O idee
+  thought_text: Doar ce spuneți acum
+  cards: Fișe
+  cards_text: Se mișcă singur, câte o idee pe rând
+  page: Pagină întreagă
+  page_text: Paragrafe obișnuite
+  size: Dimensiunea textului
+sources:
+  kicker: Aducerea discursului
+  title: Oriunde se află acum
+  intro: Aplicația întreabă, cu cuvinte obișnuite, unde este discursul și deschide instrumentul potrivit.
+  copied: Am copiat-o
+  copied_text: Lipiți-l din notițe, dintr-un mesaj sau de oriunde altundeva.
+  file: Într-un fișier
+  file_text: Word, PDF, notițe de vorbitor din PowerPoint, pagini web, cărți electronice și altele.
+  email: Într-un e-mail sau mesaj
+  email_text: Vă arată cele două sau trei atingeri de care aveți nevoie.
+  paper: Pe hârtie
+  paper_text: Scanați paginile cu camera iPhone-ului sau iPad-ului și verificați rezultatul.
+  photo: Într-o fotografie
+  photo_text: Alegeți fotografiile paginilor, în ordine.
+  write: Nu este scris încă
+  write_text: Scrieți-l sau dictați-l chiar acolo.
+occasions:
+  kicker: Un discurs care contează
+  title: Făcut pentru ziua pe care o trăiți o singură dată
+  intro: Majoritatea celor care folosesc {app} nu sunt vorbitori. Au un singur discurs și vor ca acesta să iasă bine.
+  items:
+  - name: Cavaler și domnișoară de onoare
+    line: Pentru cei dintre dumneavoastră care nu mă cunoașteți…
+  - name: Părinții mirilor
+    line: Din ziua în care te-ai născut…
+  - name: Elogiu funebru
+    line: Ne-ar fi spus, cu siguranță, tuturor să fim scurți.
+  - name: Pensionare
+    line: Treizeci de ani și o singură imprimantă stricată.
+  - name: Premii
+    line: Nu mi-aș fi imaginat că voi sta aici.
+  - name: Conferințe și predici
+    line: Acum optsprezece luni, ne-am pus o întrebare simplă.
+private:
+  kicker: Ale dumneavoastră
+  title: Cuvintele dumneavoastră nu părăsesc niciodată telefonul
+  text: Ascultarea are loc pe dispozitiv, folosind recunoașterea vocală Apple. Fără cont, fără încărcarea discursului sau a vocii dumneavoastră, și funcționează offline odată ce limba este pregătită.
+  one: Fără cont
+  two: Fără reclame
+  three: Funcționează offline
+check:
+  title: O verificare rapidă înainte de a vă ridica
+  items:
+  - name: Microfon
+    line: Vă poate auzi.
+  - name: Discursul dumneavoastră
+    line: Salvat aici, fără să fie nevoie de internet.
+  - name: Baterie
+    line: Suficientă pentru discurs.
+  - name: Una pentru dumneavoastră
+    line: Activați Modul Silențios și Nu deranja.
+  text: Ecranul rămâne aprins cât timp vorbiți.
+pricing:
+  kicker: Preț
+  title: Plătiți o dată, pentru discursul unic
+  free_name: Gratuit
+  free_price: Gratuit
+  free_points:
+  - Adăugați, importați și editați câte discursuri doriți
+  - Toate cele patru moduri de afișare
+  - Urmărește vocea pentru primele {words} cuvinte din fiecare discurs
+  full_name: Totul
+  full_price: '{price}'
+  full_once: o dată
+  full_points:
+  - Urmărește vocea până la ultimul cuvânt
+  - iPhone, iPad și Mac, cu o singură achiziție
+  - Partajat cu familia prin Partajarea în familie
+  - Fără abonament, niciodată
+  note: Prețurile variază în funcție de țară; App Store vă arată prețul din țara dumneavoastră.
+faq:
+  title: Întrebări
+  items:
+  - q: Este un teleprompter?
+    a: 'Da, unul care nu are nevoie de viteză de derulare și de telecomandă. Este făcut pentru o singură persoană care ține un discurs: un discurs de cavaler de onoare, un toast, un elogiu funebru, o predică sau o prezentare la serviciu. În loc de fișe, aveți propriile cuvinte, cu locul dumneavoastră luminat.'
+  - q: Chiar urmărește vocea mea?
+    a: Da. Ascultă pe dispozitiv și potrivește ce spuneți cu textul dumneavoastră, așa că merge în ritmul dumneavoastră, așteaptă când faceți o pauză și vă regăsește după o digresiune.
+  - q: Am nevoie de internet?
+    a: 'Doar pentru pregătire: dispozitivul poate avea nevoie să descarce o dată limba de recunoaștere vocală Apple. După aceea, funcționează fără semnal, ceea ce e util în sălile din sate.'
+  - q: Ce limbi poate urmări?
+    a: Aplicația stabilește în ce limbă este discursul dumneavoastră și oferă limbile pe care le poate urmări pe dispozitiv. Puteți schimba limba pe pagina discursului și o puteți verifica gratuit înainte de ziua cea mare.
+  - q: Ce se întâmplă dacă sala e gălăgioasă?
+    a: Țineți telefonul aproape sau prindeți de haine un microfon mic. Dacă nu vă aude, cuvintele merg mai departe în ritmul obișnuit până când vă aude.
+  - q: Este un abonament?
+    a: Nu. Se poate încerca gratuit, iar o plată de {price} deblochează întregul discurs pe toate dispozitivele dumneavoastră.
+  - q: Unde ajunge discursul meu?
+    a: Nicăieri. Discursurile și vocea dumneavoastră rămân pe dispozitiv. Singurul lucru care pleacă este un mesaj către asistență, dacă alegeți să îl trimiteți.
+  - q: Pot să-l folosesc pentru un video sau o prezentare?
+    a: Este făcut pentru vorbit într-o sală. Nu înregistrează video și nu face subtitrări. Puteți citi cu el notițele vorbitorului din PowerPoint.
+final:
+  title: Mergeți și susțineți-l
+  text: Exersați la masa din bucătărie, apoi ridicați-vă știind că nu vă veți pierde locul.
+footer:
+  more_by: Mai multe de la William Warby
+  privacy: Confidențialitate
+  terms: Termeni
+  support: Asistență
+  copyright: © {year} {developer}
+  trademark: iPhone, iPad, Mac și App Store sunt mărci comerciale ale Apple Inc.
+support:
+  title: Asistență
+  intro: Ceva nu funcționează sau ați dori ca aplicația să facă altceva? Spuneți-ne. Fiecare mesaj este citit de o persoană.
+  questions: Întrebări frecvente
+  form_title: Trimiteți un mesaj
+  kind: Despre ce este vorba
+  kind_question: Întrebare
+  kind_bug: Problemă
+  kind_idea: Idee
+  name: Numele dumneavoastră
+  email: Adresa dumneavoastră de e-mail
+  message: Mesaj
+  message_hint: Ce s-a întâmplat și ce așteptați?
+  files: Fotografii sau fișiere
+  files_add: Adăugați fișiere
+  files_hint: 'Până la 5 fișiere, 10 MB în total: fotografii, video, PDF sau zip.'
+  remove: Eliminați
+  send: Trimiteți
+  sending: Se trimite…
+  privacy_note: Folosim ce trimiteți doar ca să vă răspundem.
+  sent_title: Mesaj trimis
+  sent_text: Mulțumim. Vă vom răspunde prin e-mail.
+  again: Trimiteți altul
+  err_required: Completați, vă rugăm, numele, adresa de e-mail și mesajul.
+  err_email: Această adresă de e-mail nu pare corectă.
+  err_big: 'Fișierele sunt prea mari: maximum 5 fișiere și 10 MB.'
+  err_type: Acest tip de fișier nu poate fi trimis.
+  err_captcha: Nu am putut verifica dacă sunteți om. Încercați din nou, vă rugăm.
+  err_rate: Prea multe mesaje chiar acum. Așteptați, vă rugăm, un minut.
+  err_failed: Nu a reușit. Încercați din nou, vă rugăm.
+  err_offline: Nu a reușit. Verificați conexiunea și încercați din nou.
+notfound:
+  title: Pagina nu a fost găsită
+  body: Pagina aceasta a ieșit din scenariu.
+  home: Înapoi la început
+privacy:
+  title: Confidențialitate
+  updated: 'Ultima actualizare: {date}'
+  lede: Discursul și vocea dumneavoastră rămân pe dispozitiv. Nu există cont și nu există reclame. Detaliile urmează.
+  sections:
+  - h: Cine suntem
+    p:
+    - '{app} este realizată de {developer}, un dezvoltator independent din Regatul Unit, care este operatorul celor puține informații descrise aici. Pentru a lua legătura, folosiți formularul de pe pagina de asistență.'
+  - h: Aplicația
+    p:
+    - Discursurile dumneavoastră sunt păstrate pe dispozitiv. Pentru a urmări vocea dumneavoastră, aplicația folosește microfonul și recunoașterea vocală Apple, pe dispozitiv. Ce spuneți nu ne este trimis și nu este stocat de noi. Dacă dispozitivul are nevoie de o limbă pentru vorbire, o descarcă de la Apple.
+    - Camera este folosită doar dacă alegeți să scanați pagini, iar fotografiile doar dacă le alegeți dumneavoastră. Scanările și fotografiile sunt citite pe dispozitiv.
+    - Achizițiile sunt gestionate de Apple. Nu vedem niciodată datele dumneavoastră de plată.
+  - h: Versiuni de test
+    p:
+    - Versiunile de test ale aplicației, cum sunt cele instalate prin TestFlight, pot înregistra vocea dumneavoastră și modul în care s-a mișcat textul, pentru a îmbunătăți aplicația. După o înregistrare, alegeți dumneavoastră dacă o trimiteți sau o ștergeți. Versiunile din App Store nu înregistrează niciodată.
+  - h: Mesaje către asistență
+    p:
+    - Dacă trimiteți un mesaj din aplicație sau de pe acest site, primim ce scrieți, numele și adresa de e-mail, dacă le dați, orice fotografii sau fișiere atașate și, din aplicație, versiunea acesteia, modelul dispozitivului, sistemul de operare și limba; de pe site, browserul și țara. Mesajul ajunge în căsuța noastră de e-mail prin Cloudflare și Resend. Îl păstrăm atât cât avem nevoie ca să vă ajutăm și îl ștergem la cerere.
+  - h: Acest site
+    p:
+    - Site-ul este găzduit de GitHub Pages, care înregistrează adresele IP ale vizitatorilor din motive de securitate. Formularul de contact folosește Cloudflare Turnstile pentru a ține departe spamul. Dacă ceva nu funcționează pe o pagină, un raport de eroare ajunge la Sentry fără date personale.
+    - 'Numărăm vizitele cu propria noastră statistică fără cookie-uri, pe Cloudflare: ce pagini sunt citite, de pe ce site și din ce țară și pe ce dimensiune de ecran. Nimic nu este stocat pe dispozitivul dumneavoastră și nimic nu vă identifică. Nu setăm cookie-uri.'
+    - Dacă alegeți o limbă din meniu, browserul dumneavoastră o reține pe dispozitiv.
+  - h: Drepturile dumneavoastră
+    p:
+    - Conform legislației britanice și europene privind protecția datelor, puteți cere o copie a informațiilor despre dumneavoastră, puteți cere să le corectăm sau să le ștergem ori puteți obiecta la utilizarea lor. Ne bazăm pe interesul nostru legitim de a vă răspunde, de a menține site-ul și de a-l ține în siguranță. Puteți depune o plângere la Information Commissioner’s Office din Regatul Unit sau la autoritatea locală de protecție a datelor.
+  - h: Modificări
+    p:
+    - Dacă acest lucru se schimbă, vom actualiza această pagină și data de mai sus.
+  optout: Nu număra vizitele mele
+  optout_done: Vizitele dumneavoastră nu mai sunt numărate.
+terms:
+  title: Termeni de utilizare
+  updated: 'Ultima actualizare: {date}'
+  lede: Termeni simpli pentru utilizarea {app} și a acestui site.
+  sections:
+  - h: Aplicația
+    p:
+    - '{app} vă este licențiată în baza contractului standard de licență pentru utilizatorul final al Apple, care se aplică alături de acești termeni. O singură achiziție deblochează urmărirea vocii pentru fiecare discurs pe dispozitivele Apple conectate la contul dumneavoastră și pe cele ale familiei, prin Partajarea în familie.'
+  - h: Utilizarea
+    p:
+    - Urmărirea vocii depinde de dispozitivul dumneavoastră, de limbă, de microfon și de sală. Poate să-și piardă locul. Exersați cu propriul discurs înainte de ziua respectivă, verificați textul după scanare sau import și păstrați o copie tipărită pentru tot ce contează.
+    - Sunteți responsabil pentru ce spuneți și pentru dreptul de a folosi textul pe care îl adăugați.
+  - h: Achiziții și rambursări
+    p:
+    - Plățile și rambursările sunt gestionate de Apple, în baza termenilor App Store. Puteți cere o rambursare de la Apple la reportaproblem.apple.com.
+  - h: Răspundere
+    p:
+    - Avem grijă de {app}, dar aceasta este furnizată așa cum este. În măsura permisă de lege, nu răspundem pentru pierderi cauzate de eșecul ei în ziua cea mare. Nimic din acestea nu limitează drepturile pe care le aveți ca și consumator.
+  - h: Acest site
+    p:
+    - Textele, fotografiile și designul ne aparțin; vă rugăm să nu le copiați fără să ne întrebați. Linkurile către alte site-uri nu sunt responsabilitatea noastră.
+  - h: Legea
+    p:
+    - Acești termeni sunt guvernați de legea Angliei și Țării Galilor. Dacă locuiți în altă parte, păstrați protecțiile pe care vi le oferă propria lege.

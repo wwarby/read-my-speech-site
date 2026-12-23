@@ -1,0 +1,291 @@
+# English. Every other language file mirrors these keys.
+# Placeholders, filled from _config.yml at build time, never translated:
+#   {app} the product name, {price} the unlock price, {words} the free word count,
+#   {developer} William Warby, {year}, {date}
+# <em> and <strong> are allowed inside text and kept as markup.
+
+meta:
+  locale: en_GB
+  title: "{app}: teleprompter app that follows your voice"
+  description: "A voice-scrolling teleprompter for your wedding speech, toast or eulogy. The words follow your voice on iPhone, iPad and Mac. One payment, no subscription."
+  og_title: "Stand up, start talking, never lose your place"
+  og_description: "Your speech on your phone, moving with your voice. For best men, parents of the couple, eulogies, retirements and work talks."
+  og_image_alt: "A speech on a phone with the word being spoken lit"
+  privacy_description: "What {app} and this website do with your information. Short version: your speech and your voice stay on your device."
+  terms_description: "The terms for using {app} and this website."
+  support_description: "Help with {app}, answers to common questions, and a form to get in touch."
+
+nav:
+  skip: Skip to content
+  home: "{app} home"
+  how: How it works
+  layouts: Layouts
+  pricing: Price
+  faq: Questions
+  support: Support
+  language: Language
+
+store:
+  soon: Coming soon to the App Store
+  download: Download on the App Store
+  devices: For iPhone, iPad and Mac
+
+hero:
+  title: "Stand up, start talking, <em>never lose your place.</em>"
+  lede: "{app} listens while you give your speech and keeps the words in step with your voice. Look up whenever you like. When you look back, your place is lit."
+  note: "Free to try. One payment of {price} unlocks it all. No subscription."
+  see: See it follow a voice
+
+# The demonstration speech. Each line is one breath; a blank entry is a paragraph break.
+# Translate as natural speech, with names that sound at home in the language.
+demo:
+  label: A demonstration of the speaking screen
+  titles: [Best man speech, Retirement farewell, Anniversary toast]
+  speech:
+    - "Ladies and gentlemen,"
+    - "for those of you who don’t know me,"
+    - "my name is Tom,"
+    - "and I have had the great privilege"
+    - "of being Daniel’s best friend"
+    - "for twenty-two years."
+    - ""
+    - "I first met Daniel"
+    - "on our first day at school."
+    - "He was wearing a jumper"
+    - "three sizes too big,"
+    - "and he told me,"
+    - "with total confidence,"
+    - "that he was going to be an astronaut."
+    - ""
+    - "He is not an astronaut."
+    - "But he is the most loyal friend"
+    - "anyone could ask for."
+    - ""
+    - "So please stand,"
+    - "and raise your glasses."
+    - "To Daniel and Sophie."
+  adlib: "“…and honestly, you should have seen that jumper.”"
+  mic_listening: Still listening
+  mic_pace: Keeping your pace
+  mic_waiting: Waiting for you
+  mic_off: Listening for you
+
+follow:
+  kicker: It follows you
+  title: The words move when you do
+  intro: "No scrolling speed to set, no remote, nobody holding your notes. Try it: the same moments happen in every real speech."
+  read: Read it aloud
+  read_text: "The word you’re saying lights up and the next line comes to meet you, at your speed, however you say it."
+  pause: Stop for a laugh
+  pause_text: "A laugh, a sip of water, a lump in the throat. The words stay exactly where they are until you carry on."
+  adlib: Go off script
+  adlib_text: "Say something that isn’t written down. The words hold still, and when you come back to your speech, it finds you."
+  noise: The room gets loud
+  noise_text: "If it can’t hear you over the applause, the words keep going at your usual pace, then settle back to your place when it hears you again."
+  note: "Touch or scroll the words and they stop moving on their own until it hears you again. A keyboard or slide clicker works too."
+
+layouts:
+  kicker: Read it your way
+  title: Four ways to see the same words
+  intro: "Pick the one you can glance at and find your place in at once. Change the text size while you look."
+  phrases: Phrases
+  phrases_text: A line for each breath
+  thought: One thought
+  thought_text: Only what you’re saying now
+  cards: Cards
+  cards_text: "Turns itself, one idea at a time"
+  page: Full page
+  page_text: Ordinary paragraphs
+  size: Text size
+
+sources:
+  kicker: Getting your speech in
+  title: Wherever it is now
+  intro: "The app asks where your speech is, in everyday words, and opens the right tool."
+  copied: I’ve copied it
+  copied_text: Paste it from notes, a message or anywhere else.
+  file: In a file
+  file_text: "Word, PDF, PowerPoint speaker notes, web pages, e-books and more."
+  email: In an email or message
+  email_text: "It shows you the two or three taps you need."
+  paper: On paper
+  paper_text: "Scan the pages with your iPhone or iPad camera and check the result."
+  photo: In a photo
+  photo_text: Choose pictures of the pages, in order.
+  write: Not written yet
+  write_text: Type it or dictate it right there.
+
+occasions:
+  kicker: One speech that matters
+  title: Made for the day you only get once
+  intro: "Most people who use {app} are not speakers. They have one speech, and they want it to go well."
+  items:
+    - { name: Best man and maid of honour, line: "For those of you who don’t know me…" }
+    - { name: Parents of the couple, line: "From the day you were born…" }
+    - { name: Eulogy, line: "She would have told every one of us to keep it short." }
+    - { name: Retirement, line: "Thirty years, and only one broken printer." }
+    - { name: Awards, line: "I did not expect to be standing here." }
+    - { name: Talks and sermons, line: "Eighteen months ago, we asked a simple question." }
+
+private:
+  kicker: Yours
+  title: Your words never leave your phone
+  text: "Listening happens on your device, using Apple’s speech recognition. No account, no upload of your speech or your voice, and it works offline once your language is ready."
+  one: No account
+  two: No adverts
+  three: Works offline
+
+check:
+  title: A quick check before you stand up
+  items:
+    - { name: Microphone, line: It can hear you. }
+    - { name: Your speech, line: "Saved here, no internet needed." }
+    - { name: Battery, line: Enough to see you through. }
+    - { name: One for you, line: Turn on Silent Mode and Do Not Disturb. }
+  text: "The screen stays awake while you speak."
+
+pricing:
+  kicker: Price
+  title: Pay once, for the one speech
+  free_name: Free
+  free_price: Free
+  free_points:
+    - Add, import and edit as many speeches as you like
+    - All four layouts
+    - "It follows your voice for the first {words} words of each speech"
+  full_name: Everything
+  full_price: "{price}"
+  full_once: once
+  full_points:
+    - It follows your voice to the very last word
+    - "iPhone, iPad and Mac, with one purchase"
+    - "Shared with your family through Family Sharing"
+    - No subscription, ever
+  note: Prices vary by country; the App Store shows yours.
+
+faq:
+  title: Questions
+  items:
+    - q: Is it a teleprompter?
+      a: "Yes, one that needs no scrolling speed and no remote. It is made for one person giving a speech: a best man or maid of honour speech, a toast, a eulogy, a sermon or a talk at work. Instead of cue cards, you have your own words, with your place lit."
+    - q: Does it really follow my voice?
+      a: "Yes. It listens on your device and matches what you say to your script, so it moves at your speed, waits when you pause and finds you again after an ad-lib."
+    - q: Do I need the internet?
+      a: "Only to get ready: your device may need to download Apple’s speech language once. After that, it works with no signal, which is handy in village halls."
+    - q: Which languages can it follow?
+      a: "The app works out which language your speech is in and offers the ones it can follow on your device. You can change it on the speech’s page, and check it with a free try before the day."
+    - q: What if the room is noisy?
+      a: "Keep the phone close, or clip a small microphone to your clothes. If it can’t hear you, the words move on at your usual pace until it can."
+    - q: Is it a subscription?
+      a: "No. It is free to try, and one payment of {price} unlocks the whole of every speech on all your devices."
+    - q: Where does my speech go?
+      a: "Nowhere. Your speeches and your voice stay on your device. The only thing that leaves is a support message, if you choose to send one."
+    - q: Can I use it for a video or a presentation?
+      a: "It is made for speaking in a room. It doesn’t record video or make captions. You can read your PowerPoint speaker notes with it."
+
+final:
+  title: Go and give it
+  text: "Practise at the kitchen table, then stand up knowing you won’t lose your place."
+
+footer:
+  more_by: More by William Warby
+  privacy: Privacy
+  terms: Terms
+  support: Support
+  copyright: "© {year} {developer}"
+  trademark: "iPhone, iPad, Mac and App Store are trademarks of Apple Inc."
+
+support:
+  title: Support
+  intro: "Something not working, or something you’d like the app to do? Tell us. A person reads every message."
+  questions: Common questions
+  form_title: Send a message
+  kind: What it’s about
+  kind_question: Question
+  kind_bug: Problem
+  kind_idea: Idea
+  name: Your name
+  email: Your email address
+  message: Message
+  message_hint: What happened, and what did you expect?
+  files: Pictures or files
+  files_add: Add files
+  files_hint: "Up to 5 files, 10 MB in total: pictures, video, PDF or zip."
+  remove: Remove
+  send: Send
+  sending: Sending…
+  privacy_note: "We use what you send only to answer you."
+  sent_title: Message sent
+  sent_text: "Thank you. We’ll reply by email."
+  again: Send another
+  err_required: Please fill in your name, email address and message.
+  err_email: That email address doesn’t look right.
+  err_big: "The files are too large: 5 files and 10 MB at most."
+  err_type: That kind of file can’t be sent.
+  err_captcha: We couldn’t check that you’re human. Please try again.
+  err_rate: Too many messages just now. Please wait a minute.
+  err_failed: It didn’t go through. Please try again.
+  err_offline: It didn’t go through. Check your connection and try again.
+
+notfound:
+  title: Page not found
+  body: That page has wandered off script.
+  home: Back to the start
+
+privacy:
+  title: Privacy
+  updated: "Last updated {date}"
+  lede: "Your speech and your voice stay on your device. There is no account and there are no adverts. The details follow."
+  sections:
+    - h: Who we are
+      p:
+        - "{app} is made by {developer}, an independent developer in the United Kingdom, who is the controller of the little information described here. To get in touch, use the form on the support page."
+    - h: The app
+      p:
+        - "Your speeches are kept on your device. To follow your voice, the app uses your microphone and Apple’s speech recognition on the device. What you say is not sent to us or stored by us. If your device needs a speech language, it downloads it from Apple."
+        - "The camera is used only if you choose to scan pages, and photos only if you choose them. Scans and photos are read on your device."
+        - "Purchases are handled by Apple. We never see your payment details."
+    - h: Test versions
+      p:
+        - "Test versions of the app, such as those installed through TestFlight, can record your voice and how the text moved, to improve the app. After a recording you choose whether to send it or delete it. Versions from the App Store never record."
+    - h: Support messages
+      p:
+        - "If you send a message from the app or this website, we receive what you write, your name and email address if you give them, any pictures or files you attach, and, from the app, its version, your device model, operating system and language; from the website, your browser and country. The message is delivered to our mailbox through Cloudflare and Resend. We keep it for as long as we need it to help you, and delete it on request."
+    - h: This website
+      p:
+        - "The site is hosted on GitHub Pages, which logs visitors’ IP addresses for security. The contact form uses Cloudflare Turnstile to keep out spam. If something on a page breaks, an error report goes to Sentry without personal data."
+        - "We count visits with our own cookie-free statistics on Cloudflare: which pages are read, from which site and country, and on what size of screen. Nothing is stored on your device and nothing identifies you. We set no cookies."
+        - "If you pick a language from the menu, your browser remembers it on your device."
+    - h: Your rights
+      p:
+        - "Under UK and EU data protection law you can ask for a copy of information about you, ask us to correct or delete it, or object to its use. We rely on our legitimate interest in answering you, running the site and keeping it safe. You can complain to the Information Commissioner’s Office in the UK or your local authority."
+    - h: Changes
+      p:
+        - "If this changes, we’ll update this page and the date above."
+  optout: Don’t count my visits
+  optout_done: Your visits are no longer counted.
+
+terms:
+  title: Terms of use
+  updated: "Last updated {date}"
+  lede: "Plain terms for using {app} and this website."
+  sections:
+    - h: The app
+      p:
+        - "{app} is licensed to you under Apple’s standard end user licence agreement, which applies alongside these terms. One purchase unlocks voice following for every speech on the Apple devices signed in to your account, and your family’s through Family Sharing."
+    - h: Using it
+      p:
+        - "Voice following depends on your device, your language, your microphone and the room. It can lose its place. Practise with your own speech before the day, check the text after scanning or importing, and keep a printed copy of anything that matters."
+        - "You are responsible for what you say and for having the right to use the text you add."
+    - h: Purchases and refunds
+      p:
+        - "Payment and refunds are handled by Apple under the App Store’s terms. You can ask Apple for a refund at reportaproblem.apple.com."
+    - h: Liability
+      p:
+        - "We take care over {app}, but it is provided as it is. As far as the law allows, we are not liable for losses caused by it failing on the day. Nothing here limits rights you have as a consumer."
+    - h: This website
+      p:
+        - "The text, pictures and design are ours; please don’t copy them without asking. Links to other sites are not our responsibility."
+    - h: Law
+      p:
+        - "These terms are governed by the law of England and Wales. If you live elsewhere, you keep the protections your own law gives you."

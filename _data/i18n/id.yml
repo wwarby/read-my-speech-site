@@ -1,0 +1,278 @@
+meta:
+  locale: id_ID
+  title: '{app}: teleprompter yang mengikuti suara Anda'
+  description: Teleprompter yang mengikuti suara Anda untuk pidato pernikahan, sambutan, atau eulogi. Di iPhone, iPad dan Mac. Sekali bayar, tanpa langganan.
+  og_title: Berdiri, mulai bicara, tak pernah kehilangan tempat
+  og_description: Pidato Anda di ponsel, bergerak mengikuti suara Anda. Untuk pendamping pengantin, orang tua mempelai, eulogi, pensiun, dan presentasi kerja.
+  og_image_alt: Pidato di ponsel dengan kata yang sedang diucapkan menyala
+  privacy_description: 'Apa yang dilakukan {app} dan situs ini dengan informasi Anda. Singkatnya: pidato dan suara Anda tetap di perangkat Anda.'
+  terms_description: Syarat penggunaan {app} dan situs ini.
+  support_description: Bantuan untuk {app}, jawaban atas pertanyaan umum, dan formulir untuk menghubungi kami.
+nav:
+  skip: Lewati ke konten
+  home: Beranda {app}
+  how: Cara kerja
+  layouts: Tata letak
+  pricing: Harga
+  faq: Pertanyaan
+  support: Dukungan
+  language: Bahasa
+store:
+  soon: Segera hadir di App Store
+  download: Unduh di App Store
+  devices: Untuk iPhone, iPad dan Mac
+hero:
+  title: Berdiri, mulai bicara, <em>jangan pernah kehilangan tempat Anda.</em>
+  lede: '{app} mendengarkan saat Anda berpidato dan menjaga kata-kata tetap selaras dengan suara Anda. Angkat pandangan kapan saja. Saat Anda menoleh kembali, tempat Anda menyala.'
+  note: Gratis dicoba. Sekali bayar {price} untuk membuka semuanya. Tanpa langganan.
+  see: Lihat cara kerjanya mengikuti suara
+demo:
+  label: Contoh layar saat berbicara
+  titles:
+  - Pidato pendamping pengantin pria
+  - Pidato perpisahan pensiun
+  - Sambutan ulang tahun pernikahan
+  speech:
+  - Hadirin yang saya hormati,
+  - bagi yang belum mengenal saya,
+  - nama saya Tom,
+  - dan saya merasa sangat terhormat
+  - menjadi sahabat terdekat Daniel
+  - selama dua puluh dua tahun.
+  - ''
+  - Saya pertama kali bertemu Daniel
+  - pada hari pertama sekolah.
+  - Dia memakai sweter
+  - yang tiga ukuran terlalu besar,
+  - lalu dia bilang kepada saya,
+  - dengan penuh percaya diri,
+  - bahwa dia akan menjadi astronot.
+  - ''
+  - Dia memang bukan astronot.
+  - Tapi dia adalah sahabat paling setia
+  - yang bisa diharapkan siapa pun.
+  - ''
+  - Jadi, mohon berdiri,
+  - dan angkat gelas Anda.
+  - Untuk Daniel dan Sophie.
+  adlib: “…sejujurnya, Anda seharusnya melihat sweter itu.”
+  mic_listening: Masih mendengarkan
+  mic_pace: Mengikuti kecepatan Anda
+  mic_waiting: Menunggu Anda
+  mic_off: Mendengarkan Anda
+follow:
+  kicker: Ia mengikuti Anda
+  title: Kata-kata bergerak saat Anda bergerak
+  intro: 'Tak perlu mengatur kecepatan gulir, tanpa remote, dan tak ada yang memegang catatan Anda. Coba saja: momen yang sama terjadi di setiap pidato sungguhan.'
+  read: Bacakan
+  read_text: Kata yang sedang Anda ucapkan menyala, dan baris berikutnya datang menjemput Anda, mengikuti kecepatan Anda, apa pun cara Anda berbicara.
+  pause: Berhenti untuk tawa
+  pause_text: Tawa, teguk air, atau tenggorokan yang tercekat. Kata-kata tetap di tempatnya sampai Anda melanjutkan.
+  adlib: Keluar dari naskah
+  adlib_text: Ucapkan sesuatu yang tidak tertulis. Kata-kata diam di tempat, dan saat Anda kembali ke pidato, ia akan menemukan Anda.
+  noise: Ruangan yang bising
+  noise_text: Jika tidak bisa mendengar Anda di tengah tepuk tangan, kata-kata tetap berjalan dengan kecepatan biasa Anda, lalu kembali ke tempat Anda saat mendengar Anda lagi.
+  note: Sentuh atau gulir kata-katanya dan kata-kata akan berhenti bergerak sendiri sampai ia mendengar Anda lagi. Papan ketik atau penunjuk slide juga bisa dipakai.
+layouts:
+  kicker: Bacalah dengan cara Anda
+  title: Empat cara melihat kata-kata yang sama
+  intro: Pilih yang bisa Anda lirik lalu langsung menemukan tempat Anda. Ubah ukuran teks saat Anda melihatnya.
+  phrases: Frasa
+  phrases_text: Satu baris untuk setiap napas
+  thought: Satu pikiran
+  thought_text: Hanya yang sedang Anda ucapkan
+  cards: Kartu
+  cards_text: Berganti sendiri, satu gagasan setiap kali
+  page: Halaman penuh
+  page_text: Paragraf biasa
+  size: Ukuran teks
+sources:
+  kicker: Memasukkan pidato Anda
+  title: Di mana pun sekarang berada
+  intro: Aplikasi menanyakan di mana pidato Anda, dengan bahasa sehari-hari, lalu membuka alat yang tepat.
+  copied: Sudah saya salin
+  copied_text: Tempel dari catatan, pesan, atau di mana pun.
+  file: Dalam file
+  file_text: Word, PDF, catatan pembicara PowerPoint, halaman web, e-book, dan lainnya.
+  email: Dalam email atau pesan
+  email_text: Aplikasi menunjukkan dua atau tiga ketukan yang Anda perlukan.
+  paper: Di atas kertas
+  paper_text: Pindai halamannya dengan kamera iPhone atau iPad Anda lalu periksa hasilnya.
+  photo: Dalam foto
+  photo_text: Pilih foto halaman-halamannya, sesuai urutan.
+  write: Belum ditulis
+  write_text: Ketik atau dikte langsung di sana.
+occasions:
+  kicker: Satu pidato yang berarti
+  title: Dibuat untuk hari yang hanya datang sekali
+  intro: Kebanyakan pengguna {app} bukan pembicara. Mereka punya satu pidato, dan ingin pidato itu berjalan baik.
+  items:
+  - name: Pendamping pengantin pria dan wanita
+    line: Bagi yang belum mengenal saya…
+  - name: Orang tua mempelai
+    line: Sejak hari kamu lahir…
+  - name: Eulogi
+    line: Dia pasti sudah meminta kita semua untuk singkat saja.
+  - name: Pensiun
+    line: Tiga puluh tahun, dan hanya satu printer yang rusak.
+  - name: Penghargaan
+    line: Saya tidak menyangka akan berdiri di sini.
+  - name: Ceramah dan khotbah
+    line: Delapan belas bulan lalu, kami mengajukan satu pertanyaan sederhana.
+private:
+  kicker: Milik Anda
+  title: Kata-kata Anda tidak pernah meninggalkan ponsel
+  text: Pendengaran terjadi di perangkat Anda, menggunakan pengenalan ucapan dari Apple. Tanpa akun, tanpa unggah pidato atau suara Anda, dan bekerja luring setelah bahasa Anda siap.
+  one: Tanpa akun
+  two: Tanpa iklan
+  three: Bekerja luring
+check:
+  title: Pemeriksaan singkat sebelum Anda berdiri
+  items:
+  - name: Mikrofon
+    line: Ia bisa mendengar Anda.
+  - name: Pidato Anda
+    line: Tersimpan di sini, tanpa perlu internet.
+  - name: Baterai
+    line: Cukup untuk sampai selesai.
+  - name: Satu untuk Anda
+    line: Aktifkan Mode Senyap dan Jangan Ganggu.
+  text: Layar tetap menyala selama Anda berbicara.
+pricing:
+  kicker: Harga
+  title: Bayar sekali, untuk satu pidato
+  free_name: Gratis
+  free_price: Gratis
+  free_points:
+  - Tambah, impor, dan edit pidato sebanyak yang Anda mau
+  - Keempat tata letak
+  - Ia mengikuti suara Anda untuk {words} kata pertama setiap pidato
+  full_name: Semuanya
+  full_price: '{price}'
+  full_once: sekali
+  full_points:
+  - Ia mengikuti suara Anda sampai kata terakhir
+  - iPhone, iPad dan Mac, dengan satu pembelian
+  - Dibagikan ke keluarga Anda melalui Berbagi Keluarga
+  - Tanpa langganan, selamanya
+  note: Harga berbeda tiap negara; App Store menampilkan harga Anda.
+faq:
+  title: Pertanyaan
+  items:
+  - q: Apakah ini teleprompter?
+    a: 'Ya, yang tidak perlu mengatur kecepatan gulir dan tanpa remote. Dibuat untuk satu orang yang berpidato: pidato pendamping pengantin, sambutan, eulogi, khotbah, atau presentasi di kantor. Alih-alih kartu catatan, Anda punya kata-kata sendiri dengan tempat Anda yang menyala.'
+  - q: Benarkah ia mengikuti suara saya?
+    a: Benar. Ia mendengarkan di perangkat Anda dan mencocokkan ucapan Anda dengan naskah, jadi ia bergerak mengikuti kecepatan Anda, menunggu saat Anda berhenti, dan menemukan Anda lagi setelah berbicara di luar naskah.
+  - q: Apakah perlu internet?
+    a: 'Hanya untuk bersiap: perangkat Anda mungkin perlu mengunduh bahasa pengenalan ucapan Apple sekali saja. Setelah itu, ia bekerja tanpa sinyal, yang sangat berguna di balai desa.'
+  - q: Bahasa apa saja yang bisa diikuti?
+    a: Aplikasi mengenali bahasa pidato Anda dan menawarkan bahasa yang bisa diikuti di perangkat Anda. Anda bisa mengubahnya di halaman pidato, dan memeriksanya dengan percobaan gratis sebelum hari H.
+  - q: Bagaimana jika ruangannya bising?
+    a: Dekatkan ponsel, atau jepit mikrofon kecil di pakaian Anda. Jika tidak bisa mendengar Anda, kata-kata akan terus berjalan dengan kecepatan biasa sampai terdengar.
+  - q: Apakah ini langganan?
+    a: Bukan. Gratis dicoba, dan sekali bayar {price} membuka seluruh pidato di semua perangkat Anda.
+  - q: Ke mana pidato saya pergi?
+    a: Tidak ke mana-mana. Pidato dan suara Anda tetap di perangkat Anda. Satu-satunya yang keluar adalah pesan dukungan, jika Anda memilih mengirimnya.
+  - q: Bisakah dipakai untuk video atau presentasi?
+    a: Ia dibuat untuk berbicara di dalam ruangan. Ia tidak merekam video atau membuat teks terjemahan. Anda bisa membaca catatan pembicara PowerPoint dengannya.
+final:
+  title: Pergi dan sampaikan dengan baik
+  text: Berlatihlah di meja dapur, lalu berdiri dengan yakin bahwa Anda tidak akan kehilangan tempat.
+footer:
+  more_by: Karya lain William Warby
+  privacy: Privasi
+  terms: Syarat
+  support: Dukungan
+  copyright: © {year} {developer}
+  trademark: iPhone, iPad, Mac, dan App Store adalah merek dagang Apple Inc.
+support:
+  title: Dukungan
+  intro: Ada yang tidak berfungsi, atau Anda ingin aplikasi melakukan sesuatu? Beri tahu kami. Seseorang membaca setiap pesan.
+  questions: Pertanyaan umum
+  form_title: Kirim pesan
+  kind: Tentang
+  kind_question: Pertanyaan
+  kind_bug: Masalah
+  kind_idea: Gagasan
+  name: Nama Anda
+  email: Alamat email Anda
+  message: Pesan
+  message_hint: Apa yang terjadi, dan apa yang Anda harapkan?
+  files: Gambar atau berkas
+  files_add: Tambah berkas
+  files_hint: 'Hingga 5 berkas, total 10 MB: gambar, video, PDF, atau zip.'
+  remove: Hapus
+  send: Kirim
+  sending: Mengirim…
+  privacy_note: Kami hanya memakai apa yang Anda kirim untuk membalas Anda.
+  sent_title: Pesan terkirim
+  sent_text: Terima kasih. Kami akan membalas lewat email.
+  again: Kirim pesan lain
+  err_required: Mohon isi nama, alamat email, dan pesan Anda.
+  err_email: Alamat email itu tampaknya tidak benar.
+  err_big: 'Berkas terlalu besar: paling banyak 5 berkas dan 10 MB.'
+  err_type: Jenis berkas itu tidak dapat dikirim.
+  err_captcha: Kami tidak dapat memastikan Anda manusia. Silakan coba lagi.
+  err_rate: Terlalu banyak pesan saat ini. Mohon tunggu sebentar.
+  err_failed: Pesan tidak terkirim. Silakan coba lagi.
+  err_offline: Pesan tidak terkirim. Periksa koneksi Anda lalu coba lagi.
+notfound:
+  title: Halaman tidak ditemukan
+  body: Halaman itu sudah keluar dari naskah.
+  home: Kembali ke awal
+privacy:
+  title: Privasi
+  updated: Terakhir diperbarui {date}
+  lede: Pidato dan suara Anda tetap di perangkat Anda. Tanpa akun dan tanpa iklan. Rinciannya sebagai berikut.
+  sections:
+  - h: Siapa kami
+    p:
+    - '{app} dibuat oleh {developer}, pengembang independen di Britania Raya, yang menjadi pengendali atas informasi kecil yang dijelaskan di sini. Untuk menghubungi kami, gunakan formulir di halaman dukungan.'
+  - h: Aplikasinya
+    p:
+    - Pidato Anda disimpan di perangkat Anda. Untuk mengikuti suara Anda, aplikasi menggunakan mikrofon dan pengenalan ucapan Apple di perangkat. Apa yang Anda ucapkan tidak dikirim atau disimpan oleh kami. Jika perangkat Anda memerlukan bahasa ucapan, perangkat akan mengunduhnya dari Apple.
+    - Kamera hanya dipakai jika Anda memilih memindai halaman, dan foto hanya jika Anda memilihnya. Pindaian dan foto dibaca di perangkat Anda.
+    - Pembelian ditangani oleh Apple. Kami tidak pernah melihat detail pembayaran Anda.
+  - h: Versi uji coba
+    p:
+    - Versi uji coba aplikasi, seperti yang dipasang lewat TestFlight, dapat merekam suara Anda dan cara teks bergerak untuk meningkatkan aplikasi. Setelah rekaman, Anda memilih untuk mengirim atau menghapusnya. Versi dari App Store tidak pernah merekam.
+  - h: Pesan dukungan
+    p:
+    - Jika Anda mengirim pesan dari aplikasi atau situs ini, kami menerima apa yang Anda tulis, nama dan alamat email jika Anda memberikannya, gambar atau berkas yang Anda lampirkan, serta, dari aplikasi, versinya, model perangkat, sistem operasi, dan bahasa; dari situs, peramban dan negara Anda. Pesan dikirim ke kotak surat kami melalui Cloudflare dan Resend. Kami menyimpannya selama masih diperlukan untuk membantu Anda, dan menghapusnya atas permintaan.
+  - h: Situs ini
+    p:
+    - Situs ini di-hosting di GitHub Pages, yang mencatat alamat IP pengunjung demi keamanan. Formulir kontak memakai Cloudflare Turnstile untuk mencegah spam. Jika ada yang rusak di halaman, laporan kesalahan dikirim ke Sentry tanpa data pribadi.
+    - 'Kami menghitung kunjungan dengan statistik kami sendiri di Cloudflare tanpa cookie: halaman yang dibaca, dari situs dan negara mana, serta ukuran layar. Tidak ada yang disimpan di perangkat Anda dan tidak ada yang mengidentifikasi Anda. Kami tidak memasang cookie.'
+    - Jika Anda memilih bahasa dari menu, peramban Anda akan mengingatnya di perangkat Anda.
+  - h: Hak Anda
+    p:
+    - Berdasarkan hukum perlindungan data Britania Raya dan Uni Eropa, Anda dapat meminta salinan informasi tentang Anda, meminta kami memperbaiki atau menghapusnya, atau menolak penggunaannya. Kami mengandalkan kepentingan sah kami untuk menjawab Anda, menjalankan situs, dan menjaganya tetap aman. Anda dapat mengajukan keluhan ke Information Commissioner’s Office di Britania Raya atau otoritas setempat Anda.
+  - h: Perubahan
+    p:
+    - Jika ada perubahan, kami akan memperbarui halaman ini dan tanggal di atas.
+  optout: Jangan hitung kunjungan saya
+  optout_done: Kunjungan Anda tidak lagi dihitung.
+terms:
+  title: Syarat penggunaan
+  updated: Terakhir diperbarui {date}
+  lede: Syarat sederhana untuk menggunakan {app} dan situs ini.
+  sections:
+  - h: Aplikasinya
+    p:
+    - '{app} dilisensikan kepada Anda berdasarkan perjanjian lisensi pengguna akhir standar Apple, yang berlaku bersama syarat ini. Satu pembelian membuka fitur mengikuti suara untuk setiap pidato di perangkat Apple yang masuk ke akun Anda, serta untuk keluarga Anda melalui Berbagi Keluarga.'
+  - h: Penggunaan
+    p:
+    - Fitur mengikuti suara bergantung pada perangkat, bahasa, mikrofon, dan ruangan Anda. Fitur ini bisa kehilangan tempat. Latihlah dengan pidato Anda sendiri sebelum hari H, periksa teks setelah memindai atau mengimpor, dan simpan salinan cetak untuk hal-hal yang penting.
+    - Anda bertanggung jawab atas apa yang Anda ucapkan dan atas hak Anda menggunakan teks yang Anda tambahkan.
+  - h: Pembelian dan pengembalian dana
+    p:
+    - Pembayaran dan pengembalian dana ditangani oleh Apple berdasarkan syarat App Store. Anda dapat meminta pengembalian dana dari Apple di reportaproblem.apple.com.
+  - h: Tanggung jawab
+    p:
+    - Kami memperhatikan {app} dengan saksama, tetapi aplikasi ini disediakan apa adanya. Sejauh diizinkan hukum, kami tidak bertanggung jawab atas kerugian akibat kegagalan aplikasi pada hari H. Tidak ada yang di sini membatasi hak Anda sebagai konsumen.
+  - h: Situs ini
+    p:
+    - Teks, gambar, dan desain adalah milik kami; mohon jangan menyalinnya tanpa izin. Tautan ke situs lain bukan tanggung jawab kami.
+  - h: Hukum
+    p:
+    - Syarat ini tunduk pada hukum Inggris dan Wales. Jika Anda tinggal di tempat lain, Anda tetap memiliki perlindungan yang diberikan hukum negara Anda.

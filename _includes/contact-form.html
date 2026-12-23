@@ -1,0 +1,26 @@
+<h2>{{ t.support.form_title }}</h2>
+<form id="contact-form" class="form" novalidate data-endpoint="{{ site.contact.endpoint }}" data-sitekey="{{ site.contact.turnstile_site_key }}">
+  <fieldset class="seg"><legend>{{ t.support.kind }}</legend>
+    <label><input type="radio" name="kind" value="question" checked><span>{{ t.support.kind_question }}</span></label>
+    <label><input type="radio" name="kind" value="bug"><span>{{ t.support.kind_bug }}</span></label>
+    <label><input type="radio" name="kind" value="idea"><span>{{ t.support.kind_idea }}</span></label>
+  </fieldset>
+  <div class="row">
+    <label class="field">{{ t.support.name }}<input type="text" name="name" autocomplete="name" maxlength="100" required></label>
+    <label class="field">{{ t.support.email }}<input type="email" name="email" autocomplete="email" maxlength="254" required dir="ltr"></label>
+  </div>
+  <label class="field">{{ t.support.message }}<textarea name="message" rows="6" maxlength="10000" required placeholder="{{ t.support.message_hint }}"></textarea></label>
+  <div class="field"><span>{{ t.support.files }}</span>
+    <label class="btn btn--quiet file">{{ t.support.files_add }}<input type="file" id="contact-files" multiple accept="image/*,video/mp4,video/quicktime,video/webm,.heic,.heif,.pdf,.txt,.log,.json,.zip"></label>
+    <small>{{ t.support.files_hint }}</small>
+    <ul id="file-list" data-remove="{{ t.support.remove }}"></ul>
+  </div>
+  <div class="honeypot" aria-hidden="true"><label>Website<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+  <div id="turnstile"></div>
+  <p class="form__error" role="alert" hidden></p>
+  <button class="btn btn--primary" type="submit" data-label="{{ t.support.send }}" data-busy="{{ t.support.sending }}">{{ t.support.send }}</button>
+  <p class="note">{{ t.support.privacy_note }} <a href="{{ base }}/privacy/">{{ t.footer.privacy }}</a></p>
+  {%- assign errors = "required,email,big,type,captcha,rate,failed,offline" | split: "," %}
+  <div hidden id="contact-errors">{% for e in errors %}{% assign k = 'err_' | append: e %}<span data-e="{{ e }}">{{ t.support[k] }}</span>{% endfor %}</div>
+</form>
+<div id="contact-sent" class="sent" tabindex="-1" hidden><h3>{{ t.support.sent_title }}</h3><p>{{ t.support.sent_text }}</p><button type="button" class="btn btn--quiet">{{ t.support.again }}</button></div>

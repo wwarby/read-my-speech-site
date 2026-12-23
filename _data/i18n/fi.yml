@@ -1,0 +1,278 @@
+meta:
+  locale: fi_FI
+  title: '{app}: teleprompteri, joka seuraa ääntäsi'
+  description: Teleprompteri, joka seuraa ääntäsi hääpuheessa, juhlapuheessa tai muistopuheessa. Sanat liikkuvat iPhonessa, iPadissa ja Macissa. Yksi ostos, ei tilausta.
+  og_title: Nouse ylös, aloita puhuminen, älä koskaan menetä paikkaasi
+  og_description: Puheesi puhelimellasi, liikkuen äänesi mukana. Sulhasmiehille, vanhemmille, muistopuheisiin, eläkkeelle jäämisiin ja työpuheisiin.
+  og_image_alt: Puhe puhelimella, ja sana, jota sanotaan, on valaistu
+  privacy_description: 'Mitä {app} ja tämä verkkosivusto tekevät tiedoillesi. Lyhyesti: puheesi ja äänesi pysyvät laitteellasi.'
+  terms_description: Ehdot {app}-sovelluksen ja tämän verkkosivuston käytölle.
+  support_description: Apua {app}-sovellukseen, vastauksia yleisiin kysymyksiin ja lomake yhteydenottoa varten.
+nav:
+  skip: Siirry sisältöön
+  home: '{app} etusivu'
+  how: Näin se toimii
+  layouts: Näkymät
+  pricing: Hinta
+  faq: Kysymyksiä
+  support: Tuki
+  language: Kieli
+store:
+  soon: Tulossa pian App Storeen
+  download: Lataa App Storesta
+  devices: iPhonelle, iPadille ja Macille
+hero:
+  title: Nouse ylös, aloita puhuminen, <em>älä koskaan menetä paikkaasi.</em>
+  lede: '{app} kuuntelee, kun pidät puheesi, ja pitää sanat äänesi tahdissa. Katso ylös niin usein kuin haluat. Kun katsot takaisin, paikkasi on valaistu.'
+  note: Kokeile ilmaiseksi. Yksi maksu {price} avaa kaiken. Ei tilausta.
+  see: Katso, miten se seuraa ääntä
+demo:
+  label: Esimerkki puhenäkymästä
+  titles:
+  - Sulhasmiehen puhe
+  - Eläkkeelle jäämisen hyvästipuhe
+  - Vuosipäivän malja
+  speech:
+  - Hyvät naiset ja herrat,
+  - niille teistä, jotka eivät tunne minua,
+  - nimeni on Tomi,
+  - ja minulla on ollut suuri kunnia
+  - olla Danielin paras ystävä
+  - kahdenkymmenenkahden vuoden ajan.
+  - ''
+  - Tapasin Danielin
+  - ensimmäisenä koulupäivänämme.
+  - Hänellä oli päällään villapaita,
+  - joka oli kolme kokoa liian iso,
+  - ja hän kertoi minulle
+  - täydellä itsevarmuudella,
+  - että hänestä tulee astronautti.
+  - ''
+  - Hänestä ei tullut astronauttia.
+  - Mutta hän on uskollisin ystävä,
+  - jota kukaan voi toivoa.
+  - ''
+  - Joten olkaa hyvä ja nouskaa,
+  - ja nostakaa lasinne.
+  - Malja Danielille ja Sofialle!
+  adlib: “…ja rehellisesti sanottuna, teidän olisi pitänyt nähdä se villapaita.”
+  mic_listening: Yhä kuuntelee
+  mic_pace: Pidän tahtisi
+  mic_waiting: Odottaa sinua
+  mic_off: Odottaa, että puhut
+follow:
+  kicker: Se seuraa sinua
+  title: Sanat liikkuvat, kun sinä liikut
+  intro: 'Ei vieritysnopeutta säädettävänä, ei kaukosäädintä, ei ketään pitämässä muistiinpanojasi. Kokeile: samat hetket tapahtuvat jokaisessa oikeassa puheessa.'
+  read: Lue ääneen
+  read_text: Sana, jonka sanot, syttyy, ja seuraava rivi tulee vastaasi sinun tahdissasi, miten sitä sanotkin.
+  pause: Pysähdy naurun ajaksi
+  pause_text: Naurahdus, kulauksen vettä, kurkussa oleva pala. Sanat pysyvät täsmälleen paikallaan, kunnes jatkat.
+  adlib: Poistu käsikirjoituksesta
+  adlib_text: Sano jotain, mitä ei ole kirjoitettu. Sanat pysyvät paikallaan, ja kun palaat puheeseesi, se löytää sinut.
+  noise: Huone käy kovaääniseksi
+  noise_text: Jos se ei kuule sinua suosionosoitusten yli, sanat jatkavat tavallisella tahdillasi ja asettuvat takaisin paikallesi, kun se kuulee sinut taas.
+  note: Jos kosket sanoihin tai vierität niitä, ne eivät liiku itsestään ennen kuin se kuulee sinut taas. Näppäimistö tai diaesityksen kaukosäädin toimii myös.
+layouts:
+  kicker: Lue omalla tavallasi
+  title: Neljä tapaa nähdä samat sanat
+  intro: Valitse se, johon voit vilkaista ja löytää paikkasi heti. Muuta tekstin kokoa katsoessasi.
+  phrases: Lauseet
+  phrases_text: Rivi jokaiselle hengitykselle
+  thought: Yksi ajatus
+  thought_text: Vain juuri nyt sanomasi
+  cards: Kortit
+  cards_text: Kääntyy itsestään, yksi ajatus kerrallaan
+  page: Koko sivu
+  page_text: Tavalliset kappaleet
+  size: Tekstin koko
+sources:
+  kicker: Puheesi sisään
+  title: Missä se on nyt
+  intro: Sovellus kysyy arkisin sanoin, missä puheesi on, ja avaa oikean työkalun.
+  copied: Kopioin sen
+  copied_text: Liitä se muistiinpanoista, viestistä tai muualta.
+  file: Tiedostossa
+  file_text: Word, PDF, PowerPoint-esitysmuistiinpanot, verkkosivut, e-kirjat ja muuta.
+  email: Sähköpostissa tai viestissä
+  email_text: Se näyttää, mitkä kaksi tai kolme napautusta tarvitset.
+  paper: Paperilla
+  paper_text: Skannaa sivut iPhonen tai iPadin kameralla ja tarkista tulos.
+  photo: Valokuvassa
+  photo_text: Valitse sivujen kuvat järjestyksessä.
+  write: Ei vielä kirjoitettu
+  write_text: Kirjoita se tai sanele se siinä paikassa.
+occasions:
+  kicker: Yksi tärkeä puhe
+  title: Tehty päivää varten, joka tulee vain kerran
+  intro: Useimmat {app}-sovelluksen käyttäjät eivät ole puhujia. Heillä on yksi puhe, ja he haluavat sen sujuvan hyvin.
+  items:
+  - name: Sulhasmies ja morsiusneito
+    line: Niille teistä, jotka eivät tunne minua…
+  - name: Morsiamen ja sulhasen vanhemmat
+    line: Siitä päivästä asti, kun synnyit…
+  - name: Muistopuhe
+    line: Hän olisi kehottanut meitä kaikkia pitämään tämän lyhyenä.
+  - name: Eläkkeelle jääminen
+    line: Kolmekymmentä vuotta ja vain yksi rikkinäinen tulostin.
+  - name: Palkinnot
+    line: En odottanut seisovani tässä.
+  - name: Esitelmät ja saarnat
+    line: Kahdeksantoista kuukautta sitten esitimme yksinkertaisen kysymyksen.
+private:
+  kicker: Sinun
+  title: Sanasi eivät koskaan poistu puhelimestasi
+  text: Kuuntelu tapahtuu laitteellasi Applen puheentunnistuksella. Ei tiliä, ei puheesi tai äänesi lähetystä, ja se toimii ilman verkkoa, kun kielesi on valmis.
+  one: Ei tiliä
+  two: Ei mainoksia
+  three: Toimii ilman verkkoa
+check:
+  title: Nopea tarkistus ennen kuin nouset
+  items:
+  - name: Mikrofoni
+    line: Se kuulee sinut.
+  - name: Puheesi
+    line: Tallennettu tänne, ei tarvita nettiyhteyttä.
+  - name: Akku
+    line: Riittää puheeseen.
+  - name: Yksi sinulle
+    line: Ota Äänetön tila ja Älä häiritse käyttöön.
+  text: Näyttö pysyy hereillä, kun puhut.
+pricing:
+  kicker: Hinta
+  title: Maksa kerran, yhdestä puheesta
+  free_name: Ilmainen
+  free_price: Ilmainen
+  free_points:
+  - Lisää, tuo ja muokkaa niin monta puhetta kuin haluat
+  - Kaikki neljä näkymää
+  - Se seuraa ääntäsi jokaisen puheen ensimmäiset {words} sanaa
+  full_name: Kaikki
+  full_price: '{price}'
+  full_once: kerran
+  full_points:
+  - Se seuraa ääntäsi viimeiseen sanaan asti
+  - iPhone, iPad ja Mac yhdellä ostolla
+  - Jaettu perheesi kanssa Perhejakamisen kautta
+  - Ei tilausta koskaan
+  note: Hinnat vaihtelevat maittain; App Store näyttää sinun hintasi.
+faq:
+  title: Kysymyksiä
+  items:
+  - q: Onko tämä teleprompteri?
+    a: 'On, joka ei tarvitse vierintänopeutta eikä kaukosäädintä. Se on tehty yhdelle ihmiselle, joka pitää puheen: hääpuheeseen tai juhlapuheeseen, muistopuheeseen, saarnaan tai työesitelmään. Korttien sijaan sinulla on omat sanasi, ja paikkasi on valaistu.'
+  - q: Seuraako se todella ääntäni?
+    a: Kyllä. Se kuuntelee laitteellasi ja vertaa sanomaasi käsikirjoitukseesi, joten se liikkuu sinun vauhdillasi, odottaa kun pidät tauon ja löytää sinut taas improvisoinnin jälkeen.
+  - q: Tarvitsenko internetiä?
+    a: 'Vain valmistautuessa: laitteesi saattaa tarvita Applen puhekielen latauksen kerran. Sen jälkeen se toimii ilman signaalia, mikä on kätevää kyläsalissa.'
+  - q: Mitä kieliä se osaa seurata?
+    a: Sovellus selvittää, millä kielellä puheesi on, ja tarjoaa kielet, joita se osaa seurata laitteellasi. Voit vaihtaa kielen puheen sivulla ja tarkistaa sen ilmaisella kokeilulla ennen päivää.
+  - q: Entä jos huone on meluisa?
+    a: Pidä puhelin lähellä tai kiinnitä pieni mikrofoni vaatteeseesi. Jos se ei kuule sinua, sanat etenevät tavallisella tahdillasi, kunnes se kuulee.
+  - q: Onko tämä tilaus?
+    a: Ei. Sen voi kokeilla ilmaiseksi, ja yksi maksu {price} avaa kaikki puheet kaikilla laitteillasi.
+  - q: Minne puheeni menee?
+    a: Ei minnekään. Puheesi ja äänesi pysyvät laitteellasi. Ainoa asia, joka lähtee, on tukiviesti, jos päätät lähettää sellaisen.
+  - q: Voinko käyttää sitä videoon tai esitykseen?
+    a: Se on tehty puhumiseen huoneessa. Se ei tallenna videota eikä tee tekstityksiä. Sillä voit lukea PowerPoint-esitysmuistiinpanosi.
+final:
+  title: Mene ja pidä se
+  text: Harjoittele keittiön pöydän ääressä, ja nouse sitten tietäen, ettet menetä paikkaasi.
+footer:
+  more_by: Lisää William Warbylta
+  privacy: Tietosuoja
+  terms: Käyttöehdot
+  support: Tuki
+  copyright: © {year} {developer}
+  trademark: iPhone, iPad, Mac ja App Store ovat Apple Inc.:n tavaramerkkejä.
+support:
+  title: Tuki
+  intro: Jokin ei toimi, tai haluaisit sovelluksen tekevän jotain? Kerro meille. Ihminen lukee jokaisen viestin.
+  questions: Yleisiä kysymyksiä
+  form_title: Lähetä viesti
+  kind: Mistä on kyse
+  kind_question: Kysymys
+  kind_bug: Ongelma
+  kind_idea: Idea
+  name: Nimesi
+  email: Sähköpostiosoitteesi
+  message: Viesti
+  message_hint: Mitä tapahtui, ja mitä odotit?
+  files: Kuvat tai tiedostot
+  files_add: Lisää tiedostoja
+  files_hint: 'Enintään 5 tiedostoa, 10 Mt yhteensä: kuvat, video, PDF tai zip.'
+  remove: Poista
+  send: Lähetä
+  sending: Lähetetään…
+  privacy_note: Käytämme lähettämääsi vain vastataksemme sinulle.
+  sent_title: Viesti lähetetty
+  sent_text: Kiitos. Vastaamme sähköpostitse.
+  again: Lähetä toinen
+  err_required: Täytä nimesi, sähköpostiosoitteesi ja viestisi.
+  err_email: Tuo sähköpostiosoite ei näytä oikealta.
+  err_big: 'Tiedostot ovat liian suuria: enintään 5 tiedostoa ja 10 Mt.'
+  err_type: Tätä tiedostotyyppiä ei voi lähettää.
+  err_captcha: Emme voineet varmistaa, että olet ihminen. Yritä uudelleen.
+  err_rate: Viestejä on juuri nyt liikaa. Odota minuutti.
+  err_failed: Viesti ei mennyt perille. Yritä uudelleen.
+  err_offline: Viesti ei mennyt perille. Tarkista yhteys ja yritä uudelleen.
+notfound:
+  title: Sivua ei löytynyt
+  body: Tuo sivu on eksynyt käsikirjoituksesta.
+  home: Takaisin alkuun
+privacy:
+  title: Tietosuoja
+  updated: Viimeksi päivitetty {date}
+  lede: Puheesi ja äänesi pysyvät laitteellasi. Tiliä ei ole eikä mainoksia. Yksityiskohdat seuraavat.
+  sections:
+  - h: Keitä olemme
+    p:
+    - '{app} on tehnyt {developer}, itsenäinen kehittäjä Yhdistyneestä kuningaskunnasta, joka on tässä kuvattujen pienten tietojen rekisterinpitäjä. Ota yhteyttä tukisivun lomakkeella.'
+  - h: Sovellus
+    p:
+    - Puheesi tallennetaan laitteellesi. Äänesi seuraamiseen sovellus käyttää mikrofoniasi ja Applen laitteella tapahtuvaa puheentunnistusta. Mitä sanot, ei lähetetä meille eikä meidän tallennettavaksemme. Jos laitteesi tarvitsee puhekielen, se lataa sen Applelta.
+    - Kameraa käytetään vain, jos valitset sivujen skannaamisen, ja kuvia vain, jos valitset ne. Skannaukset ja kuvat luetaan laitteellasi.
+    - Ostot hoitaa Apple. Me emme koskaan näe maksutietojasi.
+  - h: Testiversiot
+    p:
+    - Sovelluksen testiversiot, kuten TestFlightin kautta asennetut, voivat tallentaa äänesi ja sen, miten teksti liikkui, sovelluksen parantamiseksi. Tallenteen jälkeen valitset, lähetätkö sen vai poistatko sen. App Storesta ladatut versiot eivät koskaan tallenna.
+  - h: Tukiviestit
+    p:
+    - Jos lähetät viestin sovelluksesta tai tältä verkkosivustolta, saamme kirjoittamasi viestin, nimesi ja sähköpostiosoitteesi, jos annat ne, mahdolliset liitetyt kuvat tai tiedostot sekä sovelluksesta sen version, laitemallin, käyttöjärjestelmän ja kielen; verkkosivustolta selaimesi ja maasi. Viesti toimitetaan postilaatikkoomme Cloudflaren ja Resendin kautta. Säilytämme sitä niin kauan kuin tarvitsemme sitä auttaaksemme sinua, ja poistamme pyynnöstä.
+  - h: Tämä verkkosivusto
+    p:
+    - Sivusto on GitHub Pagesissa, joka kirjaa kävijöiden IP-osoitteet turvallisuussyistä. Yhteydenottolomake käyttää Cloudflare Turnstilea roskapostin estämiseen. Jos jokin sivulla hajoaa, virheraportti menee Sentryyn ilman henkilötietoja.
+    - 'Laskemme käynnit omalla evästeettömällä tilastoinnillamme Cloudflaressa: mitä sivuja luetaan, mistä sivustolta ja maasta, ja millä näytön koolla. Mitään ei tallenneta laitteellesi, eikä mikään tunnista sinua. Emme aseta evästeitä.'
+    - Jos valitset kielen valikosta, selaimesi muistaa sen laitteellasi.
+  - h: Oikeutesi
+    p:
+    - Ison-Britannian ja EU:n tietosuojalain mukaan voit pyytää jäljennöstä sinusta koskevista tiedoista, pyytää meitä oikaisemaan tai poistamaan ne tai vastustaa niiden käyttöä. Perustamme toimintamme oikeutettuun etuumme vastata sinulle, ylläpitää sivustoa ja pitää se turvallisena. Voit tehdä valituksen Ison-Britannian Information Commissioner’s Officelle tai paikalliselle viranomaisellesi.
+  - h: Muutokset
+    p:
+    - Jos tämä muuttuu, päivitämme tämän sivun ja yllä olevan päivämäärän.
+  optout: Älä laske käyntejäni
+  optout_done: Käyntejäsi ei enää lasketa.
+terms:
+  title: Käyttöehdot
+  updated: Viimeksi päivitetty {date}
+  lede: Selkeät ehdot {app}-sovelluksen ja tämän verkkosivuston käytölle.
+  sections:
+  - h: Sovellus
+    p:
+    - '{app} on lisensoitu sinulle Applen vakiolisenssisopimuksen mukaisesti, joka on voimassa näiden ehtojen rinnalla. Yksi osto avaa äänen seuraamisen kaikille puheille Applen laitteilla, jotka on kirjautunut tiliisi, ja perheesi laitteilla Perhejakamisen kautta.'
+  - h: Käyttö
+    p:
+    - Äänen seuraaminen riippuu laitteestasi, kielestäsi, mikrofonistasi ja huoneesta. Se voi menettää paikkansa. Harjoittele omalla puheellasi ennen päivää, tarkista teksti skannauksen tai tuonnin jälkeen ja pidä tulostettu kopio kaikesta tärkeästä.
+    - Vastaat itse sanomisistasi ja siitä, että sinulla on oikeus käyttää lisäämäsi tekstiä.
+  - h: Ostot ja palautukset
+    p:
+    - Maksut ja palautukset hoitaa Apple App Storen ehtojen mukaisesti. Voit pyytää palautusta Applelta osoitteessa reportaproblem.apple.com.
+  - h: Vastuu
+    p:
+    - Huolehdimme {app}-sovelluksesta, mutta se toimitetaan sellaisena kuin se on. Lain sallimissa rajoissa emme ole vastuussa menetyksistä, jotka johtuvat siitä, että se pettää päivänä. Mikään tässä ei rajoita kuluttajana saamiasi oikeuksia.
+  - h: Tämä verkkosivusto
+    p:
+    - Teksti, kuvat ja ulkoasu ovat meidän; älä kopioi niitä kysymättä. Muiden sivustojen linkit eivät ole meidän vastuullamme.
+  - h: Laki
+    p:
+    - Näihin ehtoihin sovelletaan Englannin ja Walesin lakia. Jos asut muualla, säilytät oman lakisi antamat suojat.

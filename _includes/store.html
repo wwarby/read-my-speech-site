@@ -1,0 +1,5 @@
+{%- if site.store.live -%}
+<a class="btn btn--primary" href="{{ site.store.url }}?ct=site-{{ include.placement }}&amp;mt=8" rel="noopener" data-event="store_click" data-placement="{{ include.placement }}">{{ t.store.download }}</a>
+{%- else -%}
+<span class="soon"><span class="soon__dot" aria-hidden="true"></span>{{ t.store.soon }}</span>
+{%- endif -%}

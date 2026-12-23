@@ -1,0 +1,278 @@
+meta:
+  locale: cs_CZ
+  title: '{app}: teleprompter, který sleduje váš hlas'
+  description: 'Teleprompter, který sleduje váš hlas: svatební projev, přípitek, řeč na rozloučenou. Na iPhonu, iPadu a Macu. Jeden nákup, bez předplatného.'
+  og_title: Vstaňte, začněte mluvit, nikdy neztraťte místo
+  og_description: Váš projev v telefonu, pohybující se s vaším hlasem. Pro svědky, rodiče snoubenců, řeči u hrobu, odchody do důchodu a pracovní přednášky.
+  og_image_alt: Projev na telefonu se zvýrazněným slovem, které právě zaznělo
+  privacy_description: 'Co {app} a tyto stránky dělají s vašimi údaji. Stručně: váš projev a váš hlas zůstávají na zařízení.'
+  terms_description: Podmínky používání {app} a těchto stránek.
+  support_description: Pomoc s {app}, odpovědi na časté otázky a formulář pro kontakt.
+nav:
+  skip: Přejít na obsah
+  home: Úvod {app}
+  how: Jak to funguje
+  layouts: Zobrazení
+  pricing: Cena
+  faq: Otázky
+  support: Podpora
+  language: Jazyk
+store:
+  soon: Brzy v App Store
+  download: Stáhnout v App Store
+  devices: Pro iPhone, iPad a Mac
+hero:
+  title: Vstaňte, začněte mluvit, <em>nikdy neztraťte místo.</em>
+  lede: '{app} poslouchá, když přednášíte svůj projev, a drží slova v rytmu vašeho hlasu. Dívejte se, kam chcete. Až se podíváte zpět, vaše místo bude rozsvícené.'
+  note: Vyzkoušejte zdarma. Jedna platba {price} odemkne vše. Bez předplatného.
+  see: Podívejte se, jak sleduje hlas
+demo:
+  label: Ukázka obrazovky pro přednes
+  titles:
+  - Projev svědka
+  - Rozloučení při odchodu do důchodu
+  - Přípitek k výročí
+  speech:
+  - Vážení hosté,
+  - pro ty z vás, kteří mě neznáte,
+  - jmenuji se Tomáš
+  - a měl jsem tu velkou čest
+  - být Danielovým nejlepším přítelem
+  - dvaadvacet let.
+  - ''
+  - S Danielem jsem se poprvé setkal
+  - první školní den.
+  - Měl na sobě svetr
+  - o tři čísla větší,
+  - a řekl mi,
+  - s naprostým přesvědčením,
+  - že bude astronaut.
+  - ''
+  - Astronaut nakonec nebyl.
+  - Ale je to ten nejvěrnější přítel,
+  - jakého si může člověk přát.
+  - ''
+  - Tak prosím, vstaňte
+  - a zdvihněte sklenice.
+  - Na Daniela a Zuzanu!
+  adlib: „…a upřímně, měli jste ten svetr vidět.“
+  mic_listening: Pořád poslouchá
+  mic_pace: Drží vaše tempo
+  mic_waiting: Čeká na vás
+  mic_off: Poslouchá vás
+follow:
+  kicker: Sleduje vás
+  title: Slova se hýbou, když se hýbete vy
+  intro: 'Nemusíte nastavovat rychlost posouvání, žádný ovladač, nikdo nedrží vaše poznámky. Zkuste to: stejné okamžiky se dějí v každém skutečném projevu.'
+  read: Čtěte nahlas
+  read_text: Slovo, které říkáte, se rozsvítí a další řádek přijde vstříc vašemu tempu, ať to říkáte jakkoli.
+  pause: Zastavte se kvůli smíchu
+  pause_text: Smích, doušek vody, knedlík v krku. Slova zůstanou přesně tam, kde jsou, dokud nepokračujete.
+  adlib: Odejděte od textu
+  adlib_text: Řekněte něco, co není napsané. Slova zůstanou stát, a až se vrátíte k projevu, najde vaše místo.
+  noise: V místnosti je hluk
+  noise_text: Když vás nebude slyšet přes potlesk, slova pokračují vaším obvyklým tempem a když vás zase uslyší, vrátí se na své místo.
+  note: Když se slov dotknete nebo je posunete, přestanou se hýbat samy, dokud vás zase neuslyší. Funguje i klávesnice nebo ovladač prezentace.
+layouts:
+  kicker: Čtěte po svém
+  title: Čtyři způsoby, jak vidět tatáž slova
+  intro: Vyberte si ten, na který se stačí podívat a hned najít své místo. Velikost textu můžete měnit i během čtení.
+  phrases: Fráze
+  phrases_text: Jedna řádka na každý nádech
+  thought: Jedna myšlenka
+  thought_text: Jen to, co právě říkáte
+  cards: Karty
+  cards_text: Otáčí se samo, po jedné myšlence
+  page: Celá stránka
+  page_text: Běžné odstavce
+  size: Velikost textu
+sources:
+  kicker: Dostaňte svůj projev sem
+  title: Ať je teď kdekoli
+  intro: Aplikace se zeptá běžnými slovy, kde váš projev je, a otevře správný nástroj.
+  copied: Text je zkopírován
+  copied_text: Vložte ho z poznámek, zprávy nebo odkudkoli jinam.
+  file: V souboru
+  file_text: Word, PDF, poznámky řečníka v PowerPointu, webové stránky, e-knihy a další.
+  email: V e-mailu nebo zprávě
+  email_text: Ukáže, jaké dvě nebo tři klepnutí potřebujete.
+  paper: Na papíře
+  paper_text: Naskenujte stránky kamerou iPhonu nebo iPadu a zkontrolujte výsledek.
+  photo: Na fotografii
+  photo_text: Vyberte fotky stránek v pořadí.
+  write: Zatím nezapsáno
+  write_text: Napište ho nebo nadiktujte přímo tady.
+occasions:
+  kicker: Jeden projev, na kterém záleží
+  title: Vytvořeno pro den, který zažijete jen jednou
+  intro: Většina lidí, kteří {app} používají, nejsou řečníci. Mají jeden projev a chtějí, aby dopadl dobře.
+  items:
+  - name: Svědek a hlavní družička
+    line: Pro ty z vás, kteří mě neznáte…
+  - name: Rodiče snoubenců
+    line: Od chvíle, kdy jste se narodili…
+  - name: Řeč u hrobu
+    line: Určitě by každému z nás přikázala, abychom to drželi krátké.
+  - name: Odchod do důchodu
+    line: Třicet let a jen jediná rozbitá tiskárna.
+  - name: Ocenění
+    line: Nečekal jsem, že tady budu stát.
+  - name: Přednášky a kázání
+    line: Před osmnácti měsíci jsme si položili jednoduchou otázku.
+private:
+  kicker: Vaše
+  title: Vaše slova nikdy neopustí váš telefon
+  text: Poslech probíhá na zařízení pomocí rozpoznávání řeči od Applu. Bez účtu, bez nahrávání vašeho projevu nebo hlasu, a funguje i offline, jakmile je váš jazyk připraven.
+  one: Bez účtu
+  two: Bez reklam
+  three: Funguje offline
+check:
+  title: Rychlá kontrola, než vstanete
+  items:
+  - name: Mikrofon
+    line: Slyší vás.
+  - name: Váš projev
+    line: Uložen tady, internet není potřeba.
+  - name: Baterie
+    line: Na celý projev to stačí.
+  - name: Jedna věc na vás
+    line: Zapněte Tichý režim a Nerušit.
+  text: Obrazovka zůstává zapnutá, dokud mluvíte.
+pricing:
+  kicker: Cena
+  title: Zaplaťte jednou, za jeden projev
+  free_name: Zdarma
+  free_price: Zdarma
+  free_points:
+  - Přidávejte, importujte a upravujte, kolik projevů chcete
+  - Všechna čtyři zobrazení
+  - Sleduje váš hlas prvních {words} slov každého projevu
+  full_name: Vše
+  full_price: '{price}'
+  full_once: jednorázově
+  full_points:
+  - Sleduje váš hlas až do posledního slova
+  - iPhone, iPad a Mac s jedním nákupem
+  - Sdílí se s rodinou přes Sdílení v rodině
+  - Nikdy žádné předplatné
+  note: Ceny se liší podle země; App Store zobrazí vaši.
+faq:
+  title: Otázky
+  items:
+  - q: Je to teleprompter?
+    a: 'Ano, takový, který nepotřebuje rychlost posouvání ani ovladač. Je určen pro jednoho člověka, který přednáší projev: svatební projev nebo přípitek, řeč u hrobu, kázání nebo přednášku v práci. Místo kartiček máte vlastní slova se zvýrazněným místem.'
+  - q: Opravdu sleduje můj hlas?
+    a: Ano. Poslouchá na zařízení a porovnává, co říkáte, s vaším textem, takže se pohybuje vaším tempem, počká, když uděláte pauzu, a po improvizaci vás zase najde.
+  - q: Potřebuji internet?
+    a: 'Jen na přípravu: zařízení si možná jednou stáhne jazyk rozpoznávání řeči od Applu. Poté funguje bez signálu, což se hodí v sálech bez pokrytí.'
+  - q: Jaké jazyky umí sledovat?
+    a: Aplikace zjistí, v jakém jazyce je váš projev, a nabídne jazyky, které dokáže na zařízení sledovat. Jazyk můžete změnit na stránce projevu a ověřit ho zdarma zkušebním během před dnem.
+  - q: Co když je v místnosti hluk?
+    a: Držte telefon blízko nebo si na oblečení připněte malý mikrofon. Pokud vás neslyší, slova se posunou dál vaším obvyklým tempem, dokud vás neuslyší.
+  - q: Je to předplatné?
+    a: Ne. Můžete to vyzkoušet zdarma a jedna platba {price} odemkne všechny projevy na všech vašich zařízeních.
+  - q: Kam jde můj projev?
+    a: Nikam. Projevy i váš hlas zůstávají na zařízení. Jediné, co odchází, je zpráva podpoře, pokud se rozhodnete ji poslat.
+  - q: Můžu to použít pro video nebo prezentaci?
+    a: Je to určeno k mluvení v místnosti. Nenahrává video ani netvoří titulky. Můžete s ním číst poznámky řečníka z PowerPointu.
+final:
+  title: Jděte a předneste ho
+  text: Nacvičujte u kuchyňského stolu a pak vstaňte s jistotou, že nepřijdete o své místo.
+footer:
+  more_by: Další od Williama Warbyho
+  privacy: Ochrana soukromí
+  terms: Podmínky použití
+  support: Podpora
+  copyright: © {year} {developer}
+  trademark: iPhone, iPad, Mac a App Store jsou ochranné známky společnosti Apple Inc.
+support:
+  title: Podpora
+  intro: Něco nefunguje, nebo byste chtěli, aby aplikace uměla něco jiného? Napište nám. Každou zprávu čte člověk.
+  questions: Časté otázky
+  form_title: Odeslat zprávu
+  kind: O co jde
+  kind_question: Dotaz
+  kind_bug: Problém
+  kind_idea: Nápad
+  name: Vaše jméno
+  email: Vaše e-mailová adresa
+  message: Zpráva
+  message_hint: Co se stalo a co jste očekávali?
+  files: Fotky nebo soubory
+  files_add: Přidat soubory
+  files_hint: 'Až 5 souborů, celkem 10 MB: fotky, video, PDF nebo zip.'
+  remove: Odebrat
+  send: Odeslat
+  sending: Odesílání…
+  privacy_note: To, co odešlete, použijeme jen k odpovědi.
+  sent_title: Zpráva odeslána
+  sent_text: Děkujeme. Odpovíme e-mailem.
+  again: Poslat další
+  err_required: Vyplňte jméno, e-mailovou adresu a zprávu.
+  err_email: Ta e-mailová adresa nevypadá správně.
+  err_big: 'Soubory jsou příliš velké: nejvýše 5 souborů a 10 MB.'
+  err_type: Tento typ souboru nelze odeslat.
+  err_captcha: Nepodařilo se ověřit, že jste člověk. Zkuste to znovu.
+  err_rate: Právě bylo odesláno příliš mnoho zpráv. Počkejte minutu.
+  err_failed: Nepodařilo se to odeslat. Zkuste to znovu.
+  err_offline: Nepodařilo se to odeslat. Zkontrolujte připojení a zkuste to znovu.
+notfound:
+  title: Stránka nenalezena
+  body: Tahle stránka odběhla od scénáře.
+  home: Zpět na začátek
+privacy:
+  title: Ochrana soukromí
+  updated: Naposledy aktualizováno {date}
+  lede: Váš projev a hlas zůstávají na zařízení. Není tu žádný účet a žádné reklamy. Podrobnosti následují.
+  sections:
+  - h: Kdo jsme
+    p:
+    - '{app} vytvořil {developer}, nezávislý vývojář ze Spojeného království, který je správcem malého množství údajů popsaných zde. Chcete-li se ozvat, použijte formulář na stránce podpory.'
+  - h: Aplikace
+    p:
+    - Vaše projevy se uchovávají na zařízení. Ke sledování hlasu aplikace používá mikrofon a rozpoznávání řeči od Applu přímo na zařízení. To, co řeknete, nám nikdy nepošle ani nebudeme ukládat. Pokud zařízení potřebuje jazyk řeči, stáhne jej od Applu.
+    - Fotoaparát se používá jen tehdy, když zvolíte skenování stránek, a fotky jen tehdy, když je vyberete. Skeny a fotky se čtou na zařízení.
+    - Nákupy vyřizuje Apple. Vaše platební údaje nikdy nevidíme.
+  - h: Zkušební verze
+    p:
+    - Zkušební verze aplikace, například instalované přes TestFlight, mohou nahrávat váš hlas a to, jak se text pohyboval, aby se aplikace zlepšovala. Po nahrávce si vyberete, zda ji odeslat, nebo smazat. Verze z App Storu nikdy nenahrávají.
+  - h: Zprávy podpoře
+    p:
+    - Pokud pošlete zprávu z aplikace nebo z těchto stránek, dostaneme to, co napíšete, vaše jméno a e-mailovou adresu, pokud je uvedete, případné přiložené fotky nebo soubory, a z aplikace také její verzi, model zařízení, operační systém a jazyk; z webu prohlížeč a zemi. Zpráva se doručí do naší schránky přes Cloudflare a Resend. Uchováváme ji tak dlouho, jak potřebujeme, abychom vám pomohli, a na žádost ji smažeme.
+  - h: Tyto stránky
+    p:
+    - Stránky jsou hostovány na GitHub Pages, který ze bezpečnostních důvodů zaznamenává IP adresy návštěvníků. Kontaktní formulář používá Cloudflare Turnstile, aby odfiltroval spam. Pokud se na stránce něco rozbije, chybové hlášení jde do Sentry bez osobních údajů.
+    - 'Návštěvy počítáme vlastní statistikou bez cookies na Cloudflare: které stránky se čtou, z jakého webu a země a na jaké velikosti obrazovky. Na vašem zařízení se nic neukládá a nic vás neidentifikuje. Nenastavujeme žádné cookies.'
+    - Pokud zvolíte jazyk z nabídky, prohlížeč si jej zapamatuje na vašem zařízení.
+  - h: Vaše práva
+    p:
+    - Podle britského a evropského práva o ochraně údajů můžete požádat o kopii informací o sobě, požádat nás o jejich opravu nebo smazání, nebo vznést námitku proti jejich použití. Opíráme se o náš oprávněný zájem odpovídat vám, provozovat stránky a udržovat je v bezpečí. Stížnost můžete podat britskému úřadu Information Commissioner’s Office nebo svému místnímu úřadu.
+  - h: Změny
+    p:
+    - Pokud se to změní, aktualizujeme tuto stránku a datum výše.
+  optout: Nepočítat moje návštěvy
+  optout_done: Vaše návštěvy se již nepočítají.
+terms:
+  title: Podmínky použití
+  updated: Naposledy aktualizováno {date}
+  lede: Srozumitelné podmínky pro používání {app} a těchto stránek.
+  sections:
+  - h: Aplikace
+    p:
+    - '{app} je vám licencována podle standardní licenční smlouvy koncového uživatele společnosti Apple, která platí spolu s těmito podmínkami. Jeden nákup odemkne sledování hlasu pro každý projev na zařízeních Apple přihlášených k vašemu účtu a na zařízeních vaší rodiny přes Sdílení v rodině.'
+  - h: Používání
+    p:
+    - Sledování hlasu závisí na vašem zařízení, jazyku, mikrofonu a místnosti. Může ztratit místo. Před dnem si nacvičte vlastní projev, zkontrolujte text po skenování nebo importu a mějte vytištěnou kopii všeho důležitého.
+    - Odpovídáte za to, co říkáte, a za to, že máte právo použít text, který přidáte.
+  - h: Nákupy a vrácení peněz
+    p:
+    - Platby a vrácení peněz vyřizuje Apple podle podmínek App Storu. O vrácení peněz můžete požádat Apple na adrese reportaproblem.apple.com.
+  - h: Odpovědnost
+    p:
+    - O {app} pečujeme, ale poskytujeme ji tak, jak je. V rozsahu povoleném zákonem neodpovídáme za ztráty způsobené jejím selháním v den vystoupení. Nic zde neomezuje vaše práva spotřebitele.
+  - h: Tyto stránky
+    p:
+    - Text, fotografie a design jsou naše; prosíme, nekopírujte je bez dotazu. Odkazy na jiné weby nejsou naší odpovědností.
+  - h: Právo
+    p:
+    - Na tyto podmínky se vztahuje právo Anglie a Walesu. Pokud žijete jinde, zachováváte si ochranu, kterou vám dává vaše vlastní právo.

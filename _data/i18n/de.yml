@@ -1,0 +1,279 @@
+meta:
+  locale: de_DE
+  title: '{app}: Teleprompter-App, die deiner Stimme folgt'
+  description: Ein Teleprompter, der deiner Stimme folgt, für Hochzeitsrede, Trinkspruch oder Trauerrede. Auf iPhone, iPad und Mac. Einmal bezahlen, kein Abo.
+  og_title: Aufstehen, anfangen zu sprechen, nie die Stelle verlieren
+  og_description: Deine Rede auf dem Telefon, die sich mit deiner Stimme bewegt. Für Trauzeugen, Eltern des Brautpaars, Trauerreden, Ruhestandsfeiern und Vorträge im Beruf.
+  og_image_alt: Eine Rede auf einem Telefon, das gerade gesprochene Wort ist hell markiert
+  privacy_description: 'Was {app} und diese Website mit deinen Informationen tun. Kurz gesagt: Deine Rede und deine Stimme bleiben auf deinem Gerät.'
+  terms_description: Die Bedingungen für die Nutzung von {app} und dieser Website.
+  support_description: Hilfe zu {app}, Antworten auf häufige Fragen und ein Formular für den Kontakt.
+nav:
+  skip: Direkt zum Inhalt
+  home: '{app} Startseite'
+  how: So funktioniert’s
+  layouts: Ansichten
+  pricing: Preis
+  faq: Fragen
+  support: Support
+  language: Sprache
+store:
+  soon: Bald im App Store
+  download: Im App Store laden
+  devices: Für iPhone, iPad und Mac
+hero:
+  title: Aufstehen, anfangen zu sprechen, <em>nie die Stelle verlieren.</em>
+  lede: '{app} hört zu, während du deine Rede hältst, und hält die Worte im Takt mit deiner Stimme. Schau auf, wann immer du magst. Wenn du wieder hinschaust, ist deine Stelle hell markiert.'
+  note: Kostenlos testen. Eine Zahlung von {price} schaltet alles frei. Kein Abo.
+  see: Sieh, wie es einer Stimme folgt
+demo:
+  label: Eine Vorführung der Sprechansicht
+  titles:
+  - Trauzeugenrede
+  - Abschiedsrede zum Ruhestand
+  - Hochzeitstag-Toast
+  speech:
+  - Liebe Gäste,
+  - für alle, die mich nicht kennen,
+  - mein Name ist Tom,
+  - und ich hatte das große Glück,
+  - seit zweiundzwanzig Jahren
+  - Daniels bester Freund zu sein.
+  - ''
+  - Ich habe Daniel zuerst kennengelernt
+  - am ersten Schultag.
+  - Er trug einen Pullover,
+  - drei Nummern zu groß,
+  - und er erzählte mir
+  - mit voller Überzeugung,
+  - dass er Astronaut werden würde.
+  - ''
+  - Astronaut ist er nicht geworden.
+  - Aber er ist der treueste Freund,
+  - den man sich wünschen kann.
+  - ''
+  - Darum bitte ich alle,
+  - aufzustehen
+  - und die Gläser zu heben.
+  - Auf Daniel und Sophie.
+  adlib: „…und ehrlich gesagt, den Pullover hättet ihr sehen sollen.“
+  mic_listening: Hört weiter zu
+  mic_pace: Dein Tempo bleibt
+  mic_waiting: Wartet auf dich
+  mic_off: Hört dir zu
+follow:
+  kicker: Es folgt dir
+  title: Die Worte bewegen sich, wenn du dich bewegst
+  intro: 'Keine Scroll-Geschwindigkeit einstellen, keine Fernbedienung, niemand hält deine Notizen. Probier es aus: Dieselben Momente kommen in jeder echten Rede vor.'
+  read: Laut vorlesen
+  read_text: Das Wort, das du gerade sprichst, leuchtet auf, und die nächste Zeile kommt dir entgegen, in deinem Tempo, egal wie du sprichst.
+  pause: Pause für einen Lacher
+  pause_text: Ein Lacher, ein Schluck Wasser, ein Kloß im Hals. Die Worte bleiben genau dort, bis du weitermachst.
+  adlib: Vom Skript abweichen
+  adlib_text: Sag etwas, das nicht aufgeschrieben ist. Die Worte bleiben stehen, und wenn du zu deiner Rede zurückkehrst, findet sie dich wieder.
+  noise: Der Raum wird laut
+  noise_text: Wenn es dich über den Applaus hinweg nicht hört, laufen die Worte in deinem üblichen Tempo weiter und springen zu deiner Stelle zurück, sobald es dich wieder hört.
+  note: Berührst du die Worte oder scrollst du, bleiben sie stehen, bis es dich wieder hört. Eine Tastatur oder eine Präsentationsfernbedienung funktioniert auch.
+layouts:
+  kicker: Lies es, wie du willst
+  title: Vier Arten, dieselben Worte zu sehen
+  intro: Wähle die Ansicht, in der du mit einem Blick deine Stelle findest. Ändere die Textgröße, während du hinschaust.
+  phrases: Phrasen
+  phrases_text: Eine Zeile für jeden Atemzug
+  thought: Ein Gedanke
+  thought_text: Nur, was du gerade sagst
+  cards: Karten
+  cards_text: Blättert selbst weiter, ein Gedanke nach dem anderen
+  page: Vollseite
+  page_text: Normale Absätze
+  size: Textgröße
+sources:
+  kicker: Deine Rede auf das Gerät bringen
+  title: Wo sie gerade auch steckt
+  intro: Die App fragt in ganz alltäglichen Worten, wo deine Rede ist, und öffnet das passende Werkzeug.
+  copied: Ich habe es kopiert
+  copied_text: Füge sie aus Notizen, einer Nachricht oder von irgendwoher ein.
+  file: In einer Datei
+  file_text: Word, PDF, PowerPoint-Notizen, Webseiten, E-Books und mehr.
+  email: In einer E-Mail oder Nachricht
+  email_text: Die App zeigt dir die zwei oder drei Tipps, die du brauchst.
+  paper: Auf Papier
+  paper_text: Scanne die Seiten mit der Kamera deines iPhone oder iPad und prüfe das Ergebnis.
+  photo: Auf einem Foto
+  photo_text: Wähle die Fotos der Seiten in der richtigen Reihenfolge aus.
+  write: Noch nicht aufgeschrieben
+  write_text: Tippe sie direkt hier ein oder diktiere sie.
+occasions:
+  kicker: Eine Rede, auf die es ankommt
+  title: Gemacht für den Tag, den man nur einmal erlebt
+  intro: Die meisten, die {app} nutzen, sind keine Redner. Sie haben eine einzige Rede, und sie soll gut werden.
+  items:
+  - name: Trauzeugen
+    line: Für alle, die mich nicht kennen…
+  - name: Eltern des Brautpaars
+    line: Von dem Tag an, als du geboren wurdest…
+  - name: Trauerrede
+    line: Sie hätte jedem von uns gesagt, dass wir uns kurzfassen sollen.
+  - name: Ruhestand
+    line: Dreißig Jahre, und nur ein kaputter Drucker.
+  - name: Preisverleihung
+    line: Ich hätte nicht erwartet, hier zu stehen.
+  - name: Vorträge und Predigten
+    line: Vor anderthalb Jahren haben wir uns eine einfache Frage gestellt.
+private:
+  kicker: Deins
+  title: Deine Worte verlassen dein Telefon nie
+  text: Das Zuhören geschieht auf deinem Gerät, mit der Spracherkennung von Apple. Kein Konto, kein Hochladen deiner Rede oder deiner Stimme, und es funktioniert offline, sobald deine Sprache bereit ist.
+  one: Kein Konto
+  two: Keine Werbung
+  three: Funktioniert offline
+check:
+  title: Ein kurzer Check, bevor du aufstehst
+  items:
+  - name: Mikrofon
+    line: Es kann dich hören.
+  - name: Deine Rede
+    line: Hier gespeichert, kein Internet nötig.
+  - name: Akku
+    line: Reicht für deine ganze Rede.
+  - name: Eine Aufgabe für dich
+    line: Schalte „Lautlos“ und „Nicht stören“ ein.
+  text: Der Bildschirm bleibt wach, während du sprichst.
+pricing:
+  kicker: Preis
+  title: Einmal zahlen, für die eine Rede
+  free_name: Kostenlos
+  free_price: Kostenlos
+  free_points:
+  - Beliebig viele Reden anlegen, importieren und bearbeiten
+  - Alle vier Ansichten
+  - Es folgt deiner Stimme bei den ersten {words} Wörtern jeder Rede
+  full_name: Alles
+  full_price: '{price}'
+  full_once: einmal
+  full_points:
+  - Es folgt deiner Stimme bis zum allerletzten Wort
+  - iPhone, iPad und Mac, mit einem Kauf
+  - Mit deiner Familie geteilt über Familienfreigabe
+  - Nie ein Abo
+  note: Die Preise variieren je nach Land; der App Store zeigt dir deinen.
+faq:
+  title: Fragen
+  items:
+  - q: Ist es ein Teleprompter?
+    a: 'Ja, einer, der keine Scroll-Geschwindigkeit braucht und keine Fernbedienung. Er ist gemacht für eine Person, die eine Rede hält: eine Trauzeugenrede, einen Toast, eine Trauerrede, eine Predigt oder einen Vortrag bei der Arbeit. Statt Karteikarten hast du deine eigenen Worte, und deine Stelle ist markiert.'
+  - q: Folgt es wirklich meiner Stimme?
+    a: Ja. Es hört auf deinem Gerät zu und gleicht ab, was du sagst, mit deinem Skript. So bewegt es sich in deinem Tempo, wartet, wenn du eine Pause machst, und findet dich nach einem Abweichen wieder.
+  - q: Brauche ich Internet?
+    a: 'Nur zum Vorbereiten: Dein Gerät muss die Sprache der Spracherkennung von Apple womöglich einmal herunterladen. Danach funktioniert es ganz ohne Empfang, was im Gemeindesaal praktisch ist.'
+  - q: Welche Sprachen kann es verfolgen?
+    a: Die App erkennt, in welcher Sprache deine Rede ist, und bietet die an, die sie auf deinem Gerät verfolgen kann. Du kannst sie auf der Seite der Rede ändern und vor dem Tag kostenlos ausprobieren.
+  - q: Was, wenn der Raum laut ist?
+    a: Halte das Telefon nah, oder steck dir ein kleines Mikrofon an die Kleidung. Wenn es dich nicht hört, laufen die Worte in deinem üblichen Tempo weiter, bis es dich hört.
+  - q: Ist es ein Abo?
+    a: Nein. Du kannst es kostenlos testen, und eine einmalige Zahlung von {price} schaltet jede Rede auf allen deinen Geräten frei.
+  - q: Wohin geht meine Rede?
+    a: Nirgendwohin. Deine Reden und deine Stimme bleiben auf deinem Gerät. Das Einzige, was es verlässt, ist eine Support-Nachricht, wenn du eine senden möchtest.
+  - q: Kann ich es für ein Video oder eine Präsentation nutzen?
+    a: Es ist fürs Sprechen im Raum gemacht. Es nimmt kein Video auf und erstellt keine Untertitel. Du kannst damit deine PowerPoint-Notizen lesen.
+final:
+  title: Auf geht’s, halte sie
+  text: Übe am Küchentisch, dann steh auf, im Wissen, dass du deine Stelle nicht verlierst.
+footer:
+  more_by: Mehr von William Warby
+  privacy: Datenschutz
+  terms: Nutzungsbedingungen
+  support: Support
+  copyright: © {year} {developer}
+  trademark: iPhone, iPad, Mac und App Store sind Marken der Apple Inc.
+support:
+  title: Support
+  intro: Funktioniert etwas nicht, oder wünschst du dir, dass die App etwas anderes kann? Sag es uns. Eine Person liest jede Nachricht.
+  questions: Häufige Fragen
+  form_title: Nachricht senden
+  kind: Worum es geht
+  kind_question: Frage
+  kind_bug: Problem
+  kind_idea: Idee
+  name: Dein Name
+  email: Deine E-Mail-Adresse
+  message: Nachricht
+  message_hint: Was ist passiert, und was hattest du erwartet?
+  files: Fotos oder Dateien
+  files_add: Dateien hinzufügen
+  files_hint: 'Bis zu 5 Dateien, insgesamt 10 MB: Fotos, Video, PDF oder ZIP.'
+  remove: Entfernen
+  send: Senden
+  sending: Wird gesendet…
+  privacy_note: Wir nutzen, was du sendest, nur, um dir zu antworten.
+  sent_title: Nachricht gesendet
+  sent_text: Danke. Wir antworten dir per E-Mail.
+  again: Noch eine senden
+  err_required: Bitte gib deinen Namen, deine E-Mail-Adresse und deine Nachricht ein.
+  err_email: Diese E-Mail-Adresse sieht nicht richtig aus.
+  err_big: 'Die Dateien sind zu groß: höchstens 5 Dateien und 10 MB.'
+  err_type: Diese Art von Datei kann nicht gesendet werden.
+  err_captcha: Wir konnten nicht prüfen, ob du ein Mensch bist. Bitte versuche es erneut.
+  err_rate: Gerade sind zu viele Nachrichten eingegangen. Bitte warte eine Minute.
+  err_failed: Es hat nicht geklappt. Bitte versuche es erneut.
+  err_offline: Es hat nicht geklappt. Prüfe deine Verbindung und versuche es erneut.
+notfound:
+  title: Seite nicht gefunden
+  body: Diese Seite ist vom Skript abgekommen.
+  home: Zurück zum Anfang
+privacy:
+  title: Datenschutz
+  updated: Zuletzt aktualisiert am {date}
+  lede: Ihre Rede und Ihre Stimme bleiben auf Ihrem Gerät. Es gibt kein Konto und keine Werbung. Die Einzelheiten folgen.
+  sections:
+  - h: Wer wir sind
+    p:
+    - '{app} wird von {developer} entwickelt, einem unabhängigen Entwickler im Vereinigten Königreich, der für die hier beschriebenen, wenigen Informationen verantwortlich ist. Um Kontakt aufzunehmen, nutzen Sie das Formular auf der Support-Seite.'
+  - h: Die App
+    p:
+    - Ihre Reden werden auf Ihrem Gerät gespeichert. Um Ihrer Stimme zu folgen, nutzt die App Ihr Mikrofon und die Spracherkennung von Apple auf dem Gerät. Was Sie sagen, wird weder an uns gesendet noch von uns gespeichert. Benötigt Ihr Gerät eine Sprache für die Spracherkennung, lädt es diese von Apple herunter.
+    - Die Kamera wird nur verwendet, wenn Sie Seiten scannen möchten, und Fotos nur, wenn Sie diese auswählen. Scans und Fotos werden auf Ihrem Gerät gelesen.
+    - Käufe werden von Apple abgewickelt. Ihre Zahlungsdaten sehen wir nie.
+  - h: Testversionen
+    p:
+    - Testversionen der App, etwa die über TestFlight installierten, können Ihre Stimme und den Verlauf des Textes aufzeichnen, um die App zu verbessern. Nach einer Aufnahme entscheiden Sie, ob Sie sie senden oder löschen. Versionen aus dem App Store zeichnen nie auf.
+  - h: Support-Nachrichten
+    p:
+    - Wenn Sie eine Nachricht über die App oder diese Website senden, erhalten wir, was Sie schreiben, Ihren Namen und Ihre E-Mail-Adresse, sofern Sie diese angeben, sowie alle Fotos oder Dateien, die Sie anhängen, und, aus der App, deren Version, Ihr Gerätemodell, Ihr Betriebssystem und Ihre Sprache; von der Website Ihren Browser und Ihr Land. Die Nachricht wird über Cloudflare und Resend an unser Postfach zugestellt. Wir bewahren sie so lange auf, wie wir sie brauchen, um Ihnen zu helfen, und löschen sie auf Anfrage.
+  - h: Diese Website
+    p:
+    - Die Website wird über GitHub Pages gehostet, das aus Sicherheitsgründen IP-Adressen von Besuchern protokolliert. Das Kontaktformular nutzt Cloudflare Turnstile, um Spam abzuwehren. Wenn auf einer Seite etwas nicht funktioniert, geht ein Fehlerbericht ohne personenbezogene Daten an Sentry.
+    - 'Wir zählen Besuche mit unserer eigenen, cookiefreien Statistik auf Cloudflare: welche Seiten gelesen werden, von welcher Seite und aus welchem Land und auf welcher Bildschirmgröße. Auf Ihrem Gerät wird nichts gespeichert, und nichts identifiziert Sie. Wir setzen keine Cookies.'
+    - Wenn Sie im Menü eine Sprache wählen, merkt sich Ihr Browser diese auf Ihrem Gerät.
+  - h: Ihre Rechte
+    p:
+    - Nach dem Datenschutzrecht des Vereinigten Königreichs und der EU können Sie eine Kopie der Informationen über sich verlangen, uns bitten, sie zu berichtigen oder zu löschen, oder ihrer Verwendung widersprechen. Wir stützen uns auf unser berechtigtes Interesse, Ihnen zu antworten, die Website zu betreiben und sie sicher zu halten. Sie können sich bei der britischen Datenschutzbehörde, dem Information Commissioner’s Office, oder bei Ihrer örtlichen Aufsichtsbehörde beschweren.
+  - h: Änderungen
+    p:
+    - Wenn sich etwas ändert, aktualisieren wir diese Seite und das Datum oben.
+  optout: Meine Besuche nicht zählen
+  optout_done: Ihre Besuche werden nicht mehr gezählt.
+terms:
+  title: Nutzungsbedingungen
+  updated: Zuletzt aktualisiert am {date}
+  lede: Einfache Bedingungen für die Nutzung von {app} und dieser Website.
+  sections:
+  - h: Die App
+    p:
+    - '{app} wird Ihnen unter der Standard-Endnutzervereinbarung von Apple lizenziert, die neben diesen Bedingungen gilt. Ein Kauf schaltet das Folgen der Stimme für jede Rede auf allen Apple-Geräten frei, die mit Ihrem Konto angemeldet sind, und auf denen Ihrer Familie über die Familienfreigabe.'
+  - h: Nutzung
+    p:
+    - Das Folgen der Stimme hängt von Ihrem Gerät, Ihrer Sprache, Ihrem Mikrofon und dem Raum ab. Es kann seine Stelle verlieren. Üben Sie vor dem Tag mit Ihrer eigenen Rede, prüfen Sie den Text nach dem Scannen oder Importieren und halten Sie eine gedruckte Fassung von allem bereit, was wichtig ist.
+    - Sie sind verantwortlich für das, was Sie sagen, und dafür, dass Sie das Recht haben, den Text zu verwenden, den Sie hinzufügen.
+  - h: Käufe und Rückerstattungen
+    p:
+    - Zahlung und Rückerstattungen werden von Apple gemäß den Bedingungen des App Store abgewickelt. Eine Rückerstattung können Sie bei Apple unter reportaproblem.apple.com beantragen.
+  - h: Haftung
+    p:
+    - Wir sorgen für {app}, aber die App wird so bereitgestellt, wie sie ist. Soweit gesetzlich zulässig, haften wir nicht für Verluste, die durch ein Versagen am Tag entstehen. Nichts hier schränkt Rechte ein, die Sie als Verbraucher haben.
+  - h: Diese Website
+    p:
+    - Die Texte, Bilder und das Design gehören uns; bitte kopieren Sie sie nicht ohne Erlaubnis. Für Links zu anderen Websites sind wir nicht verantwortlich.
+  - h: Recht
+    p:
+    - Für diese Bedingungen gilt das Recht von England und Wales. Wenn Sie anderswo leben, behalten Sie den Schutz, den Ihnen Ihr eigenes Recht gibt.

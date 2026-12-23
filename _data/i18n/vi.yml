@@ -1,0 +1,279 @@
+meta:
+  locale: vi_VN
+  title: '{app}: teleprompter theo giọng nói của bạn'
+  description: Teleprompter cuộn theo giọng nói cho bài phát biểu đám cưới, lời chúc hay điếu văn. Chữ chạy theo bạn trên iPhone, iPad và Mac. Trả một lần, không đăng ký.
+  og_title: Đứng lên, bắt đầu nói, không bao giờ mất chỗ đọc
+  og_description: Bài phát biểu trên điện thoại, chạy theo giọng bạn. Dành cho phù rể, phụ huynh cô dâu chú rể, điếu văn, lễ nghỉ hưu và các buổi nói chuyện công việc.
+  og_image_alt: Bài phát biểu trên điện thoại với từ đang được đọc được làm sáng
+  privacy_description: '{app} và trang web này xử lý thông tin của bạn thế nào. Tóm tắt: bài phát biểu và giọng nói của bạn ở lại trên thiết bị của bạn.'
+  terms_description: Điều khoản sử dụng {app} và trang web này.
+  support_description: Trợ giúp về {app}, câu trả lời cho câu hỏi thường gặp, và biểu mẫu liên hệ.
+nav:
+  skip: Chuyển đến nội dung
+  home: Trang chủ {app}
+  how: Cách hoạt động
+  layouts: Bố cục
+  pricing: Giá
+  faq: Câu hỏi
+  support: Hỗ trợ
+  language: Ngôn ngữ
+store:
+  soon: Sắp có trên App Store
+  download: Tải về trên App Store
+  devices: Dành cho iPhone, iPad và Mac
+hero:
+  title: Đứng lên, bắt đầu nói, <em>không bao giờ mất chỗ đọc.</em>
+  lede: '{app} lắng nghe khi bạn đọc bài phát biểu và giữ chữ đi cùng giọng nói của bạn. Ngước lên bất cứ lúc nào. Khi bạn nhìn lại, chỗ đang đọc sẽ được làm sáng.'
+  note: Dùng thử miễn phí. Thanh toán một lần {price} để mở khóa toàn bộ. Không đăng ký.
+  see: Xem chữ chạy theo giọng nói
+demo:
+  label: Minh họa màn hình khi đang nói
+  titles:
+  - Bài phát biểu của phù rể
+  - Lời chia tay khi nghỉ hưu
+  - Lời chúc mừng kỷ niệm ngày cưới
+  speech:
+  - Thưa quý vị,
+  - với những ai chưa biết tôi,
+  - tôi tên là Tom,
+  - và tôi có vinh dự lớn
+  - được làm bạn thân nhất của Daniel
+  - suốt hai mươi hai năm qua.
+  - ''
+  - Tôi gặp Daniel lần đầu
+  - vào ngày đầu tiên đi học.
+  - Cậu ấy mặc một chiếc áo len
+  - rộng hơn cỡ người cậu ấy
+  - đến ba số,
+  - và cậu ấy nói với tôi,
+  - đầy tự tin,
+  - rằng cậu ấy sẽ trở thành phi hành gia.
+  - ''
+  - Cậu ấy không phải phi hành gia.
+  - Nhưng cậu ấy là người bạn trung thành nhất
+  - mà bất cứ ai cũng có thể mong.
+  - ''
+  - Vậy xin mời mọi người đứng lên
+  - và nâng ly.
+  - Xin chúc Daniel và Sophie.
+  adlib: “…thật ra, các bạn nên thấy cái áo len đó.”
+  mic_listening: Vẫn đang nghe
+  mic_pace: Giữ nhịp của bạn
+  mic_waiting: Đang chờ bạn
+  mic_off: Đang chờ giọng bạn
+follow:
+  kicker: Nó đi theo bạn
+  title: Chữ chuyển động khi bạn chuyển động
+  intro: 'Không cần chỉnh tốc độ cuộn, không cần điều khiển, không ai cầm giúp bạn ghi chú. Thử đi: những khoảnh khắc này xảy ra trong mọi bài phát biểu thật.'
+  read: Đọc to lên
+  read_text: Chữ bạn đang nói sẽ sáng lên, và dòng tiếp theo sẽ tiến đến gặp bạn theo tốc độ của bạn, dù bạn nói thế nào.
+  pause: Dừng lại chờ tiếng cười
+  pause_text: Một tiếng cười, một ngụm nước, hay một cục nghẹn ở cổ. Chữ sẽ đứng yên đúng chỗ cho đến khi bạn nói tiếp.
+  adlib: Nói ngoài kịch bản
+  adlib_text: Nói điều gì đó không có trong bản viết. Chữ sẽ đứng yên, và khi bạn quay lại bài phát biểu, nó sẽ tìm thấy bạn.
+  noise: Phòng ồn ào
+  noise_text: Nếu không nghe được bạn giữa tiếng vỗ tay, chữ vẫn chạy theo nhịp thường ngày của bạn, rồi trở lại đúng chỗ khi nghe thấy bạn lần nữa.
+  note: Chạm hoặc cuộn chữ thì chữ sẽ dừng lại cho đến khi nghe thấy bạn lần nữa. Bàn phím hay bút trình chiếu cũng dùng được.
+layouts:
+  kicker: Đọc theo cách của bạn
+  title: Bốn cách xem cùng một lời nói
+  intro: Chọn cách bạn chỉ cần liếc qua là tìm được chỗ đang đọc. Có thể đổi cỡ chữ khi đang xem.
+  phrases: Từng cụm
+  phrases_text: Một dòng cho mỗi hơi thở
+  thought: Một ý
+  thought_text: Chỉ những gì bạn đang nói
+  cards: Thẻ
+  cards_text: Tự chuyển, mỗi lần một ý
+  page: Toàn trang
+  page_text: Đoạn văn thường
+  size: Cỡ chữ
+sources:
+  kicker: Đưa bài phát biểu vào
+  title: Dù nó đang ở đâu
+  intro: Ứng dụng hỏi bài phát biểu của bạn đang ở đâu, bằng những từ đời thường, rồi mở đúng công cụ.
+  copied: Tôi đã sao chép rồi
+  copied_text: Dán từ ghi chú, tin nhắn hoặc bất cứ đâu.
+  file: Trong tệp
+  file_text: Word, PDF, ghi chú diễn giả trong PowerPoint, trang web, sách điện tử và nhiều loại khác.
+  email: Trong email hoặc tin nhắn
+  email_text: Ứng dụng sẽ chỉ bạn hai hoặc ba thao tác chạm cần làm.
+  paper: Trên giấy
+  paper_text: Quét các trang bằng camera iPhone hoặc iPad và kiểm tra kết quả.
+  photo: Trong ảnh
+  photo_text: Chọn ảnh các trang, theo đúng thứ tự.
+  write: Chưa viết ra
+  write_text: Gõ hoặc đọc chính tả ngay tại đó.
+occasions:
+  kicker: Một bài phát biểu quan trọng
+  title: Dành cho ngày chỉ có một lần
+  intro: Đa số người dùng {app} không phải diễn giả. Họ chỉ có một bài phát biểu, và họ muốn nó thật tốt.
+  items:
+  - name: Phù rể và phù dâu
+    line: Với những ai chưa biết tôi…
+  - name: Phụ huynh cô dâu chú rể
+    line: Từ ngày con được sinh ra…
+  - name: Điếu văn
+    line: Cô ấy hẳn đã bảo mỗi người trong chúng ta nói cho ngắn.
+  - name: Nghỉ hưu
+    line: Ba mươi năm, và chỉ một lần máy in hỏng.
+  - name: Trao giải
+    line: Tôi không ngờ mình lại đứng ở đây.
+  - name: Bài nói chuyện và bài giảng
+    line: Mười tám tháng trước, chúng tôi đặt một câu hỏi đơn giản.
+private:
+  kicker: Của bạn
+  title: Lời của bạn không bao giờ rời khỏi điện thoại
+  text: Việc lắng nghe diễn ra trên thiết bị của bạn, bằng nhận dạng giọng nói của Apple. Không cần tài khoản, không tải lên bài phát biểu hay giọng nói của bạn, và hoạt động ngoại tuyến khi ngôn ngữ của bạn đã sẵn sàng.
+  one: Không cần tài khoản
+  two: Không quảng cáo
+  three: Hoạt động ngoại tuyến
+check:
+  title: Kiểm tra nhanh trước khi bạn đứng lên
+  items:
+  - name: Micro
+    line: Nó có thể nghe thấy bạn.
+  - name: Bài phát biểu của bạn
+    line: Được lưu ở đây, không cần Internet.
+  - name: Pin
+    line: Đủ để bạn nói hết.
+  - name: Một việc cho bạn
+    line: Bật Chế độ im lặng và Không làm phiền.
+  text: Màn hình sẽ luôn sáng trong khi bạn nói.
+pricing:
+  kicker: Giá
+  title: Trả một lần, cho một bài phát biểu
+  free_name: Miễn phí
+  free_price: Miễn phí
+  free_points:
+  - Thêm, nhập và sửa bao nhiêu bài phát biểu cũng được
+  - Cả bốn bố cục
+  - Chữ sẽ theo giọng bạn trong {words} từ đầu tiên của mỗi bài phát biểu
+  full_name: Toàn bộ
+  full_price: '{price}'
+  full_once: một lần
+  full_points:
+  - Chữ theo giọng bạn đến từng từ cuối cùng
+  - iPhone, iPad và Mac, chỉ với một lần mua
+  - Chia sẻ với gia đình qua Chia sẻ trong gia đình
+  - Không đăng ký, mãi mãi
+  note: Giá khác nhau tùy quốc gia; App Store sẽ hiển thị giá của bạn.
+faq:
+  title: Câu hỏi
+  items:
+  - q: Đây có phải là teleprompter không?
+    a: 'Đúng, một teleprompter không cần chỉnh tốc độ cuộn hay điều khiển từ xa. Nó được làm cho một người phát biểu: lời chúc của phù rể hoặc phù dâu, lời chúc mừng, điếu văn, bài giảng hay bài nói chuyện ở chỗ làm. Thay cho thẻ gợi ý, bạn có chính lời của mình, với chỗ đang đọc được làm sáng.'
+  - q: Nó có thực sự theo giọng nói của tôi không?
+    a: Có. Nó lắng nghe trên thiết bị của bạn và khớp những gì bạn nói với kịch bản, nên nó chạy theo tốc độ của bạn, chờ khi bạn dừng và tìm lại bạn sau khi nói ngoài kịch bản.
+  - q: Tôi có cần Internet không?
+    a: 'Chỉ để chuẩn bị: thiết bị của bạn có thể cần tải ngôn ngữ nhận dạng giọng nói của Apple một lần. Sau đó, nó hoạt động không cần sóng, rất tiện ở hội trường làng.'
+  - q: Nó có thể theo những ngôn ngữ nào?
+    a: Ứng dụng tự nhận ra bài phát biểu của bạn bằng ngôn ngữ nào và đề xuất các ngôn ngữ nó có thể theo trên thiết bị. Bạn có thể đổi trên trang của bài phát biểu, và kiểm tra bằng bản dùng thử miễn phí trước ngày diễn.
+  - q: Nếu phòng ồn thì sao?
+    a: Giữ điện thoại gần, hoặc kẹp một micrô nhỏ vào áo. Nếu không nghe được bạn, chữ sẽ chạy tiếp theo nhịp thường ngày cho đến khi nghe được.
+  - q: Đây có phải là đăng ký không?
+    a: Không. Bạn có thể dùng thử miễn phí, và thanh toán một lần {price} sẽ mở khóa toàn bộ mọi bài phát biểu trên tất cả thiết bị của bạn.
+  - q: Bài phát biểu của tôi đi đâu?
+    a: Không đi đâu cả. Bài phát biểu và giọng nói của bạn ở lại trên thiết bị. Thứ duy nhất rời đi là tin nhắn hỗ trợ, nếu bạn chọn gửi.
+  - q: Tôi có thể dùng cho video hay bài thuyết trình không?
+    a: Nó được làm để nói trước phòng. Nó không quay video hay tạo phụ đề. Bạn có thể đọc ghi chú diễn giả trong PowerPoint bằng nó.
+final:
+  title: Đi và nói thật tốt
+  text: Luyện tập ở bàn bếp, rồi đứng lên với sự chắc chắn rằng bạn sẽ không mất chỗ đọc.
+footer:
+  more_by: Thêm sản phẩm của William Warby
+  privacy: Quyền riêng tư
+  terms: Điều khoản
+  support: Hỗ trợ
+  copyright: © {year} {developer}
+  trademark: iPhone, iPad, Mac và App Store là nhãn hiệu của Apple Inc.
+support:
+  title: Hỗ trợ
+  intro: Có gì đó không hoạt động, hay bạn muốn ứng dụng làm thêm điều gì? Hãy cho chúng tôi biết. Có người thật đọc mọi tin nhắn.
+  questions: Câu hỏi thường gặp
+  form_title: Gửi tin nhắn
+  kind: Nội dung về
+  kind_question: Câu hỏi
+  kind_bug: Sự cố
+  kind_idea: Ý tưởng
+  name: Tên của bạn
+  email: Địa chỉ email của bạn
+  message: Tin nhắn
+  message_hint: Chuyện gì đã xảy ra, và bạn đã mong đợi điều gì?
+  files: Ảnh hoặc tệp
+  files_add: Thêm tệp
+  files_hint: 'Tối đa 5 tệp, tổng 10 MB: ảnh, video, PDF hoặc zip.'
+  remove: Xóa
+  send: Gửi
+  sending: Đang gửi…
+  privacy_note: Chúng tôi chỉ dùng nội dung bạn gửi để trả lời bạn.
+  sent_title: Đã gửi tin nhắn
+  sent_text: Cảm ơn bạn. Chúng tôi sẽ trả lời qua email.
+  again: Gửi tin khác
+  err_required: Vui lòng điền tên, địa chỉ email và tin nhắn.
+  err_email: Địa chỉ email này có vẻ không đúng.
+  err_big: 'Tệp quá lớn: tối đa 5 tệp và 10 MB.'
+  err_type: Không thể gửi loại tệp này.
+  err_captcha: Chúng tôi không thể xác minh bạn là người thật. Vui lòng thử lại.
+  err_rate: Hiện có quá nhiều tin nhắn. Vui lòng đợi một phút.
+  err_failed: Gửi không thành công. Vui lòng thử lại.
+  err_offline: Gửi không thành công. Hãy kiểm tra kết nối và thử lại.
+notfound:
+  title: Không tìm thấy trang
+  body: Trang đó đã lạc khỏi kịch bản.
+  home: Về trang đầu
+privacy:
+  title: Quyền riêng tư
+  updated: Cập nhật lần cuối {date}
+  lede: Bài phát biểu và giọng nói của bạn ở lại trên thiết bị. Không có tài khoản, không có quảng cáo. Chi tiết như sau.
+  sections:
+  - h: Chúng tôi là ai
+    p:
+    - '{app} do {developer} làm, một nhà phát triển độc lập ở Vương quốc Anh, là bên kiểm soát đối với các thông tin nhỏ được mô tả ở đây. Để liên hệ, hãy dùng biểu mẫu trên trang hỗ trợ.'
+  - h: Ứng dụng
+    p:
+    - Bài phát biểu của bạn được lưu trên thiết bị. Để theo giọng nói của bạn, ứng dụng dùng micrô và nhận dạng giọng nói của Apple trên thiết bị. Những gì bạn nói không được gửi cho chúng tôi và chúng tôi không lưu. Nếu thiết bị cần một ngôn ngữ giọng nói, nó sẽ tải từ Apple.
+    - Camera chỉ được dùng nếu bạn chọn quét trang, và ảnh chỉ khi bạn chọn. Bản quét và ảnh được đọc trên thiết bị của bạn.
+    - Việc mua hàng do Apple xử lý. Chúng tôi không bao giờ thấy thông tin thanh toán của bạn.
+  - h: Phiên bản thử nghiệm
+    p:
+    - Phiên bản thử nghiệm của ứng dụng, như bản cài qua TestFlight, có thể ghi lại giọng nói của bạn và cách văn bản chuyển động để cải thiện ứng dụng. Sau mỗi bản ghi, bạn chọn gửi hoặc xóa. Phiên bản từ App Store không bao giờ ghi.
+  - h: Tin nhắn hỗ trợ
+    p:
+    - Nếu bạn gửi tin nhắn từ ứng dụng hoặc trang web này, chúng tôi nhận được những gì bạn viết, tên và email nếu bạn cung cấp, ảnh hoặc tệp đính kèm. Từ ứng dụng, chúng tôi nhận phiên bản, mẫu thiết bị, hệ điều hành và ngôn ngữ; từ trang web, trình duyệt và quốc gia. Tin nhắn được chuyển tới hộp thư của chúng tôi qua Cloudflare và Resend. Chúng tôi giữ nó chừng nào còn cần để giúp bạn, và xóa khi bạn yêu cầu.
+  - h: Trang web này
+    p:
+    - Trang được lưu trên GitHub Pages, nơi ghi lại địa chỉ IP của khách truy cập vì lý do bảo mật. Biểu mẫu liên hệ dùng Cloudflare Turnstile để chặn thư rác. Nếu có lỗi trên trang, báo cáo lỗi được gửi tới Sentry mà không có dữ liệu cá nhân.
+    - 'Chúng tôi đếm lượt truy cập bằng thống kê riêng không dùng cookie trên Cloudflare: trang nào được đọc, từ trang web và quốc gia nào, và kích thước màn hình. Không có gì được lưu trên thiết bị của bạn và không có gì nhận diện bạn. Chúng tôi không đặt cookie.'
+    - Nếu bạn chọn ngôn ngữ từ menu, trình duyệt sẽ ghi nhớ trên thiết bị của bạn.
+  - h: Quyền của bạn
+    p:
+    - Theo luật bảo vệ dữ liệu của Vương quốc Anh và EU, bạn có thể yêu cầu bản sao thông tin về bạn, yêu cầu chỉnh sửa hoặc xóa, hoặc phản đối việc sử dụng. Chúng tôi dựa trên lợi ích hợp pháp để trả lời bạn, vận hành trang và giữ an toàn. Bạn có thể khiếu nại lên Information Commissioner’s Office ở Vương quốc Anh hoặc cơ quan địa phương của bạn.
+  - h: Thay đổi
+    p:
+    - Nếu có thay đổi, chúng tôi sẽ cập nhật trang này và ngày ở trên.
+  optout: Đừng đếm lượt truy cập của tôi
+  optout_done: Lượt truy cập của bạn không còn được đếm nữa.
+terms:
+  title: Điều khoản sử dụng
+  updated: Cập nhật lần cuối {date}
+  lede: Điều khoản đơn giản khi dùng {app} và trang web này.
+  sections:
+  - h: Ứng dụng
+    p:
+    - '{app} được cấp phép cho bạn theo thỏa thuận cấp phép người dùng cuối tiêu chuẩn của Apple, áp dụng cùng với điều khoản này. Một lần mua mở khóa việc theo giọng nói cho mọi bài phát biểu trên thiết bị Apple đăng nhập tài khoản của bạn, và của gia đình bạn qua Chia sẻ trong gia đình.'
+  - h: Cách dùng
+    p:
+    - Việc theo giọng nói phụ thuộc vào thiết bị, ngôn ngữ, micrô và căn phòng của bạn. Nó có thể mất chỗ đọc. Hãy luyện tập với bài phát biểu của chính bạn trước ngày diễn, kiểm tra văn bản sau khi quét hoặc nhập, và giữ bản in cho những điều quan trọng.
+    - Bạn chịu trách nhiệm về những gì bạn nói và về việc có quyền dùng văn bản bạn thêm vào.
+  - h: Mua hàng và hoàn tiền
+    p:
+    - Thanh toán và hoàn tiền do Apple xử lý theo điều khoản của App Store. Bạn có thể yêu cầu Apple hoàn tiền tại reportaproblem.apple.com.
+  - h: Trách nhiệm
+    p:
+    - Chúng tôi chăm chút cho {app}, nhưng nó được cung cấp theo hiện trạng. Trong phạm vi pháp luật cho phép, chúng tôi không chịu trách nhiệm cho thiệt hại do ứng dụng lỗi vào ngày diễn. Không có điều nào ở đây giới hạn các quyền bạn có với tư cách người tiêu dùng.
+  - h: Trang web này
+    p:
+    - Văn bản, hình ảnh và thiết kế là của chúng tôi; vui lòng không sao chép khi chưa hỏi. Liên kết đến trang khác không thuộc trách nhiệm của chúng tôi.
+  - h: Luật áp dụng
+    p:
+    - Điều khoản này chịu sự điều chỉnh của pháp luật Anh và xứ Wales. Nếu bạn sống ở nơi khác, bạn vẫn giữ các quyền bảo vệ mà luật nước bạn dành cho bạn.

@@ -1,0 +1,279 @@
+meta:
+  locale: fr_FR
+  title: '{app} : le prompteur qui suit votre voix'
+  description: Un prompteur qui suit votre voix pour votre discours de mariage, votre toast ou un éloge funèbre. Sur iPhone, iPad et Mac. Un seul paiement, sans abonnement.
+  og_title: Levez-vous, parlez, ne perdez jamais votre place
+  og_description: Votre discours sur votre téléphone, qui bouge avec votre voix. Pour les témoins de mariage, les parents des mariés, les éloges funèbres, les départs à la retraite et les interventions au travail.
+  og_image_alt: Un discours sur un téléphone, le mot prononcé mis en lumière
+  privacy_description: 'Ce que {app} et ce site font de vos informations. En bref : votre discours et votre voix restent sur votre appareil.'
+  terms_description: Les conditions d’utilisation de {app} et de ce site.
+  support_description: Aide pour {app}, réponses aux questions fréquentes et formulaire de contact.
+nav:
+  skip: Aller au contenu
+  home: Accueil de {app}
+  how: Comment ça marche
+  layouts: Affichages
+  pricing: Prix
+  faq: Questions
+  support: Assistance
+  language: Langue
+store:
+  soon: Bientôt sur l’App Store
+  download: Télécharger sur l’App Store
+  devices: Pour iPhone, iPad et Mac
+hero:
+  title: Levez-vous, parlez, <em>ne perdez jamais votre place.</em>
+  lede: '{app} vous écoute pendant votre discours et garde les mots en phase avec votre voix. Levez les yeux quand vous voulez. Quand vous revenez au texte, votre place est éclairée.'
+  note: Essai gratuit. Un paiement de {price} débloque tout. Sans abonnement.
+  see: Voyez-le suivre une voix
+demo:
+  label: Une démonstration de l’écran de parole
+  titles:
+  - Discours de témoin
+  - Discours de départ à la retraite
+  - Toast d’anniversaire de mariage
+  speech:
+  - Mesdames et messieurs,
+  - pour ceux d’entre vous qui ne me connaissent pas,
+  - je m’appelle Tom,
+  - et j’ai eu le grand privilège
+  - d’être le meilleur ami de Daniel
+  - depuis vingt-deux ans.
+  - ''
+  - J’ai rencontré Daniel
+  - le premier jour d’école.
+  - Il portait un pull
+  - trois tailles trop grand,
+  - et il m’a dit,
+  - avec une assurance totale,
+  - qu’il allait devenir astronaute.
+  - ''
+  - Il n’est pas astronaute.
+  - Mais c’est l’ami le plus fidèle
+  - qu’on puisse souhaiter.
+  - ''
+  - Alors, je vous demande
+  - de vous lever
+  - et de lever vos verres.
+  - À Daniel et Sophie.
+  adlib: « …franchement, vous auriez dû voir ce pull. »
+  mic_listening: Écoute toujours
+  mic_pace: Suit votre rythme
+  mic_waiting: En attente de vous
+  mic_off: À l’écoute
+follow:
+  kicker: Il vous suit
+  title: Les mots bougent quand vous bougez
+  intro: 'Pas de vitesse de défilement à régler, pas de télécommande, personne pour tenir vos notes. Essayez : les mêmes moments arrivent dans chaque vrai discours.'
+  read: Lisez à voix haute
+  read_text: Le mot que vous prononcez s’allume et la ligne suivante vient à votre rencontre, à votre rythme, quelle que soit votre façon de parler.
+  pause: Marquez une pause pour un rire
+  pause_text: Un rire, une gorgée d’eau, une boule dans la gorge. Les mots restent exactement là où ils sont jusqu’à ce que vous repreniez.
+  adlib: Improvisez
+  adlib_text: Dites quelque chose qui n’est pas écrit. Les mots restent immobiles, et quand vous revenez à votre discours, il vous retrouve.
+  noise: La salle devient bruyante
+  noise_text: S’il ne vous entend pas par-dessus les applaudissements, les mots continuent à votre rythme habituel, puis se recalent sur votre place dès qu’il vous entend de nouveau.
+  note: Si vous touchez ou faites défiler les mots, ils cessent de bouger seuls jusqu’à ce qu’il vous entende à nouveau. Un clavier ou une télécommande de présentation fonctionne aussi.
+layouts:
+  kicker: Lisez à votre façon
+  title: Quatre façons de voir les mêmes mots
+  intro: Choisissez celle où vous retrouvez votre place d’un coup d’œil. Changez la taille du texte pendant que vous regardez.
+  phrases: Phrases
+  phrases_text: Une ligne par souffle
+  thought: Une idée
+  thought_text: Seulement ce que vous dites maintenant
+  cards: Fiches
+  cards_text: Tourne toute seule, une idée à la fois
+  page: Page entière
+  page_text: Paragraphes ordinaires
+  size: Taille du texte
+sources:
+  kicker: Faire entrer votre discours
+  title: Où qu’il se trouve
+  intro: L’app demande où se trouve votre discours, avec des mots simples, et ouvre le bon outil.
+  copied: J’ai copié le texte
+  copied_text: Collez-le depuis les notes, un message ou ailleurs.
+  file: Dans un fichier
+  file_text: Word, PDF, notes PowerPoint, pages web, livres électroniques et plus.
+  email: Dans un e-mail ou un message
+  email_text: Elle vous montre les deux ou trois gestes à faire.
+  paper: Sur papier
+  paper_text: Numérisez les pages avec l’appareil photo de votre iPhone ou iPad et vérifiez le résultat.
+  photo: Sur une photo
+  photo_text: Choisissez les photos des pages, dans l’ordre.
+  write: Pas encore écrit
+  write_text: Tapez-le ou dictez-le directement ici.
+occasions:
+  kicker: Un discours qui compte
+  title: Pour le jour que l’on ne vit qu’une fois
+  intro: La plupart des personnes qui utilisent {app} ne sont pas des orateurs. Elles ont un seul discours, et elles veulent qu’il se passe bien.
+  items:
+  - name: Témoins de mariage
+    line: Pour ceux d’entre vous qui ne me connaissent pas…
+  - name: Parents des mariés
+    line: Depuis le jour de ta naissance…
+  - name: Éloge funèbre
+    line: Elle aurait dit à chacun de nous de faire court.
+  - name: Départ à la retraite
+    line: Trente ans, et une seule imprimante cassée.
+  - name: Remise de prix
+    line: Je ne m’attendais pas à me retrouver ici.
+  - name: Conférences et sermons
+    line: Il y a dix-huit mois, nous nous sommes posé une question simple.
+private:
+  kicker: À vous
+  title: Vos mots ne quittent jamais votre téléphone
+  text: L’écoute se fait sur votre appareil, avec la reconnaissance vocale d’Apple. Pas de compte, pas d’envoi de votre discours ni de votre voix, et ça marche hors connexion une fois votre langue prête.
+  one: Pas de compte
+  two: Pas de publicité
+  three: Fonctionne hors connexion
+check:
+  title: Une vérification rapide avant de vous lever
+  items:
+  - name: Micro
+    line: Il peut vous entendre.
+  - name: Votre discours
+    line: Enregistré ici, pas besoin d’Internet.
+  - name: Batterie
+    line: Suffisant pour aller au bout.
+  - name: À vous
+    line: Activez le Mode silencieux et Ne pas déranger.
+  text: L’écran reste allumé pendant que vous parlez.
+pricing:
+  kicker: Prix
+  title: Payez une fois, pour le seul discours
+  free_name: Gratuit
+  free_price: Gratuit
+  free_points:
+  - Ajoutez, importez et modifiez autant de discours que vous voulez
+  - Les quatre affichages
+  - Il suit votre voix pour les {words} premiers mots de chaque discours
+  full_name: Tout
+  full_price: '{price}'
+  full_once: une fois
+  full_points:
+  - Il suit votre voix jusqu’au tout dernier mot
+  - iPhone, iPad et Mac, avec un seul achat
+  - Partagé avec votre famille grâce au Partage familial
+  - Sans abonnement, jamais
+  note: Les prix varient selon le pays ; l’App Store affiche le vôtre.
+faq:
+  title: Questions
+  items:
+  - q: Est-ce un prompteur ?
+    a: 'Oui, un prompteur qui n’a besoin ni de vitesse de défilement ni de télécommande. Il est conçu pour une personne qui prend la parole : un discours de témoin de mariage, un toast, un éloge funèbre, un sermon ou une intervention au travail. Au lieu de fiches, vous avez vos propres mots, avec votre place éclairée.'
+  - q: Suit-il vraiment ma voix ?
+    a: 'Oui. Il écoute sur votre appareil et fait correspondre ce que vous dites à votre texte : il avance à votre rythme, attend quand vous marquez une pause et vous retrouve après une improvisation.'
+  - q: Faut-il Internet ?
+    a: 'Seulement pour la préparation : votre appareil peut avoir besoin de télécharger une fois la langue de reconnaissance vocale d’Apple. Ensuite, il fonctionne sans réseau, pratique dans les salles des fêtes de village.'
+  - q: Quelles langues peut-il suivre ?
+    a: L’app détermine la langue de votre discours et propose celles qu’elle peut suivre sur votre appareil. Vous pouvez la changer sur la page du discours, et la vérifier avec un essai gratuit avant le jour J.
+  - q: Et si la salle est bruyante ?
+    a: Gardez le téléphone près de vous, ou accrochez un petit micro à vos vêtements. S’il ne vous entend pas, les mots avancent à votre rythme habituel jusqu’à ce qu’il vous entende.
+  - q: Est-ce un abonnement ?
+    a: Non. L’essai est gratuit, et un paiement unique de {price} débloque l’intégralité de chaque discours sur tous vos appareils.
+  - q: Où vont mes discours ?
+    a: Nulle part. Vos discours et votre voix restent sur votre appareil. Le seul élément qui en sort est un message d’assistance, si vous choisissez d’en envoyer un.
+  - q: Puis-je l’utiliser pour une vidéo ou une présentation ?
+    a: Il est conçu pour parler dans une salle. Il n’enregistre pas de vidéo et ne crée pas de sous-titres. Vous pouvez lire avec lui vos notes PowerPoint.
+final:
+  title: Allez-y, lancez-vous
+  text: Entraînez-vous à la table de la cuisine, puis levez-vous en sachant que vous ne perdrez pas votre place.
+footer:
+  more_by: Plus de William Warby
+  privacy: Confidentialité
+  terms: Conditions
+  support: Assistance
+  copyright: © {year} {developer}
+  trademark: iPhone, iPad, Mac et App Store sont des marques d’Apple Inc.
+support:
+  title: Assistance
+  intro: Quelque chose ne fonctionne pas, ou vous aimeriez que l’app fasse autre chose ? Dites-le-nous. Une personne lit chaque message.
+  questions: Questions fréquentes
+  form_title: Envoyer un message
+  kind: Sujet
+  kind_question: Question
+  kind_bug: Problème
+  kind_idea: Idée
+  name: Votre nom
+  email: Votre adresse e-mail
+  message: Message
+  message_hint: Que s’est-il passé, et qu’attendiez-vous ?
+  files: Photos ou fichiers
+  files_add: Ajouter des fichiers
+  files_hint: 'Jusqu’à 5 fichiers, 10 Mo au total : photos, vidéo, PDF ou ZIP.'
+  remove: Retirer
+  send: Envoyer
+  sending: Envoi en cours…
+  privacy_note: Nous utilisons ce que vous envoyez uniquement pour vous répondre.
+  sent_title: Message envoyé
+  sent_text: Merci. Nous vous répondrons par e-mail.
+  again: En envoyer un autre
+  err_required: Merci d’indiquer votre nom, votre adresse e-mail et votre message.
+  err_email: Cette adresse e-mail ne semble pas correcte.
+  err_big: 'Les fichiers sont trop volumineux : 5 fichiers et 10 Mo au maximum.'
+  err_type: Ce type de fichier ne peut pas être envoyé.
+  err_captcha: Nous n’avons pas pu vérifier que vous êtes humain. Veuillez réessayer.
+  err_rate: Trop de messages en peu de temps. Veuillez patienter une minute.
+  err_failed: L’envoi n’a pas abouti. Veuillez réessayer.
+  err_offline: L’envoi n’a pas abouti. Vérifiez votre connexion et réessayez.
+notfound:
+  title: Page introuvable
+  body: Cette page s’est éloignée du texte.
+  home: Retour au début
+privacy:
+  title: Confidentialité
+  updated: 'Dernière mise à jour : {date}'
+  lede: Votre discours et votre voix restent sur votre appareil. Il n’y a ni compte ni publicité. Les détails suivent.
+  sections:
+  - h: Qui nous sommes
+    p:
+    - '{app} est conçue par {developer}, un développeur indépendant au Royaume-Uni, responsable du traitement des quelques informations décrites ici. Pour nous contacter, utilisez le formulaire de la page d’assistance.'
+  - h: L’application
+    p:
+    - Vos discours sont conservés sur votre appareil. Pour suivre votre voix, l’application utilise votre microphone et la reconnaissance vocale d’Apple, sur l’appareil. Ce que vous dites n’est ni envoyé ni stocké par nous. Si votre appareil a besoin d’une langue de reconnaissance vocale, il la télécharge depuis Apple.
+    - L’appareil photo n’est utilisé que si vous choisissez de numériser des pages, et les photos uniquement si vous les sélectionnez. Les numérisations et les photos sont lues sur votre appareil.
+    - Les achats sont gérés par Apple. Nous ne voyons jamais vos informations de paiement.
+  - h: Versions de test
+    p:
+    - Les versions de test de l’application, comme celles installées via TestFlight, peuvent enregistrer votre voix et le déplacement du texte, afin d’améliorer l’application. Après un enregistrement, vous décidez de l’envoyer ou de le supprimer. Les versions de l’App Store n’enregistrent jamais.
+  - h: Messages d’assistance
+    p:
+    - Si vous envoyez un message depuis l’application ou ce site, nous recevons ce que vous écrivez, votre nom et votre adresse e-mail si vous les indiquez, les photos ou fichiers joints et, depuis l’application, sa version, le modèle de votre appareil, son système d’exploitation et sa langue ; depuis le site, votre navigateur et votre pays. Le message est livré à notre boîte aux lettres via Cloudflare et Resend. Nous le conservons aussi longtemps que nécessaire pour vous aider, et le supprimons sur demande.
+  - h: Ce site
+    p:
+    - Le site est hébergé par GitHub Pages, qui enregistre les adresses IP des visiteurs pour des raisons de sécurité. Le formulaire de contact utilise Cloudflare Turnstile pour éviter le spam. Si quelque chose casse sur une page, un rapport d’erreur sans donnée personnelle est envoyé à Sentry.
+    - 'Nous comptons les visites avec nos propres statistiques sans cookies, sur Cloudflare : quelles pages sont lues, depuis quel site et quel pays, et sur quelle taille d’écran. Rien n’est stocké sur votre appareil et rien ne vous identifie. Nous ne déposons aucun cookie.'
+    - Si vous choisissez une langue dans le menu, votre navigateur la mémorise sur votre appareil.
+  - h: Vos droits
+    p:
+    - En vertu du droit britannique et européen de la protection des données, vous pouvez demander une copie des informations vous concernant, nous demander de les corriger ou de les supprimer, ou vous opposer à leur utilisation. Nous nous appuyons sur notre intérêt légitime à vous répondre, à faire fonctionner le site et à le sécuriser. Vous pouvez vous plaindre auprès de l’Information Commissioner’s Office au Royaume-Uni ou de votre autorité locale.
+  - h: Modifications
+    p:
+    - Si cela change, nous mettrons à jour cette page et la date ci-dessus.
+  optout: Ne pas compter mes visites
+  optout_done: Vos visites ne sont plus comptées.
+terms:
+  title: Conditions d’utilisation
+  updated: 'Dernière mise à jour : {date}'
+  lede: Des conditions simples pour utiliser {app} et ce site.
+  sections:
+  - h: L’application
+    p:
+    - '{app} vous est concédée sous licence selon le contrat de licence standard de l’utilisateur final d’Apple, qui s’applique en plus de ces conditions. Un achat débloque le suivi vocal pour chaque discours sur les appareils Apple connectés à votre compte, et ceux de votre famille via le Partage familial.'
+  - h: Utilisation
+    p:
+    - Le suivi de la voix dépend de votre appareil, de votre langue, de votre microphone et de la salle. Il peut perdre sa place. Entraînez-vous avec votre propre discours avant le jour J, vérifiez le texte après un scan ou un import, et gardez une copie imprimée de tout ce qui compte.
+    - Vous êtes responsable de ce que vous dites et de votre droit d’utiliser le texte que vous ajoutez.
+  - h: Achats et remboursements
+    p:
+    - Le paiement et les remboursements sont gérés par Apple selon les conditions de l’App Store. Vous pouvez demander un remboursement à Apple sur reportaproblem.apple.com.
+  - h: Responsabilité
+    p:
+    - Nous soignons {app}, mais l’application est fournie telle quelle. Dans la mesure permise par la loi, nous ne sommes pas responsables des pertes causées par une défaillance le jour J. Rien ici ne limite les droits que vous avez en tant que consommateur.
+  - h: Ce site
+    p:
+    - Les textes, images et le design nous appartiennent ; merci de ne pas les copier sans demander. Les liens vers d’autres sites ne relèvent pas de notre responsabilité.
+  - h: Droit applicable
+    p:
+    - Ces conditions sont régies par le droit de l’Angleterre et du pays de Galles. Si vous vivez ailleurs, vous conservez les protections que vous donne votre propre droit.

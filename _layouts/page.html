@@ -1,0 +1,32 @@
+---
+layout: base
+---
+{%- include i18n.html -%}
+<article class="doc"><div class="wrap wrap--narrow">
+{%- case page.key -%}
+{%- when 'privacy' -%}{%- assign d = t.privacy -%}
+{%- when 'terms' -%}{%- assign d = t.terms -%}
+{%- else -%}{%- assign d = t.support -%}
+{%- endcase %}
+<h1>{{ d.title }}</h1>
+{%- if page.key == 'support' %}
+<p class="lede">{{ t.support.intro }}</p>
+{% include contact-form.html %}
+<h2>{{ t.support.questions }}</h2>
+{%- for item in t.faq.items %}
+<details><summary>{{ item.q }}</summary><p>{{ item.a }}</p></details>
+{%- endfor %}
+{%- else %}
+{%- assign legal_date = site.legal_updated | date: '%Y-%m-%d' %}
+{%- capture time_tag %}<time datetime="{{ legal_date }}">{{ legal_date }}</time>{% endcapture %}
+<p class="note">{{ d.updated | replace: ph_date, time_tag }}</p>
+<p class="lede">{{ d.lede }}</p>
+{%- for s in d.sections %}
+<h2>{{ s.h }}</h2>
+{%- for p in s.p %}<p>{{ p }}</p>{% endfor %}
+{%- endfor %}
+{%- if page.key == 'privacy' %}
+<p><button type="button" class="btn btn--quiet" data-optout data-done="{{ t.privacy.optout_done }}">{{ t.privacy.optout }}</button></p>
+{%- endif %}
+{%- endif %}
+</div></article>

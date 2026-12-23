@@ -1,0 +1,278 @@
+meta:
+  locale: hr_HR
+  title: '{app}: teleprompter koji prati vaš glas'
+  description: Teleprompter koji pomiče tekst prema vašem glasu za svadbeni govor ili zdravicu. Na iPhoneu, iPadu i Macu. Jedna kupnja, bez pretplate.
+  og_title: Ustanite, počnite govoriti i nikad ne izgubite mjesto
+  og_description: Vaš govor na telefonu, koji se kreće s vašim glasom. Za kumove, roditelje mladenaca, sprovodne govore, umirovljenja i govore na poslu.
+  og_image_alt: Govor na telefonu s osvijetljenom riječju koja se izgovara
+  privacy_description: 'Što {app} i ova web-stranica rade s vašim podacima. Ukratko: vaš govor i vaš glas ostaju na vašem uređaju.'
+  terms_description: Uvjeti korištenja aplikacije {app} i ove web-stranice.
+  support_description: Pomoć za {app}, odgovori na česta pitanja i obrazac za kontakt.
+nav:
+  skip: Preskoči na sadržaj
+  home: Početna stranica za {app}
+  how: Kako radi
+  layouts: Prikazi
+  pricing: Cijena
+  faq: Pitanja
+  support: Podrška
+  language: Jezik
+store:
+  soon: Uskoro u App Storeu
+  download: Preuzmite iz App Storea
+  devices: Za iPhone, iPad i Mac
+hero:
+  title: Ustanite, počnite govoriti, <em>i nikad ne izgubite mjesto.</em>
+  lede: '{app} sluša dok držite govor i drži riječi u skladu s vašim glasom. Pogledajte gore kad god želite. Kad se vratite tekstu, vaše je mjesto osvijetljeno.'
+  note: Isprobajte besplatno. Jedna kupnja od {price} otključava sve. Bez pretplate.
+  see: Pogledajte kako prati glas
+demo:
+  label: Prikaz zaslona za govor
+  titles:
+  - Kumov govor
+  - Oproštaj pri umirovljenju
+  - Zdravica za godišnjicu
+  speech:
+  - Dame i gospodo,
+  - za one među vama koji me ne poznajete,
+  - zovem se Toni,
+  - i imao sam veliku čast
+  - biti Danijelov najbolji prijatelj
+  - dvadeset i dvije godine.
+  - ''
+  - Danijela sam prvi put upoznao
+  - prvog dana u školi.
+  - Imao je džemper
+  - za tri broja prevelik,
+  - i rekao mi je,
+  - s potpunim samopouzdanjem,
+  - da će postati astronaut.
+  - ''
+  - Nije astronaut.
+  - Ali je najodaniji prijatelj
+  - kojeg itko može poželjeti.
+  - ''
+  - Zato vas molim, ustanite
+  - i podignite čaše.
+  - Za Danijela i Sofiju!
+  adlib: „…i iskreno, trebali ste vidjeti onaj džemper.“
+  mic_listening: Još slušam
+  mic_pace: Držim vaš tempo
+  mic_waiting: Čekam vas
+  mic_off: Čeka da govorite
+follow:
+  kicker: Prati vas
+  title: Riječi se pomiču kad se pomaknete vi
+  intro: 'Nema brzine pomicanja za postaviti, nema daljinskog, nitko ne drži vaše bilješke. Isprobajte: iste se stvari događaju u svakom pravom govoru.'
+  read: Pročitajte naglas
+  read_text: Riječ koju izgovarate se osvijetli, a sljedeći red dolazi vama, vašom brzinom, kako god govorite.
+  pause: Zastanite zbog smijeha
+  pause_text: Smijeh, gutljaj vode, knedla u grlu. Riječi ostaju točno tamo gdje jesu dok ne nastavite.
+  adlib: Odstupite od teksta
+  adlib_text: Recite nešto što nije napisano. Riječi stoje mirno, a kad se vratite govoru, on vas pronađe.
+  noise: U dvorani je glasno
+  noise_text: Ako vas ne čuje preko pljeska, riječi idu dalje vašom uobičajenom brzinom, a kad vas ponovno čuje, vrate se na vaše mjesto.
+  note: Dodirnete li riječi ili ih pomičete, one se same od sebe ne miču dok vas ponovno ne čuje. Radi i tipkovnica ili daljinski za prezentacije.
+layouts:
+  kicker: Čitajte na svoj način
+  title: Četiri načina da vidite iste riječi
+  intro: Odaberite onaj u kojem u trenu pronađete svoje mjesto. Veličinu teksta možete mijenjati dok gledate.
+  phrases: Fraze
+  phrases_text: Redak za svaki dah
+  thought: Jedna misao
+  thought_text: Samo ono što upravo govorite
+  cards: Kartice
+  cards_text: Okreće se sam, jedna misao po jedna
+  page: Cijela stranica
+  page_text: Obični odlomci
+  size: Veličina teksta
+sources:
+  kicker: Unos vašeg govora
+  title: Gdje god sada bio
+  intro: Aplikacija pita običnim riječima gdje je vaš govor i otvara pravi alat.
+  copied: Kopirano je
+  copied_text: Zalijepite ga iz bilješki, poruke ili bilo kamo drugdje.
+  file: U datoteci
+  file_text: Word, PDF, bilješke za govornika u PowerPointu, web-stranice, e-knjige i još mnogo toga.
+  email: U e-pošti ili poruci
+  email_text: Pokazat će vam dva ili tri dodira koja trebate.
+  paper: Na papiru
+  paper_text: Skenirajte stranice kamerom iPhonea ili iPada i provjerite rezultat.
+  photo: Na fotografiji
+  photo_text: Odaberite fotografije stranica, redom.
+  write: Još nije zapisan
+  write_text: Upišite ga ili ga diktirajte odmah tamo.
+occasions:
+  kicker: Jedan govor koji se računa
+  title: Za dan koji se doživi samo jednom
+  intro: Većina ljudi koji koriste {app} nisu govornici. Imaju jedan govor i žele da prođe dobro.
+  items:
+  - name: Kum i kuma
+    line: Za one među vama koji me ne poznajete…
+  - name: Roditelji mladenaca
+    line: Od dana kad si se rodio…
+  - name: Sprovodni govor
+    line: Sigurno bi svakome od nas rekla da budemo kratki.
+  - name: Umirovljenje
+    line: Trideset godina i samo jedan pokvareni pisač.
+  - name: Nagrade
+    line: Nije mi ni palo na pamet da ću stajati ovdje.
+  - name: Predavanja i propovijedi
+    line: Prije osamnaest mjeseci postavili smo jednostavno pitanje.
+private:
+  kicker: Vaše
+  title: Vaše riječi nikad ne napuštaju vaš telefon
+  text: Slušanje se odvija na vašem uređaju, uz Appleovo prepoznavanje govora. Bez računa, bez slanja vašeg govora ili glasa, a radi i bez mreže kad je vaš jezik spreman.
+  one: Bez računa
+  two: Bez oglasa
+  three: Radi bez mreže
+check:
+  title: Brza provjera prije nego ustanete
+  items:
+  - name: Mikrofon
+    line: Čuje vas.
+  - name: Vaš govor
+    line: Spremljen ovdje, bez potrebe za internetom.
+  - name: Baterija
+    line: Dovoljno za cijeli govor.
+  - name: Jedna stvar za vas
+    line: Uključite Način rada Bez zvuka i Ne ometaj.
+  text: Zaslon ostaje uključen dok govorite.
+pricing:
+  kicker: Cijena
+  title: Platite jednom, za jedan govor
+  free_name: Besplatno
+  free_price: Besplatno
+  free_points:
+  - Dodajte, uvezite i uređujte koliko god želite govora
+  - Sva četiri prikaza
+  - Prati vaš glas za prvih {words} riječi svakog govora
+  full_name: Sve
+  full_price: '{price}'
+  full_once: jednom
+  full_points:
+  - Prati vaš glas do posljednje riječi
+  - iPhone, iPad i Mac jednom kupnjom
+  - Dijeljeno s obitelji putem Dijeljenja u obitelji
+  - Bez pretplate, nikad
+  note: Cijene se razlikuju po državi; App Store prikazuje vašu.
+faq:
+  title: Pitanja
+  items:
+  - q: Je li ovo teleprompter?
+    a: 'Da, onaj koji ne treba brzinu pomicanja ni daljinski. Napravljen je za jednu osobu koja drži govor: kumovski govor, zdravicu, sprovodni govor, propovijed ili predavanje na poslu. Umjesto kartica imate vlastite riječi, s osvijetljenim mjestom.'
+  - q: Stvarno prati moj glas?
+    a: Da. Sluša na vašem uređaju i uspoređuje što kažete s vašim tekstom, pa se kreće vašom brzinom, čeka kad napravite pauzu i pronađe vas opet nakon odstupanja.
+  - q: Treba li mi internet?
+    a: 'Samo za pripremu: uređaj možda jednom treba preuzeti Appleov jezik za prepoznavanje govora. Poslije radi bez signala, što je zgodno u domovima kulture.'
+  - q: Koje jezike može pratiti?
+    a: Aplikacija prepoznaje na kojem je jeziku vaš govor i nudi one koje može pratiti na vašem uređaju. Jezik možete promijeniti na stranici govora i isprobati ga besplatno prije velikog dana.
+  - q: Što ako je prostorija bučna?
+    a: Držite telefon blizu ili na odjeću prikačite mali mikrofon. Ako vas ne čuje, riječi idu dalje vašom uobičajenom brzinom dok vas ne čuje.
+  - q: Je li ovo pretplata?
+    a: Ne. Možete isprobati besplatno, a jedna kupnja od {price} otključava cijeli svaki govor na svim vašim uređajima.
+  - q: Kamo odlaze moji govori?
+    a: Nikamo. Vaši govori i vaš glas ostaju na vašem uređaju. Jedino što odlazi je poruka podršci, ako je odlučite poslati.
+  - q: Mogu li to koristiti za video ili prezentaciju?
+    a: Napravljen je za govor u prostoriji. Ne snima video i ne izrađuje titlove. Njime možete čitati bilješke za govornika iz PowerPointa.
+final:
+  title: Idite i održite ga
+  text: Vježbajte za kuhinjskim stolom, pa ustanite znajući da nećete izgubiti mjesto.
+footer:
+  more_by: Još od Williama Warbyja
+  privacy: Privatnost
+  terms: Uvjeti
+  support: Podrška
+  copyright: © {year} {developer}
+  trademark: iPhone, iPad, Mac i App Store zaštitni su znakovi tvrtke Apple Inc.
+support:
+  title: Podrška
+  intro: Nešto ne radi ili biste željeli da aplikacija radi nešto drugo? Javite nam. Svaku poruku čita osoba.
+  questions: Česta pitanja
+  form_title: Pošaljite poruku
+  kind: O čemu se radi
+  kind_question: Pitanje
+  kind_bug: Problem
+  kind_idea: Ideja
+  name: Vaše ime
+  email: Vaša e-adresa
+  message: Poruka
+  message_hint: Što se dogodilo i što ste očekivali?
+  files: Slike ili datoteke
+  files_add: Dodaj datoteke
+  files_hint: 'Do 5 datoteka, ukupno 10 MB: slike, video, PDF ili zip.'
+  remove: Ukloni
+  send: Pošalji
+  sending: Šalje se…
+  privacy_note: Ono što pošaljete koristimo samo da vam odgovorimo.
+  sent_title: Poruka poslana
+  sent_text: Hvala. Odgovorit ćemo vam e-poštom.
+  again: Pošalji drugu
+  err_required: Upišite ime, e-adresu i poruku.
+  err_email: Ta e-adresa ne izgleda ispravno.
+  err_big: 'Datoteke su prevelike: najviše 5 datoteka i 10 MB.'
+  err_type: Ta vrsta datoteke ne može se poslati.
+  err_captcha: Nismo mogli provjeriti jeste li čovjek. Pokušajte ponovno.
+  err_rate: Trenutno ima previše poruka. Pričekajte minutu.
+  err_failed: Nije uspjelo. Pokušajte ponovno.
+  err_offline: Nije uspjelo. Provjerite vezu i pokušajte ponovno.
+notfound:
+  title: Stranica nije pronađena
+  body: Ta je stranica skrenula s scenarija.
+  home: Natrag na početak
+privacy:
+  title: Privatnost
+  updated: 'Zadnje ažuriranje: {date}'
+  lede: Vaš govor i vaš glas ostaju na vašem uređaju. Nema računa i nema oglasa. Detalji slijede.
+  sections:
+  - h: Tko smo
+    p:
+    - '{app} izrađuje {developer}, neovisni programer iz Ujedinjenog Kraljevstva, koji je voditelj obrade malih količina podataka opisanih ovdje. Za kontakt upotrijebite obrazac na stranici podrške.'
+  - h: Aplikacija
+    p:
+    - Vaši su govori pohranjeni na vašem uređaju. Za praćenje vašeg glasa aplikacija koristi mikrofon i Appleovo prepoznavanje govora na uređaju. Ono što kažete ne šaljemo nama niti to mi pohranjujemo. Ako uređaju treba jezik za govor, preuzima ga od Applea.
+    - Kamera se koristi samo ako odlučite skenirati stranice, a fotografije samo ako ih odaberete. Skeniranja i fotografije čitaju se na vašem uređaju.
+    - Kupnje obrađuje Apple. Vaše podatke o plaćanju nikad ne vidimo.
+  - h: Testne verzije
+    p:
+    - Testne verzije aplikacije, primjerice one instalirane putem TestFlighta, mogu snimati vaš glas i kako se tekst pomicao, radi poboljšanja aplikacije. Nakon snimke vi birate hoćete li je poslati ili izbrisati. Verzije iz App Storea nikad ne snimaju.
+  - h: Poruke podršci
+    p:
+    - Ako pošaljete poruku iz aplikacije ili s ove web-stranice, primamo ono što napišete, vaše ime i e-adresu ako ih navedete, sve slike ili datoteke koje priložite te, iz aplikacije, njezinu verziju, model uređaja, operacijski sustav i jezik; s web-stranice vaš preglednik i državu. Poruka nam stiže u poštansko sanduče preko Cloudflarea i Resenda. Čuvamo je onoliko dugo koliko nam je potrebno da vam pomognemo i brišemo je na zahtjev.
+  - h: Ova web-stranica
+    p:
+    - Stranica je smještena na GitHub Pages, koji iz sigurnosnih razloga bilježi IP adrese posjetitelja. Obrazac za kontakt koristi Cloudflare Turnstile da zadrži neželjenu poštu. Ako se nešto na stranici pokvari, izvješće o pogrešci odlazi u Sentry bez osobnih podataka.
+    - 'Posjete brojimo vlastitom statistikom bez kolačića na Cloudflareu: koje se stranice čitaju, s koje stranice i iz koje države te na kojoj veličini zaslona. Ništa se ne pohranjuje na vašem uređaju i ništa vas ne identificira. Ne postavljamo kolačiće.'
+    - Ako odaberete jezik iz izbornika, vaš ga preglednik pamti na vašem uređaju.
+  - h: Vaša prava
+    p:
+    - Prema zakonima o zaštiti podataka Ujedinjenog Kraljevstva i EU-a možete zatražiti kopiju podataka o sebi, zatražiti da ih ispravimo ili izbrišemo, ili se usprotiviti njihovoj uporabi. Oslanjamo se na naš legitimni interes da vam odgovorimo, vodimo stranicu i čuvamo je sigurnom. Možete se žaliti Uredu povjerenika za informiranje (Information Commissioner’s Office) u Ujedinjenom Kraljevstvu ili nadležnom tijelu za zaštitu podataka u svojoj državi.
+  - h: Promjene
+    p:
+    - Ako se ovo promijeni, ažurirat ćemo ovu stranicu i gore navedeni datum.
+  optout: Ne brojite moje posjete
+  optout_done: Vaše se posjete više ne broje.
+terms:
+  title: Uvjeti korištenja
+  updated: 'Zadnje ažuriranje: {date}'
+  lede: Jednostavni uvjeti za korištenje aplikacije {app} i ove web-stranice.
+  sections:
+  - h: Aplikacija
+    p:
+    - '{app} vam se licencira prema Appleovu standardnom ugovoru o licenci za krajnjeg korisnika, koji vrijedi uz ove uvjete. Jednom kupnjom otključava se praćenje glasa za svaki govor na Appleovim uređajima prijavljenima na vaš račun, a na uređajima vaše obitelji putem Dijeljenja u obitelji.'
+  - h: Korištenje
+    p:
+    - Praćenje glasa ovisi o vašem uređaju, jeziku, mikrofonu i prostoriji. Može izgubiti mjesto. Vježbajte sa svojim govorom prije dana, provjerite tekst nakon skeniranja ili uvoza i zadržite ispisanu kopiju svega što je važno.
+    - Odgovorni ste za ono što kažete i za to imate li pravo koristiti tekst koji dodajete.
+  - h: Kupnje i povrati
+    p:
+    - Plaćanje i povrate obrađuje Apple prema uvjetima App Storea. Povrat možete zatražiti od Applea na reportaproblem.apple.com.
+  - h: Odgovornost
+    p:
+    - Brinemo o {app}, ali se pruža kakva jest. U mjeri u kojoj zakon dopušta, nismo odgovorni za gubitke uzrokovane kvarom na dan govora. Ništa ovdje ne ograničava prava koja imate kao potrošač.
+  - h: Ova web-stranica
+    p:
+    - Tekst, slike i dizajn su naši; molimo ne kopirajte ih bez dopuštenja. Poveznice na druge stranice nisu u našoj odgovornosti.
+  - h: Pravo
+    p:
+    - Na ove uvjete primjenjuje se pravo Engleske i Walesa. Ako živite drugdje, zadržavate zaštite koje vam daje vaše vlastito pravo.

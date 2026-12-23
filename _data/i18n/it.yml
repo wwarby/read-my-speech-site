@@ -1,0 +1,278 @@
+meta:
+  locale: it_IT
+  title: '{app}: il gobbo che segue la tua voce'
+  description: Il gobbo che segue la tua voce per il discorso di nozze, il brindisi o l’elogio funebre. Su iPhone, iPad e Mac. Un pagamento, niente abbonamento.
+  og_title: Alzati, inizia a parlare e non perdere mai il filo
+  og_description: Il tuo discorso sul telefono, che si muove con la tua voce. Per testimoni di nozze, genitori degli sposi, elogi funebri, pensionamenti e interventi di lavoro.
+  og_image_alt: Un discorso su un telefono con la parola pronunciata illuminata
+  privacy_description: 'Cosa fanno {app} e questo sito con le tue informazioni. In breve: il tuo discorso e la tua voce restano sul tuo dispositivo.'
+  terms_description: Le condizioni per usare {app} e questo sito.
+  support_description: Assistenza per {app}, risposte alle domande frequenti e un modulo per metterti in contatto.
+nav:
+  skip: Vai al contenuto
+  home: Home di {app}
+  how: Come funziona
+  layouts: Visualizzazioni
+  pricing: Prezzo
+  faq: Domande
+  support: Assistenza
+  language: Lingua
+store:
+  soon: Presto disponibile su App Store
+  download: Scarica su App Store
+  devices: Per iPhone, iPad e Mac
+hero:
+  title: Alzati, inizia a parlare, <em>e non perdere mai il filo.</em>
+  lede: '{app} ti ascolta mentre tieni il discorso e tiene le parole in sintonia con la tua voce. Alza lo sguardo quando vuoi. Quando torni a guardare, il tuo punto è illuminato.'
+  note: Provalo gratis. Un pagamento unico di {price} sblocca tutto. Nessun abbonamento.
+  see: Guarda come segue una voce
+demo:
+  label: Una dimostrazione della schermata del discorso
+  titles:
+  - Discorso del testimone di nozze
+  - Saluto per il pensionamento
+  - Brindisi per l’anniversario
+  speech:
+  - Signore e signori,
+  - per chi non mi conosce,
+  - mi chiamo Marco,
+  - e ho avuto il grande privilegio
+  - di essere il migliore amico di Daniele
+  - da ventidue anni.
+  - ''
+  - Ho conosciuto Daniele
+  - il primo giorno di scuola.
+  - Indossava un maglione
+  - di tre taglie più grande,
+  - e mi ha detto,
+  - con assoluta sicurezza,
+  - che sarebbe diventato astronauta.
+  - ''
+  - Non è diventato astronauta.
+  - Ma è l’amico più leale
+  - che si possa desiderare.
+  - ''
+  - Quindi vi chiedo di alzarvi
+  - e di alzare i calici.
+  - A Daniele e Sofia.
+  adlib: «…e sinceramente, avreste dovuto vedere quel maglione.»
+  mic_listening: Continua ad ascoltare
+  mic_pace: Seguendo il tuo ritmo
+  mic_waiting: In attesa di te
+  mic_off: In ascolto per te
+follow:
+  kicker: Ti segue
+  title: Le parole si muovono quando ti muovi tu
+  intro: 'Nessuna velocità di scorrimento da impostare, nessun telecomando, nessuno che tenga i tuoi appunti. Provalo: gli stessi momenti accadono in ogni discorso vero.'
+  read: Leggilo ad alta voce
+  read_text: La parola che pronunci si illumina e la riga successiva ti viene incontro, alla tua velocità, comunque tu parli.
+  pause: Fermati per una risata
+  pause_text: Una risata, un sorso d’acqua, un nodo in gola. Le parole restano esattamente dove sono finché non riprendi.
+  adlib: Fuori copione
+  adlib_text: Di’ qualcosa che non è scritto. Le parole restano ferme e, quando torni al discorso, ti ritrova.
+  noise: La sala si fa rumorosa
+  noise_text: Se non ti sente sopra l’applauso, le parole continuano alla tua velocità abituale, poi tornano al tuo punto quando ti sente di nuovo.
+  note: Se tocchi o scorri le parole, smettono di muoversi da sole finché non ti sente di nuovo. Funziona anche una tastiera o un telecomando per presentazioni.
+layouts:
+  kicker: Leggilo a modo tuo
+  title: Quattro modi per vedere le stesse parole
+  intro: Scegli quello che riesci a guardare e su cui ritrovi il tuo punto a colpo d’occhio. Cambia la dimensione del testo mentre guardi.
+  phrases: Frasi
+  phrases_text: Una riga per ogni respiro
+  thought: Un’idea
+  thought_text: Solo quello che stai dicendo ora
+  cards: Schede
+  cards_text: Va avanti da sola, un’idea alla volta
+  page: Pagina intera
+  page_text: Paragrafi normali
+  size: Dimensione del testo
+sources:
+  kicker: Portare dentro il tuo discorso
+  title: Ovunque si trovi adesso
+  intro: L’app chiede, con parole di tutti i giorni, dove si trova il tuo discorso e apre lo strumento giusto.
+  copied: Ho copiato
+  copied_text: Incollalo da note, da un messaggio o da qualsiasi altro posto.
+  file: In un file
+  file_text: Word, PDF, note del relatore di PowerPoint, pagine web, e-book e altro.
+  email: In un’email o un messaggio
+  email_text: Ti mostra i due o tre tocchi che servono.
+  paper: Su carta
+  paper_text: Scansiona le pagine con la fotocamera di iPhone o iPad e controlla il risultato.
+  photo: In una foto
+  photo_text: Scegli le foto delle pagine, in ordine.
+  write: Non ancora scritto
+  write_text: Scrivilo o dettalo lì per lì.
+occasions:
+  kicker: Un discorso che conta
+  title: Fatto per il giorno che capita una volta sola
+  intro: La maggior parte di chi usa {app} non è un oratore. Ha un discorso e vuole che vada bene.
+  items:
+  - name: Testimone di nozze e damigella d’onore
+    line: Per quelli di voi che non mi conoscono…
+  - name: Genitori degli sposi
+    line: Dal giorno in cui sei nato…
+  - name: Elogio funebre
+    line: Lei avrebbe detto a ognuno di noi di essere breve.
+  - name: Pensionamento
+    line: Trent’anni, e una sola stampante rotta.
+  - name: Premi
+    line: Non mi aspettavo di essere qui, in piedi.
+  - name: Conferenze e omelie
+    line: Diciotto mesi fa ci siamo posti una domanda semplice.
+private:
+  kicker: Tuo
+  title: Le tue parole non lasciano mai il telefono
+  text: L’ascolto avviene sul tuo dispositivo, con il riconoscimento vocale di Apple. Nessun account, nessun caricamento del tuo discorso o della tua voce, e funziona offline quando la tua lingua è pronta.
+  one: Nessun account
+  two: Nessuna pubblicità
+  three: Funziona offline
+check:
+  title: Un controllo rapido prima di alzarti
+  items:
+  - name: Microfono
+    line: Ti sente.
+  - name: Il tuo discorso
+    line: Salvato qui, senza bisogno di internet.
+  - name: Batteria
+    line: Abbastanza per arrivare alla fine.
+  - name: Uno per te
+    line: Attiva Modalità silenziosa e Non disturbare.
+  text: Lo schermo resta acceso mentre parli.
+pricing:
+  kicker: Prezzo
+  title: Paghi una volta, per l’unico discorso
+  free_name: Gratis
+  free_price: Gratis
+  free_points:
+  - Aggiungi, importa e modifica tutti i discorsi che vuoi
+  - Tutte e quattro le visualizzazioni
+  - Segue la tua voce per le prime {words} parole di ogni discorso
+  full_name: Tutto
+  full_price: '{price}'
+  full_once: una volta
+  full_points:
+  - Segue la tua voce fino all’ultima parola
+  - iPhone, iPad e Mac, con un solo acquisto
+  - Condiviso con la tua famiglia tramite Condivisione in famiglia
+  - Nessun abbonamento, mai
+  note: I prezzi variano da paese a paese; l’App Store mostra il tuo.
+faq:
+  title: Domande
+  items:
+  - q: È un gobbo elettronico?
+    a: 'Sì, uno che non richiede velocità di scorrimento né telecomando. È pensato per una sola persona che tiene un discorso: un discorso del testimone di nozze, un brindisi, un elogio funebre, un’omelia o un intervento al lavoro. Al posto dei cartoncini hai le tue parole, con il tuo punto illuminato.'
+  - q: Segue davvero la mia voce?
+    a: 'Sì. Ascolta sul tuo dispositivo e confronta quello che dici con il tuo testo: va alla tua velocità, aspetta quando fai una pausa e ti ritrova dopo una digressione.'
+  - q: Serve internet?
+    a: 'Solo per prepararsi: il tuo dispositivo potrebbe dover scaricare una volta la lingua vocale di Apple. Dopo funziona senza segnale, utile nelle sale comunali dove non c’è campo.'
+  - q: Quali lingue può seguire?
+    a: L’app capisce in quale lingua è il tuo discorso e propone quelle che sa seguire sul tuo dispositivo. Puoi cambiarla nella pagina del discorso e verificarla con una prova gratuita prima del giorno.
+  - q: E se la sala è rumorosa?
+    a: Tieni il telefono vicino, o aggancia un piccolo microfono ai vestiti. Se non ti sente, le parole vanno avanti alla tua velocità abituale finché non ti sente.
+  - q: È un abbonamento?
+    a: No. Si può provare gratis, e un pagamento unico di {price} sblocca tutto il testo di ogni discorso su tutti i tuoi dispositivi.
+  - q: Dove vanno a finire i miei discorsi?
+    a: Da nessuna parte. I tuoi discorsi e la tua voce restano sul tuo dispositivo. L’unica cosa che esce è un messaggio di assistenza, se scegli di inviarlo.
+  - q: Posso usarla per un video o una presentazione?
+    a: È fatta per parlare in una sala. Non registra video né crea sottotitoli. Puoi leggere con lei le note del relatore di PowerPoint.
+final:
+  title: Vai e fallo
+  text: Prova al tavolo della cucina, poi alzati sapendo che non perderai il filo.
+footer:
+  more_by: Altro di William Warby
+  privacy: Privacy
+  terms: Termini
+  support: Assistenza
+  copyright: © {year} {developer}
+  trademark: iPhone, iPad, Mac e App Store sono marchi di Apple Inc.
+support:
+  title: Assistenza
+  intro: Qualcosa non funziona, o vorresti che l’app facesse qualcosa in più? Dicci tutto. Una persona legge ogni messaggio.
+  questions: Domande frequenti
+  form_title: Invia un messaggio
+  kind: Di cosa si tratta
+  kind_question: Domanda
+  kind_bug: Problema
+  kind_idea: Idea
+  name: Il tuo nome
+  email: Il tuo indirizzo email
+  message: Messaggio
+  message_hint: Cosa è successo e cosa ti aspettavi?
+  files: Foto o file
+  files_add: Aggiungi file
+  files_hint: 'Fino a 5 file, 10 MB in totale: foto, video, PDF o zip.'
+  remove: Rimuovi
+  send: Invia
+  sending: Invio in corso…
+  privacy_note: Usiamo quello che ci invii solo per risponderti.
+  sent_title: Messaggio inviato
+  sent_text: Grazie. Ti risponderemo via email.
+  again: Inviane un altro
+  err_required: Compila nome, indirizzo email e messaggio.
+  err_email: Questo indirizzo email non sembra corretto.
+  err_big: 'I file sono troppo grandi: al massimo 5 file e 10 MB.'
+  err_type: Questo tipo di file non può essere inviato.
+  err_captcha: Non siamo riusciti a verificare che sei una persona. Riprova.
+  err_rate: Troppi messaggi in questo momento. Attendi un minuto.
+  err_failed: Non è andato a buon fine. Riprova.
+  err_offline: Non è andato a buon fine. Controlla la connessione e riprova.
+notfound:
+  title: Pagina non trovata
+  body: Questa pagina è uscita dal copione.
+  home: Torna all’inizio
+privacy:
+  title: Privacy
+  updated: 'Ultimo aggiornamento: {date}'
+  lede: Il tuo discorso e la tua voce restano sul tuo dispositivo. Non ci sono account né pubblicità. I dettagli seguono.
+  sections:
+  - h: Chi siamo
+    p:
+    - '{app} è realizzata da {developer}, uno sviluppatore indipendente del Regno Unito, che è il titolare delle poche informazioni descritte qui. Per contattarlo, usa il modulo nella pagina di assistenza.'
+  - h: L’app
+    p:
+    - I tuoi discorsi sono conservati sul tuo dispositivo. Per seguire la tua voce, l’app usa il microfono e il riconoscimento vocale di Apple sul dispositivo. Quello che dici non viene inviato né conservato da noi. Se il tuo dispositivo ha bisogno di una lingua vocale, la scarica da Apple.
+    - La fotocamera viene usata solo se scegli di scansionare le pagine, e le foto solo se le selezioni. Scansioni e foto vengono lette sul tuo dispositivo.
+    - Gli acquisti sono gestiti da Apple. Non vediamo mai i tuoi dati di pagamento.
+  - h: Versioni di prova
+    p:
+    - Le versioni di prova dell’app, come quelle installate tramite TestFlight, possono registrare la tua voce e il modo in cui si è mosso il testo, per migliorare l’app. Dopo una registrazione scegli tu se inviarla o eliminarla. Le versioni dell’App Store non registrano mai.
+  - h: Messaggi di assistenza
+    p:
+    - Se invii un messaggio dall’app o da questo sito, riceviamo quello che scrivi, il tuo nome e indirizzo email se li indichi, eventuali foto o file allegati e, dall’app, la sua versione, il modello del dispositivo, il sistema operativo e la lingua; dal sito, il tuo browser e il paese. Il messaggio arriva alla nostra casella tramite Cloudflare e Resend. Lo conserviamo finché ci serve per aiutarti, e lo cancelliamo su richiesta.
+  - h: Questo sito
+    p:
+    - Il sito è ospitato su GitHub Pages, che registra per sicurezza gli indirizzi IP dei visitatori. Il modulo di contatto usa Cloudflare Turnstile per tenere lontano lo spam. Se qualcosa in una pagina si rompe, una segnalazione di errore va a Sentry senza dati personali.
+    - 'Contiamo le visite con le nostre statistiche senza cookie su Cloudflare: quali pagine vengono lette, da quale sito e paese, e su quale dimensione di schermo. Non si salva nulla sul tuo dispositivo e nulla ti identifica. Non usiamo cookie.'
+    - Se scegli una lingua dal menu, il tuo browser la ricorda sul tuo dispositivo.
+  - h: I tuoi diritti
+    p:
+    - Secondo la normativa sulla protezione dei dati del Regno Unito e dell’UE, puoi chiedere una copia delle informazioni che ti riguardano, chiederci di correggerle o cancellarle, o opporti al loro uso. Ci basiamo sul nostro legittimo interesse a rispondere, gestire il sito e tenerlo sicuro. Puoi presentare un reclamo all’Information Commissioner’s Office nel Regno Unito o alla tua autorità locale.
+  - h: Modifiche
+    p:
+    - Se questo cambia, aggiorneremo questa pagina e la data qui sopra.
+  optout: Non contare le mie visite
+  optout_done: Le tue visite non vengono più contate.
+terms:
+  title: Termini d’uso
+  updated: 'Ultimo aggiornamento: {date}'
+  lede: Termini semplici per usare {app} e questo sito.
+  sections:
+  - h: L’app
+    p:
+    - '{app} ti viene concessa in licenza secondo il contratto di licenza per l’utente finale standard di Apple, che si applica insieme a questi termini. Un unico acquisto sblocca il seguito vocale per ogni discorso sui dispositivi Apple collegati al tuo account, e su quelli della tua famiglia tramite Condivisione in famiglia.'
+  - h: Come si usa
+    p:
+    - Il seguito vocale dipende dal dispositivo, dalla lingua, dal microfono e dalla sala. Può perdere il punto. Prova con il tuo discorso prima del giorno, controlla il testo dopo la scansione o l’importazione e conserva una copia stampata di ciò che conta.
+    - Sei responsabile di ciò che dici e di avere il diritto di usare il testo che aggiungi.
+  - h: Acquisti e rimborsi
+    p:
+    - Pagamenti e rimborsi sono gestiti da Apple secondo i termini dell’App Store. Puoi chiedere un rimborso ad Apple su reportaproblem.apple.com.
+  - h: Responsabilità
+    p:
+    - Curiamo {app} con attenzione, ma è fornita così com’è. Nei limiti consentiti dalla legge, non siamo responsabili delle perdite causate da un suo malfunzionamento il giorno dell’evento. Nulla di quanto scritto qui limita i diritti che hai come consumatore.
+  - h: Questo sito
+    p:
+    - Testi, immagini e design sono nostri; per favore non copiarli senza chiedere. I collegamenti ad altri siti non sono di nostra responsabilità.
+  - h: Legge applicabile
+    p:
+    - Questi termini sono regolati dalla legge dell’Inghilterra e del Galles. Se vivi altrove, mantieni le tutele che ti dà la tua legge.

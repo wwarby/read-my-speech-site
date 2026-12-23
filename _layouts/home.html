@@ -1,0 +1,123 @@
+---
+layout: base
+---
+{%- include i18n.html -%}
+<section class="hero">
+  <div class="wrap hero__grid">
+    <div class="hero__copy">
+      <h1 class="hero__title">{{ t.hero.title }}</h1>
+      <p class="lede">{{ t.hero.lede }}</p>
+      <div class="hero__cta">{% include store.html placement="hero" %}<a class="btn btn--quiet" href="#how">{{ t.hero.see }}</a></div>
+      <p class="note">{{ t.hero.note }}<br>{{ t.store.devices }}</p>
+    </div>
+    <figure class="device" aria-label="{{ t.demo.label }}">
+      <div class="device__bar" aria-hidden="true"><i></i><i></i><i></i></div>
+      <div class="device__side" aria-hidden="true">{% for title in t.demo.titles %}<b>{{ title }}</b>{% endfor %}</div>
+      {% include stage.html role="hero" layout="phrases" %}
+    </figure>
+  </div>
+</section>
+
+<section class="follow" id="how">
+  <div class="wrap">
+    <header class="head"><p class="kicker">{{ t.follow.kicker }}</p><h2>{{ t.follow.title }}</h2><p class="lede">{{ t.follow.intro }}</p></header>
+    <div class="follow__grid">
+      <div class="moments" role="group" aria-label="{{ t.follow.title }}">
+        {%- assign moments = "read,pause,adlib,noise" | split: "," -%}
+        {%- assign names = t.follow -%}
+        {%- for m in moments -%}
+        {%- assign text_key = m | append: '_text' %}
+        <button class="moment" type="button" data-moment="{{ m }}" aria-pressed="{% if m == 'read' %}true{% else %}false{% endif %}"><strong>{{ names[m] }}</strong><span>{{ names[text_key] }}</span></button>
+        {%- endfor %}
+      </div>
+      <p class="moment__caption" data-caption aria-live="polite">{{ t.follow.read_text }}</p>
+      <figure class="screen" aria-label="{{ t.demo.label }}">{% include stage.html role="follow" layout="phrases" %}</figure>
+    </div>
+    <p class="note note--center">{{ t.follow.note }}</p>
+  </div>
+</section>
+
+<section class="layouts" id="layouts">
+  <div class="wrap">
+    <header class="head"><p class="kicker">{{ t.layouts.kicker }}</p><h2>{{ t.layouts.title }}</h2><p class="lede">{{ t.layouts.intro }}</p></header>
+    <div class="layouts__grid">
+      <div class="choices" role="group" aria-label="{{ t.layouts.title }}">
+        {%- assign kinds = "phrases,thought,cards,page" | split: "," -%}
+        {%- for k in kinds -%}{%- assign text_key = k | append: '_text' %}
+        <button type="button" class="choice" data-layout-choice="{{ k }}" aria-pressed="{% if k == 'phrases' %}true{% else %}false{% endif %}">
+          <span class="mini mini--{{ k }}" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          <span><strong>{{ t.layouts[k] }}</strong><small>{{ t.layouts[text_key] }}</small></span>
+        </button>
+        {%- endfor %}
+        <label class="size"><span aria-hidden="true">A</span><input type="range" min="80" max="135" value="100" data-size aria-label="{{ t.layouts.size }}"><span aria-hidden="true" class="size__big">A</span></label>
+      </div>
+      <figure class="screen screen--light" aria-label="{{ t.demo.label }}">{% include stage.html role="layouts" layout="phrases" %}</figure>
+    </div>
+  </div>
+</section>
+
+<section class="sources">
+  <div class="wrap">
+    <header class="head"><p class="kicker">{{ t.sources.kicker }}</p><h2>{{ t.sources.title }}</h2><p class="lede">{{ t.sources.intro }}</p></header>
+    <ul class="cards">
+      {%- assign kinds = "copied,file,email,paper,photo,write" | split: "," -%}
+      {%- for k in kinds -%}{%- assign text_key = k | append: '_text' %}
+      <li class="card">{% include icon.html name=k %}<h3>{{ t.sources[k] }}</h3><p>{{ t.sources[text_key] }}</p></li>
+      {%- endfor %}
+    </ul>
+  </div>
+</section>
+
+<section class="occasions">
+  <div class="wrap">
+    <header class="head"><p class="kicker">{{ t.occasions.kicker }}</p><h2>{{ t.occasions.title }}</h2><p class="lede">{{ t.occasions.intro }}</p></header>
+    <ul class="quotes">
+      {%- for item in t.occasions.items %}
+      <li><p class="quote">{{ item.line }}</p><p class="quote__who">{{ item.name }}</p></li>
+      {%- endfor %}
+    </ul>
+  </div>
+</section>
+
+<section class="private">
+  <div class="wrap private__grid">
+    <div><p class="kicker">{{ t.private.kicker }}</p><h2>{{ t.private.title }}</h2><p class="lede">{{ t.private.text }}</p>
+      <ul class="ticks"><li>{{ t.private.one }}</li><li>{{ t.private.two }}</li><li>{{ t.private.three }}</li></ul></div>
+    <div class="checkcard"><h3>{{ t.check.title }}</h3><p>{{ t.check.text }}</p>
+      <ul class="checks">{% for c in t.check.items %}<li><strong>{{ c.name }}</strong><span>{{ c.line }}</span></li>{% endfor %}</ul></div>
+  </div>
+</section>
+
+{%- if site.screens.size > 0 %}
+<section class="devices"><div class="wrap">
+  {%- for s in site.screens %}<img src="/assets/img/screens/{{ s.file }}" width="{{ s.width }}" height="{{ s.height }}" alt="{app}" loading="lazy" class="shot shot--{{ s.kind }}">{% endfor %}
+</div></section>
+{%- endif %}
+
+<section class="pricing" id="pricing">
+  <div class="wrap">
+    <header class="head"><p class="kicker">{{ t.pricing.kicker }}</p><h2>{{ t.pricing.title }}</h2></header>
+    <div class="plans">
+      <div class="plan"><h3>{{ t.pricing.free_name }}</h3><p class="plan__price">{{ t.pricing.free_price }}</p><ul class="ticks">{% for p in t.pricing.free_points %}<li>{{ p }}</li>{% endfor %}</ul></div>
+      <div class="plan plan--full"><h3>{{ t.pricing.full_name }}</h3><p class="plan__price">{{ t.pricing.full_price }} <small>{{ t.pricing.full_once }}</small></p><ul class="ticks">{% for p in t.pricing.full_points %}<li>{{ p }}</li>{% endfor %}</ul></div>
+    </div>
+    <p class="note note--center">{{ t.pricing.note }}</p>
+  </div>
+</section>
+
+<section class="faq" id="faq">
+  <div class="wrap wrap--narrow">
+    <header class="head"><h2>{{ t.faq.title }}</h2></header>
+    {%- for item in t.faq.items %}
+    <details><summary>{{ item.q }}</summary><p>{{ item.a }}</p></details>
+    {%- endfor %}
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap">
+    <h2>{{ t.final.title }}</h2>
+    <p class="lede">{{ t.final.text }}</p>
+    <div class="final__cta">{% include store.html placement="final" %}</div>
+  </div>
+</section>

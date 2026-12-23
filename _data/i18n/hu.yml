@@ -1,0 +1,278 @@
+meta:
+  locale: hu_HU
+  title: '{app}: teleprompter, amely követi a hangját'
+  description: Teleprompter, amely a hangját követi. Esküvői beszédhez, köszöntőhöz, gyászbeszédhez. iPhone, iPad és Mac. Egyszeri vásárlás, nincs előfizetés.
+  og_title: Álljon fel, kezdjen beszélni, és soha ne veszítse el a helyét
+  og_description: Beszéde a telefonján, a hangjával együtt mozogva. Tanúbeszédhez, a házaspár szüleinek, gyászbeszédhez, nyugdíjba vonuláshoz és munkahelyi előadáshoz.
+  og_image_alt: Beszéd a telefonon, a kimondott szó kivilágítva
+  privacy_description: 'Mit tesz a {app} és ez a weboldal az Ön adataival. Röviden: a beszéde és a hangja az Ön eszközén marad.'
+  terms_description: A {app} és ez a weboldal használatának feltételei.
+  support_description: Segítség a {app} alkalmazáshoz, válaszok a gyakori kérdésekre és űrlap a kapcsolatfelvételhez.
+nav:
+  skip: Ugrás a tartalomhoz
+  home: '{app} kezdőlap'
+  how: Hogyan működik
+  layouts: Nézetek
+  pricing: Ár
+  faq: Kérdések
+  support: Támogatás
+  language: Nyelv
+store:
+  soon: Hamarosan az App Store-ban
+  download: Letöltés az App Store-ból
+  devices: iPhone, iPad és Mac készülékekre
+hero:
+  title: Álljon fel, kezdjen beszélni, <em>és soha ne veszítse el a helyét.</em>
+  lede: A {app} végighallgatja a beszédét, és a szavakat a hangjához igazítja. Nyugodtan felnézhet, amikor csak akar. Ha visszanéz, a helye ki van világítva.
+  note: Ingyen kipróbálható. Egyszeri {price} vásárlással minden funkció feloldható. Előfizetés nincs.
+  see: Nézze meg, ahogy követi a hangot
+demo:
+  label: A beszélő képernyő bemutatója
+  titles:
+  - Tanúbeszéd
+  - Búcsú a nyugdíjba vonulás előtt
+  - Évfordulós köszöntő
+  speech:
+  - Hölgyeim és uraim,
+  - azoknak, akik nem ismernek,
+  - Tamás vagyok,
+  - és nagy megtiszteltetés ért,
+  - hogy Dániel legjobb barátja lehetek
+  - huszonkét éve.
+  - ''
+  - Dánielt az első iskolai napon
+  - ismertem meg.
+  - Egy pulóvert viselt,
+  - amely három számmal volt nagyobb,
+  - és teljes magabiztossággal
+  - azt mondta nekem,
+  - hogy űrhajós lesz.
+  - ''
+  - Nem lett űrhajós.
+  - De ő a leghűségesebb barát,
+  - akit csak kívánhat az ember.
+  - ''
+  - Ezért kérem, álljanak fel
+  - és emeljék poharukat.
+  - Dánielre és Zsófiára!
+  adlib: „…és őszintén szólva, látnia kellett volna azt a pulóvert.”
+  mic_listening: Még hallgat
+  mic_pace: Tartom a tempóját
+  mic_waiting: Várom Önt
+  mic_off: Várja, hogy beszéljen
+follow:
+  kicker: Követi Önt
+  title: A szavak akkor mozdulnak, amikor Ön
+  intro: 'Nem kell görgetési sebességet beállítani, nincs távirányító, és senki sem tartja a jegyzeteit. Próbálja ki: ugyanezek a pillanatok minden valódi beszédben előfordulnak.'
+  read: Olvassa fel hangosan
+  read_text: Az éppen kimondott szó kigyullad, és a következő sor Önhöz jön, az Ön tempójában, bárhogy beszél.
+  pause: Álljon meg egy nevetésre
+  pause_text: Egy nevetés, egy korty víz, gombóc a torokban. A szavak pontosan ott maradnak, ahol vannak, amíg folytatja.
+  adlib: Térjen el a szövegtől
+  adlib_text: Mondjon valamit, ami nincs leírva. A szavak mozdulatlanok maradnak, és amikor visszatér a beszédéhez, az megtalálja Önt.
+  noise: Hangos a terem
+  noise_text: Ha nem hallja Önt a tapsban, a szavak a megszokott tempójukban haladnak tovább, majd amikor újra hallja, visszaállnak a helyükre.
+  note: Ha megérinti vagy görgeti a szöveget, az nem mozdul magától, amíg újra meg nem hallja. Billentyűzet vagy diavezérlő is működik.
+layouts:
+  kicker: Olvassa a saját módján
+  title: Négyféle nézet ugyanazokhoz a szavakhoz
+  intro: Válassza azt, amelyre egy pillantással rátalál. A szövegméretet nézés közben is változtathatja.
+  phrases: Kifejezések
+  phrases_text: Sor minden lélegzetvételhez
+  thought: Egy gondolat
+  thought_text: Csak amit éppen mond
+  cards: Kártyák
+  cards_text: Magától halad, egyszerre egy gondolat
+  page: Teljes oldal
+  page_text: Hagyományos bekezdések
+  size: Szövegméret
+sources:
+  kicker: Beszédének bevitele
+  title: Bárhol is van most
+  intro: Az alkalmazás hétköznapi szavakkal megkérdezi, hol van a beszéde, és megnyitja a megfelelő eszközt.
+  copied: Átmásoltam
+  copied_text: Illessze be jegyzetekből, üzenetből vagy bárhonnan máshonnan.
+  file: Fájlban
+  file_text: Word, PDF, PowerPoint előadói jegyzetek, weboldalak, e-könyvek és egyebek.
+  email: E-mailben vagy üzenetben
+  email_text: Megmutatja a két-három koppintást, amire szüksége van.
+  paper: Papíron
+  paper_text: Szkennelje be az oldalakat iPhone vagy iPad kamerájával, és ellenőrizze az eredményt.
+  photo: Fotón
+  photo_text: Válassza ki az oldalak képeit, sorrendben.
+  write: Még nincs leírva
+  write_text: Gépelje be vagy diktálja be azonnal.
+occasions:
+  kicker: Egy beszéd, ami számít
+  title: Az egyszeri napra készült
+  intro: A {app} legtöbb felhasználója nem szónok. Van egy beszédük, és azt szeretnék, ha jól sikerülne.
+  items:
+  - name: Tanúbeszéd
+    line: Azoknak, akik nem ismernek…
+  - name: A házaspár szülei
+    line: Attól a naptól fogva, hogy megszülettél…
+  - name: Gyászbeszéd
+    line: Biztosan azt mondta volna mindannyiunknak, hogy legyünk rövidek.
+  - name: Nyugdíjba vonulás
+    line: Harminc év, és csak egy elromlott nyomtató.
+  - name: Díjátadó
+    line: Nem gondoltam volna, hogy itt fogok állni.
+  - name: Előadások és prédikációk
+    line: Tizennyolc hónapja feltettünk egy egyszerű kérdést.
+private:
+  kicker: Az Öné
+  title: A szavai soha nem hagyják el a telefonját
+  text: A hallgatás az eszközén történik, az Apple beszédfelismerőjével. Nincs fiók, nem töltjük fel sem a beszédét, sem a hangját, és a nyelv elkészülése után internet nélkül is működik.
+  one: Nincs fiók
+  two: Nincsenek hirdetések
+  three: Offline működik
+check:
+  title: Gyors ellenőrzés, mielőtt felállna
+  items:
+  - name: Mikrofon
+    line: Hallja Önt.
+  - name: Az Ön beszéde
+    line: Itt van mentve, nincs szükség internetre.
+  - name: Akkumulátor
+    line: Elég lesz a beszédhez.
+  - name: Egy az ön számára
+    line: Kapcsolja be a Néma módot és a Ne zavarjanak funkciót.
+  text: A képernyő ébren marad, amíg beszél.
+pricing:
+  kicker: Ár
+  title: Egyszer fizessen, egy beszédért
+  free_name: Ingyenes
+  free_price: Ingyenes
+  free_points:
+  - Annyi beszédet adhat hozzá, importálhat és szerkeszthet, amennyit akar
+  - Mind a négy nézet
+  - Az egyes beszédek első {words} szavánál követi a hangját
+  full_name: Minden
+  full_price: '{price}'
+  full_once: egyszer
+  full_points:
+  - Az utolsó szóig követi a hangját
+  - iPhone, iPad és Mac egyetlen vásárlással
+  - Megosztás a családdal a Családi megosztás révén
+  - Soha nincs előfizetés
+  note: Az árak országonként eltérőek; az App Store az Öné szerint mutatja.
+faq:
+  title: Kérdések
+  items:
+  - q: Ez egy teleprompter?
+    a: 'Igen, olyan, amelyhez nem kell görgetési sebességet beállítani és nincs szükség távirányítóra. Egy személynek készült, aki beszédet mond: tanúbeszédhez, köszöntőhöz, gyászbeszédhez, prédikációhoz vagy munkahelyi előadáshoz. A kártyák helyett saját szavai vannak, a helye kivilágítva.'
+  - q: Tényleg követi a hangomat?
+    a: Igen. A készüléken hallgatja, és összeveti, amit mond, a szövegével, így az Ön tempójában halad, megvár, amikor szünetet tart, és a kitérő után is megtalálja Önt.
+  - q: Kell internet?
+    a: 'Csak a felkészüléshez: a készülék egyszer letöltheti az Apple beszédnyelvét. Utána jel nélkül is működik, ami jól jön a falusi művelődési házakban.'
+  - q: Milyen nyelveket tud követni?
+    a: Az alkalmazás felismeri, milyen nyelven van a beszéde, és felajánlja azokat, amelyeket a készülékén követni tud. A beszéd oldalán módosíthatja, és a nagy nap előtt ingyen kipróbálhatja.
+  - q: Mi van, ha zajos a terem?
+    a: Tartsa közel a telefont, vagy tűzzön a ruhájára egy kis mikrofont. Ha nem hallja Önt, a szavak a megszokott tempóban haladnak tovább, amíg meg nem hallja.
+  - q: Ez előfizetés?
+    a: Nem. Ingyen kipróbálható, és egyszeri {price} vásárlással minden beszéd teljes egészében feloldható minden eszközén.
+  - q: Hová kerül a beszédem?
+    a: Sehová. A beszédei és a hangja a készülékén maradnak. Csak egy ügyfélszolgálati üzenet hagyja el a készüléket, ha úgy dönt, hogy elküldi.
+  - q: Használhatom videóhoz vagy prezentációhoz?
+    a: Teremben való beszédhez készült. Nem rögzít videót és nem készít feliratot. A PowerPoint előadói jegyzeteit vele olvashatja.
+final:
+  title: Induljon, és mondja el
+  text: Gyakoroljon a konyhaasztalnál, majd álljon fel úgy, hogy tudja, nem veszíti el a helyét.
+footer:
+  more_by: Még William Warbytól
+  privacy: Adatvédelem
+  terms: Feltételek
+  support: Támogatás
+  copyright: © {year} {developer}
+  trademark: Az iPhone, iPad, Mac és App Store az Apple Inc. védjegyei.
+support:
+  title: Támogatás
+  intro: Valami nem működik, vagy szeretné, ha az alkalmazás máshogy működne? Szóljon nekünk. Minden üzenetet egy ember olvas.
+  questions: Gyakori kérdések
+  form_title: Üzenet küldése
+  kind: Miről szól
+  kind_question: Kérdés
+  kind_bug: Probléma
+  kind_idea: Ötlet
+  name: Az Ön neve
+  email: Az Ön e-mail-címe
+  message: Üzenet
+  message_hint: Mi történt, és mit várt?
+  files: Képek vagy fájlok
+  files_add: Fájlok hozzáadása
+  files_hint: 'Legfeljebb 5 fájl, összesen 10 MB: képek, videó, PDF vagy zip.'
+  remove: Eltávolítás
+  send: Küldés
+  sending: Küldés…
+  privacy_note: Az Ön üzenetét csak a válaszadásra használjuk.
+  sent_title: Üzenet elküldve
+  sent_text: Köszönjük. E-mailben válaszolunk.
+  again: Újabb küldése
+  err_required: Kérjük, adja meg a nevét, e-mail-címét és az üzenetet.
+  err_email: Ez az e-mail-cím nem tűnik helyesnek.
+  err_big: 'A fájlok túl nagyok: legfeljebb 5 fájl és 10 MB.'
+  err_type: Ilyen típusú fájl nem küldhető.
+  err_captcha: Nem tudtuk ellenőrizni, hogy ember-e. Kérjük, próbálja újra.
+  err_rate: Most túl sok üzenet érkezett. Kérjük, várjon egy percet.
+  err_failed: Nem sikerült elküldeni. Kérjük, próbálja újra.
+  err_offline: Nem sikerült elküldeni. Ellenőrizze a kapcsolatot, és próbálja újra.
+notfound:
+  title: Az oldal nem található
+  body: Ez az oldal lekerült a forgatókönyvről.
+  home: Vissza a kezdőlapra
+privacy:
+  title: Adatvédelem
+  updated: 'Utoljára frissítve: {date}'
+  lede: A beszéde és a hangja az Ön eszközén marad. Nincs fiók és nincsenek hirdetések. A részletek következnek.
+  sections:
+  - h: Kik vagyunk
+    p:
+    - A {app} alkalmazást {developer} készíti, egy független fejlesztő az Egyesült Királyságból, aki az itt leírt kis mennyiségű adat adatkezelője. A kapcsolatfelvételhez használja a támogatási oldal űrlapját.
+  - h: Az alkalmazás
+    p:
+    - A beszédei az eszközén vannak tárolva. Az Ön hangjának követéséhez az alkalmazás a mikrofont és az Apple készülékes beszédfelismerését használja. Amit mond, nem küldjük el hozzánk, és nem tároljuk. Ha a készüléknek beszédnyelvre van szüksége, azt az Apple-től tölti le.
+    - A kamera csak akkor használatos, ha úgy dönt, hogy oldalakat szkennel, a fényképek pedig csak akkor, ha kiválasztja őket. A szkenneket és a fényképeket a készülékén dolgozzuk fel.
+    - A vásárlásokat az Apple kezeli. Fizetési adatait soha nem látjuk.
+  - h: Tesztverziók
+    p:
+    - Az alkalmazás tesztverziói, például a TestFlighton keresztül telepítettek, rögzíthetik a hangját és azt, hogyan mozgott a szöveg, az alkalmazás fejlesztése céljából. Egy felvétel után Ön dönti el, hogy elküldi vagy törli. Az App Store-ból származó verziók soha nem rögzítenek.
+  - h: Támogatási üzenetek
+    p:
+    - Ha üzenetet küld az alkalmazásból vagy ebből a weboldalból, megkapjuk, amit írt, a nevét és e-mail-címét, ha megadja őket, a csatolt képeket vagy fájlokat, és az alkalmazásból az annak verzióját, a készülék típusát, az operációs rendszert és a nyelvet; a weboldalról a böngészőjét és az országát. Az üzenet a Cloudflare és a Resend közreműködésével jut el a postafiókunkba. Addig őrizzük, amíg szükségünk van rá, hogy segíthessünk, és kérésére töröljük.
+  - h: Ez a weboldal
+    p:
+    - Az oldal a GitHub Pages szolgáltatáson fut, amely biztonsági okokból naplózza a látogatók IP-címeit. A kapcsolatfelvételi űrlap a Cloudflare Turnstile segítségével szűri ki a spamet. Ha valami hibásan működik az oldalon, a hibajelentés személyes adatok nélkül a Sentryhez kerül.
+    - 'A látogatásokat saját, sütik nélküli statisztikánkkal számoljuk a Cloudflare-en: mely oldalakat olvassák, melyik oldalról és országból, milyen méretű képernyőn. Semmi nem tárolódik az eszközén, és semmi nem azonosítja Önt. Nem állítunk be sütiket.'
+    - Ha nyelvet választ a menüből, a böngészője ezt az eszközén megjegyzi.
+  - h: Az Ön jogai
+    p:
+    - Az Egyesült Királyság és az EU adatvédelmi jogszabályai szerint kérhet másolatot az Önről szóló adatokról, kérheti, hogy javítsuk vagy töröljük azokat, vagy tiltakozhat felhasználásuk ellen. Jogos érdekünkre hivatkozunk, hogy válaszoljunk Önnek, működtessük és biztonságban tartsuk az oldalt. Panaszt tehet az Egyesült Királyság Information Commissioner’s Office-ánál vagy a helyi hatóságánál.
+  - h: Változások
+    p:
+    - Ha ez változik, frissítjük ezt az oldalt és a fenti dátumot.
+  optout: Ne számolja a látogatásaimat
+  optout_done: Látogatásait már nem számoljuk.
+terms:
+  title: Felhasználási feltételek
+  updated: 'Utoljára frissítve: {date}'
+  lede: Egyszerű feltételek a {app} és ez a weboldal használatához.
+  sections:
+  - h: Az alkalmazás
+    p:
+    - A {app} az Apple szabványos végfelhasználói licencszerződése alapján kerül Önhöz, amely ezekkel a feltételekkel együtt érvényes. Egy vásárlással feloldható a hangkövetés minden beszédhez azokon az Apple-eszközökön, amelyek az Ön fiókjába vannak bejelentkezve, és a családja eszközein is a Családi megosztás révén.
+  - h: Használat
+    p:
+    - A hangkövetés függ az eszközétől, a nyelvétől, a mikrofonjától és a teremtől. Elveszítheti a helyét. A nap előtt gyakorolja a saját beszédét, ellenőrizze a szöveget szkennelés vagy importálás után, és minden fontos dologról tartson nyomtatott példányt.
+    - Ön felel azért, amit mond, és azért, hogy joga van a hozzáadott szöveg használatához.
+  - h: Vásárlás és visszatérítés
+    p:
+    - A fizetést és a visszatérítést az Apple kezeli az App Store feltételei szerint. Visszatérítést az Apple-től a reportaproblem.apple.com oldalon kérhet.
+  - h: Felelősség
+    p:
+    - Nagy gondot fordítunk a {app} alkalmazásra, de az úgy van biztosítva, ahogy van. A törvény által megengedett mértékig nem vállalunk felelősséget a nap közbeni meghibásodásból eredő veszteségekért. Semmi ebben nem korlátozza az Önt fogyasztóként megillető jogokat.
+  - h: Ez a weboldal
+    p:
+    - A szöveg, a képek és a dizajn a miénk; kérjük, ne másolja őket engedélykérés nélkül. Más oldalakra mutató linkekért nem vállalunk felelősséget.
+  - h: Jog
+    p:
+    - Ezekre a feltételekre Anglia és Wales joga az irányadó. Ha másutt él, megmaradnak azok a védelmek, amelyeket az Ön saját joga biztosít.

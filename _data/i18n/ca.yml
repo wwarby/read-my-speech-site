@@ -1,0 +1,278 @@
+meta:
+  locale: ca_ES
+  title: '{app}: teleprompter que segueix la teva veu'
+  description: Teleprompter que segueix la teva veu en el discurs de noces, el brindis o l’elogi. Un sol pagament, sense subscripció. Per a iPhone, iPad i Mac.
+  og_title: Aixeca’t, comença a parlar i no perdis mai el lloc
+  og_description: El teu discurs al mòbil, movent-se amb la teva veu. Per a padrins, pares de la parella, elogis fúnebres, jubilacions i xerrades de feina.
+  og_image_alt: Un discurs en un mòbil amb la paraula que es diu il·luminada
+  privacy_description: 'Què fan {app} i aquest lloc web amb la teva informació. En resum: el discurs i la teva veu es queden al teu dispositiu.'
+  terms_description: Les condicions d’ús de {app} i d’aquest lloc web.
+  support_description: Ajuda amb {app}, respostes a preguntes freqüents i un formulari per contactar.
+nav:
+  skip: Ves al contingut
+  home: Inici de {app}
+  how: Com funciona
+  layouts: Disposicions
+  pricing: Preu
+  faq: Preguntes
+  support: Suport
+  language: Idioma
+store:
+  soon: Aviat a l’App Store
+  download: Descarrega’t a l’App Store
+  devices: Per a iPhone, iPad i Mac
+hero:
+  title: Aixeca’t, comença a parlar, <em>no perdis mai el lloc.</em>
+  lede: '{app} escolta mentre dones el teu discurs i manté les paraules al ritme de la teva veu. Mira cap a la gent quan vulguis. Quan tornis al text, el teu lloc és il·luminat.'
+  note: Prova’l gratis. Un pagament de {price} ho desbloqueja tot. Sense subscripció.
+  see: Mira’l seguir una veu
+demo:
+  label: Demostració de la pantalla de parlar
+  titles:
+  - Discurs del padrí
+  - Comiat de jubilació
+  - Brindis d’aniversari
+  speech:
+  - Senyores i senyors,
+  - per als que no em coneixeu,
+  - em dic Pau,
+  - i he tingut el gran privilegi
+  - de ser el millor amic d’en Daniel
+  - durant vint-i-dos anys.
+  - ''
+  - Vaig conèixer en Daniel
+  - el primer dia d’escola.
+  - Portava un jersei
+  - tres talles més gran,
+  - i em va dir,
+  - amb total seguretat,
+  - que seria astronauta.
+  - ''
+  - No va ser astronauta.
+  - Però és l’amic més fidel
+  - que es pot demanar.
+  - ''
+  - Us demano que us aixequeu,
+  - i que alceu les copes.
+  - Per en Daniel i la Sofia.
+  adlib: «…i sincerament, us hauríeu d’haver vist aquell jersei.»
+  mic_listening: Encara escoltant
+  mic_pace: Seguint el teu ritme
+  mic_waiting: Esperant-te
+  mic_off: Escoltant-te
+follow:
+  kicker: Et segueix
+  title: Les paraules es mouen quan et mous tu
+  intro: 'Cap velocitat de desplaçament per ajustar, cap comandament, ningú que aguanti les teves notes. Prova-ho: els mateixos moments passen en cada discurs de veritat.'
+  read: Llegeix-ho en veu alta
+  read_text: La paraula que dius s’il·lumina i la següent línia ve a trobar-te, al teu ritme, com la diguis.
+  pause: Atura’t per una rialla
+  pause_text: Una rialla, un glop d’aigua, un nus a la gola. Les paraules es queden exactament on són fins que continues.
+  adlib: Surt del guió
+  adlib_text: Digues alguna cosa que no estigui escrita. Les paraules es queden quietes i, quan tornis al discurs, et troba.
+  noise: La sala es fa sorollosa
+  noise_text: Si no et pot sentir per sobre dels aplaudiments, les paraules continuen al teu ritme habitual i tornen al teu lloc quan et torna a sentir.
+  note: Si toques o desplaces les paraules, deixen de moure’s soles fins que les torna a sentir. També funciona un teclat o un passador de diapositives.
+layouts:
+  kicker: Llegeix-ho a la teva manera
+  title: Quatre maneres de veure les mateixes paraules
+  intro: Tria la que puguis mirar de reüll i trobar el teu lloc d’una vegada. Canvia la mida del text mentre mires.
+  phrases: Frases
+  phrases_text: Una línia per a cada respiració
+  thought: Una idea
+  thought_text: Només el que dius ara
+  cards: Targetes
+  cards_text: Avança sola, una idea cada vegada
+  page: Pàgina completa
+  page_text: Paràgrafs normals
+  size: Mida del text
+sources:
+  kicker: Posar el discurs a punt
+  title: On sigui ara
+  intro: L’app pregunta on és el teu discurs, amb paraules de cada dia, i obre l’eina adequada.
+  copied: Ja ho he copiat
+  copied_text: Enganxa’l des de notes, un missatge o on sigui.
+  file: En un fitxer
+  file_text: Word, PDF, notes de l’orador de PowerPoint, pàgines web, llibres electrònics i més.
+  email: En un correu o missatge
+  email_text: Et mostra els dos o tres tocs que necessites.
+  paper: En paper
+  paper_text: Escaneja les pàgines amb la càmera de l’iPhone o l’iPad i revisa el resultat.
+  photo: En una foto
+  photo_text: Tria fotos de les pàgines, en ordre.
+  write: Encara no escrit
+  write_text: Escriu-lo o dicta’l allà mateix.
+occasions:
+  kicker: Un discurs que importa
+  title: Pensat per al dia que només es viu una vegada
+  intro: La majoria de qui usa {app} no són oradors. Tenen un discurs i volen que surti bé.
+  items:
+  - name: Padrí i padrina
+    line: Per als que no em coneixeu…
+  - name: Pares de la parella
+    line: Des del dia que vas néixer…
+  - name: Elogi fúnebre
+    line: Ens hauria dit a tots que fóssim breus.
+  - name: Jubilació
+    line: Trenta anys, i només una impressora espatllada.
+  - name: Premis
+    line: No esperava estar aquí de peu.
+  - name: Xerrades i sermons
+    line: Fa divuit mesos, ens vam fer una pregunta senzilla.
+private:
+  kicker: Teu
+  title: Les teves paraules no surten mai del teu mòbil
+  text: L’escolta passa al teu dispositiu, amb el reconeixement de veu d’Apple. Sense compte, sense pujar el teu discurs ni la teva veu, i funciona sense connexió quan el teu idioma està a punt.
+  one: Sense compte
+  two: Sense anuncis
+  three: Funciona sense connexió
+check:
+  title: Una comprovació ràpida abans d’aixecar-te
+  items:
+  - name: Micròfon
+    line: Et pot sentir.
+  - name: El teu discurs
+    line: Desat aquí, no cal internet.
+  - name: Bateria
+    line: Prou per arribar al final.
+  - name: Una per a tu
+    line: Activa el Mode silenci i No molestis.
+  text: La pantalla es manté encesa mentre parles.
+pricing:
+  kicker: Preu
+  title: Paga una vegada, per al discurs únic
+  free_name: Gratuït
+  free_price: Gratis
+  free_points:
+  - Afegeix, importa i edita tants discursos com vulguis
+  - Les quatre disposicions
+  - Segueix la teva veu les primeres {words} paraules de cada discurs
+  full_name: Tot
+  full_price: '{price}'
+  full_once: una vegada
+  full_points:
+  - Segueix la teva veu fins a l’última paraula
+  - iPhone, iPad i Mac, amb una sola compra
+  - Compartit amb la família mitjançant Compartir en família
+  - Sense subscripció, mai
+  note: Els preus varien segons el país; l’App Store mostra el teu.
+faq:
+  title: Preguntes
+  items:
+  - q: És un teleprompter?
+    a: 'Sí, un que no necessita velocitat de desplaçament ni comandament. Està fet per a una persona que fa un discurs: un discurs de padrí o padrina, un brindis, un elogi fúnebre, un sermó o una xerrada de feina. En lloc de targetes, tens les teves pròpies paraules, amb el teu lloc il·luminat.'
+  - q: Realment segueix la meva veu?
+    a: Sí. Escolta al teu dispositiu i fa coincidir el que dius amb el teu guió, així que es mou al teu ritme, espera quan fas una pausa i et troba de nou després d’un improvisat.
+  - q: Necessito internet?
+    a: 'Només per preparar-ho: el teu dispositiu pot necessitar descarregar una vegada l’idioma de veu d’Apple. Després funciona sense senyal, cosa útil a les sales de poble.'
+  - q: Quins idiomes pot seguir?
+    a: L’app detecta en quin idioma és el teu discurs i ofereix els que pot seguir al teu dispositiu. Pots canviar-lo a la pàgina del discurs i provar-ho gratis abans del dia.
+  - q: Què passa si la sala és sorollosa?
+    a: Mantén el telèfon a prop o fixa un micròfon petit a la roba. Si no et pot sentir, les paraules avancen al teu ritme habitual fins que pugui.
+  - q: És una subscripció?
+    a: No. És gratuït per provar, i un pagament de {price} desbloqueja tots els discursos complets a tots els teus dispositius.
+  - q: On van els meus discursos?
+    a: Enlloc. Els teus discursos i la teva veu es queden al teu dispositiu. L’única cosa que surt és un missatge de suport, si decideixes enviar-ne un.
+  - q: El puc fer servir per a un vídeo o una presentació?
+    a: Està pensat per parlar en una sala. No grava vídeo ni fa subtítols. Hi pots llegir les notes de l’orador del teu PowerPoint.
+final:
+  title: Vés-hi i dona’l
+  text: Assaja a la taula de la cuina i, després, aixeca’t sabent que no perdràs el teu lloc.
+footer:
+  more_by: Més de William Warby
+  privacy: Privadesa
+  terms: Condicions
+  support: Suport
+  copyright: © {year} {developer}
+  trademark: L’iPhone, l’iPad, el Mac i l’App Store són marques registrades d’Apple Inc.
+support:
+  title: Suport
+  intro: Alguna cosa no funciona, o t’agradaria que l’app fes alguna cosa? Explica-ho. Una persona llegeix cada missatge.
+  questions: Preguntes freqüents
+  form_title: Envia un missatge
+  kind: De què es tracta
+  kind_question: Pregunta
+  kind_bug: Problema
+  kind_idea: Idea
+  name: El teu nom
+  email: La teva adreça de correu
+  message: Missatge
+  message_hint: Què va passar i què esperaves?
+  files: Imatges o fitxers
+  files_add: Afegeix fitxers
+  files_hint: 'Fins a 5 fitxers, 10 MB en total: imatges, vídeo, PDF o zip.'
+  remove: Treu
+  send: Envia
+  sending: Enviant…
+  privacy_note: Fem servir el que envies només per respondre’t.
+  sent_title: Missatge enviat
+  sent_text: Gràcies. Et respondrem per correu.
+  again: Envia’n un altre
+  err_required: Omple el teu nom, l’adreça de correu i el missatge.
+  err_email: Aquesta adreça de correu no sembla correcta.
+  err_big: 'Els fitxers són massa grans: 5 fitxers i 10 MB com a màxim.'
+  err_type: Aquest tipus de fitxer no es pot enviar.
+  err_captcha: No hem pogut comprovar que ets una persona. Torna-ho a provar.
+  err_rate: Hi ha massa missatges ara mateix. Espera un minut.
+  err_failed: No s’ha enviat. Torna-ho a provar.
+  err_offline: No s’ha enviat. Comprova la connexió i torna-ho a provar.
+notfound:
+  title: No s’ha trobat la pàgina
+  body: Aquesta pàgina s’ha sortit del guió.
+  home: Torna a l’inici
+privacy:
+  title: Privadesa
+  updated: 'Última actualització: {date}'
+  lede: El teu discurs i la teva veu es queden al teu dispositiu. No hi ha compte i no hi ha anuncis. Els detalls segueixen.
+  sections:
+  - h: Qui som
+    p:
+    - '{app} el fa {developer}, un desenvolupador independent del Regne Unit, que és el responsable de la poca informació que es descriu aquí. Per contactar-nos, fes servir el formulari de la pàgina de suport.'
+  - h: L’app
+    p:
+    - Els teus discursos es guarden al teu dispositiu. Per seguir la teva veu, l’app fa servir el micròfon i el reconeixement de veu d’Apple al dispositiu. El que dius no s’envia a nosaltres ni el guardem nosaltres. Si el teu dispositiu necessita un idioma de veu, el descarrega d’Apple.
+    - La càmera només s’utilitza si decideixes escanejar pàgines, i les fotos només si les tries. Els escanejos i les fotos es llegeixen al teu dispositiu.
+    - Les compres les gestiona Apple. Mai no veiem les teves dades de pagament.
+  - h: Versions de prova
+    p:
+    - Les versions de prova de l’app, com les instal·lades amb TestFlight, poden gravar la teva veu i com es va moure el text, per millorar l’app. Després d’una gravació, tu decideixes si l’envies o l’esborres. Les versions de l’App Store mai graven.
+  - h: Missatges de suport
+    p:
+    - Si envies un missatge des de l’app o des d’aquest lloc web, rebem el que escrius, el teu nom i la teva adreça de correu si els dones, qualsevol imatge o fitxer que adjuntis i, des de l’app, la seva versió, el model del dispositiu, el sistema operatiu i l’idioma; des del lloc web, el navegador i el país. El missatge s’entrega a la nostra bústia a través de Cloudflare i Resend. El guardem mentre ens calgui per ajudar-te, i l’esborrem si ho demanes.
+  - h: Aquest lloc web
+    p:
+    - El lloc està allotjat a GitHub Pages, que registra les adreces IP dels visitants per seguretat. El formulari de contacte fa servir Cloudflare Turnstile per evitar el correu brossa. Si alguna cosa d’una pàgina falla, un informe d’error va a Sentry sense dades personals.
+    - 'Comptem les visites amb les nostres estadístiques sense galetes a Cloudflare: quines pàgines es llegeixen, de quin lloc i país, i en quina mida de pantalla. No es guarda res al teu dispositiu i res no t’identifica. No posem galetes.'
+    - Si tries un idioma del menú, el navegador el recorda al teu dispositiu.
+  - h: Els teus drets
+    p:
+    - Segons la llei de protecció de dades del Regne Unit i de la UE, pots demanar una còpia de la informació que et concerneix, demanar que la corregim o l’esborrem, o oposar-te’n a l’ús. Ens basem en el nostre interès legítim per respondre’t, fer funcionar el lloc i mantenir-lo segur. Pots presentar una queixa a l’Information Commissioner’s Office del Regne Unit o a l’autoritat de protecció de dades del teu país.
+  - h: Canvis
+    p:
+    - Si això canvia, actualitzarem aquesta pàgina i la data de dalt.
+  optout: No comptis les meves visites
+  optout_done: Les teves visites ja no es compten.
+terms:
+  title: Condicions d’ús
+  updated: 'Última actualització: {date}'
+  lede: Condicions senzilles per fer servir {app} i aquest lloc web.
+  sections:
+  - h: L’app
+    p:
+    - '{app} se’t concedeix sota el contracte de llicència d’usuari final estàndard d’Apple, que s’aplica juntament amb aquestes condicions. Una sola compra desbloqueja el seguiment de veu per a cada discurs als dispositius Apple connectats al teu compte, i als de la teva família mitjançant Compartir en família.'
+  - h: Ús
+    p:
+    - El seguiment de la veu depèn del dispositiu, l’idioma, el micròfon i la sala. Pot perdre el lloc. Assaja amb el teu propi discurs abans del dia, revisa el text després d’escanejar o importar, i guarda una còpia impresa de tot el que sigui important.
+    - Ets responsable del que dius i de tenir dret a usar el text que afegeixes.
+  - h: Compres i reemborsaments
+    p:
+    - Els pagaments i els reemborsaments els gestiona Apple segons les condicions de l’App Store. Pots demanar un reemborsament a Apple a reportaproblem.apple.com.
+  - h: Responsabilitat
+    p:
+    - Tenim cura de {app}, però es proporciona tal com està. Fins on permet la llei, no som responsables de les pèrdues que causi si falla el dia. Res d’això limita els drets que tens com a consumidor.
+  - h: Aquest lloc web
+    p:
+    - El text, les imatges i el disseny són nostres; no els copiïs sense demanar-ho. Els enllaços a altres llocs no són responsabilitat nostra.
+  - h: Llei
+    p:
+    - Aquestes condicions es regeixen per la llei d’Anglaterra i Gal·les. Si vius en un altre lloc, conserves les proteccions que et dona la teva llei.

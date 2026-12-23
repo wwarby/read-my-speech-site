@@ -1,0 +1,15 @@
+{%- comment -%} t: this page's text (English if missing) · lang: its row · base: URL prefix ("" or "/fr") {%- endcomment -%}
+{%- assign t = site.data.i18n[page.lang] | default: site.data.i18n.en -%}
+{%- assign lang = site.data.languages | where: "code", page.lang | first -%}
+{%- if lang.slug and lang.slug != '' -%}{%- assign base = '/' | append: lang.slug -%}{%- else -%}{%- assign base = '' -%}{%- endif -%}
+{%- assign year = site.time | date: '%Y' -%}
+{%- case page.key -%}
+  {%- when 'privacy' -%}{%- assign page_title = t.privacy.title | append: ' · {app}' -%}{%- assign page_desc = t.meta.privacy_description -%}
+  {%- when 'terms' -%}{%- assign page_title = t.terms.title | append: ' · {app}' -%}{%- assign page_desc = t.meta.terms_description -%}
+  {%- when 'support' -%}{%- assign page_title = t.support.title | append: ' · {app}' -%}{%- assign page_desc = t.meta.support_description -%}
+  {%- when '404' -%}{%- assign page_title = t.notfound.title | append: ' · {app}' -%}{%- assign page_desc = t.notfound.body -%}
+  {%- else -%}{%- assign page_title = t.meta.title -%}{%- assign page_desc = t.meta.description -%}
+{%- endcase -%}
+{%- comment -%} Liquid can't hold a "}" inside {{ }}, so placeholder names are assigned here. {%- endcomment -%}
+{%- assign ph_app = '{app}' -%}{%- assign ph_price = '{price}' -%}{%- assign ph_words = '{words}' -%}
+{%- assign ph_dev = '{developer}' -%}{%- assign ph_year = '{year}' -%}{%- assign ph_date = '{date}' -%}

@@ -1,0 +1,278 @@
+meta:
+  locale: pl_PL
+  title: '{app}: teleprompter, który podąża za głosem'
+  description: 'Teleprompter, w którym słowa podążają za głosem: mowa weselna, toast, przemówienie pogrzebowe. Na iPhonie, iPadzie i Macu. Jeden zakup, bez subskrypcji.'
+  og_title: Wstań, zacznij mówić, nigdy nie trać miejsca
+  og_description: Mowa na telefonie, przesuwająca się wraz z głosem. Dla drużbów, rodziców młodej pary, mów pogrzebowych, pożegnań z pracą i wystąpień służbowych.
+  og_image_alt: Mowa na telefonie z podświetlonym słowem, które właśnie padło
+  privacy_description: 'Co {app} i ta strona robią z Twoimi danymi. Krótko: Twoja mowa i Twój głos zostają na urządzeniu.'
+  terms_description: Warunki korzystania z {app} i tej strony.
+  support_description: Pomoc w sprawie {app}, odpowiedzi na częste pytania i formularz kontaktowy.
+nav:
+  skip: Przejdź do treści
+  home: Strona główna {app}
+  how: Jak to działa
+  layouts: Układy
+  pricing: Cena
+  faq: Pytania
+  support: Pomoc
+  language: Język
+store:
+  soon: Wkrótce w App Store
+  download: Pobierz w App Store
+  devices: Na iPhone, iPad i Mac
+hero:
+  title: Wstań, zacznij mówić, <em>nigdy nie trać miejsca.</em>
+  lede: '{app} słucha, gdy wygłaszasz mowę, i trzyma słowa w rytmie Twojego głosu. Patrz na publiczność, kiedy chcesz. Gdy spojrzysz z powrotem w tekst, miejsce będzie podświetlone.'
+  note: Wypróbuj za darmo. Jedna płatność {price} odblokowuje wszystko. Bez subskrypcji.
+  see: Zobacz, jak podąża za głosem
+demo:
+  label: Pokaz ekranu wygłaszania mowy
+  titles:
+  - Przemówienie drużby
+  - Pożegnanie z okazji emerytury
+  - Toast na rocznicę
+  speech:
+  - Drodzy goście,
+  - dla tych z Państwa, którzy mnie nie znają,
+  - nazywam się Tomek
+  - i miałem ogromny zaszczyt
+  - być najlepszym przyjacielem Daniela
+  - przez dwadzieścia dwa lata.
+  - ''
+  - Poznałem Daniela
+  - pierwszego dnia w szkole.
+  - Miał na sobie sweter
+  - o trzy rozmiary za duży,
+  - i powiedział mi,
+  - z pełnym przekonaniem,
+  - że zostanie astronautą.
+  - ''
+  - Nie został astronautą.
+  - Ale jest najwierniejszym przyjacielem,
+  - jakiego można sobie wymarzyć.
+  - ''
+  - Więc proszę, wstańcie
+  - i unieście kieliszki.
+  - Za Daniela i Zofię!
+  adlib: „…i szczerze mówiąc, powinniście byli zobaczyć ten sweter.”
+  mic_listening: Wciąż słucha
+  mic_pace: Dotrzymuje tempa
+  mic_waiting: Czeka na Ciebie
+  mic_off: Słucha Cię
+follow:
+  kicker: Podąża za mówcą
+  title: Słowa poruszają się razem z mówcą
+  intro: 'Nie trzeba ustawiać prędkości przewijania, nie ma pilota, nikt nie trzyma notatek. Wypróbuj: te same chwile zdarzają się w każdym prawdziwym przemówieniu.'
+  read: Przeczytaj na głos
+  read_text: Podświetla się wypowiadane słowo, a następna linijka podchodzi w tempie mówcy, niezależnie od sposobu wypowiedzi.
+  pause: Zatrzymaj się na śmiech
+  pause_text: Śmiech, łyk wody, ściśnięte gardło. Słowa zostają dokładnie tam, gdzie są, aż mowa zostanie wznowiona.
+  adlib: Odejdź od tekstu
+  adlib_text: Powiedz coś, czego nie ma zapisanego. Słowa stoją w miejscu, a gdy wrócisz do przemówienia, ono odnajdzie właściwe miejsce.
+  noise: W sali robi się głośno
+  noise_text: Jeśli aplikacja nie słyszy mówcy przez oklaski, słowa płyną w zwykłym tempie, a potem wracają na miejsce, gdy znów usłyszy głos.
+  note: Dotknięcie lub przewijanie tekstu zatrzymuje go, dopóki nie usłyszy głosu. Działa też klawiatura lub pilot do prezentacji.
+layouts:
+  kicker: Czytaj po swojemu
+  title: Cztery sposoby widzenia tych samych słów
+  intro: Wybierz taki, na który można rzucić okiem i od razu znaleźć miejsce. Zmieniaj rozmiar tekstu podczas czytania.
+  phrases: Frazy
+  phrases_text: Jedna linia na każdy oddech
+  thought: Jedna myśl
+  thought_text: Tylko to, co mówisz teraz
+  cards: Karty
+  cards_text: Przewija się sam, jedna myśl naraz
+  page: Pełna strona
+  page_text: Zwykłe akapity
+  size: Rozmiar tekstu
+sources:
+  kicker: Wprowadź swoją mowę
+  title: Gdziekolwiek teraz jest
+  intro: Aplikacja pyta prostymi słowami, gdzie jest przemówienie, i otwiera właściwe narzędzie.
+  copied: Skopiowano tekst
+  copied_text: Wklej ją z notatek, wiadomości lub skądkolwiek indziej.
+  file: W pliku
+  file_text: Word, PDF, notatki do prezentacji w PowerPoincie, strony internetowe, e-booki i więcej.
+  email: W e-mailu lub wiadomości
+  email_text: Pokaże, jakie dwa lub trzy dotknięcia są potrzebne.
+  paper: Na papierze
+  paper_text: Zeskanuj strony aparatem iPhone’a lub iPada i sprawdź wynik.
+  photo: Na zdjęciu
+  photo_text: Wybierz zdjęcia stron, w kolejności.
+  write: Jeszcze niespisana
+  write_text: Wpisz ją lub podyktuj od razu w tym miejscu.
+occasions:
+  kicker: Jedno przemówienie, które się liczy
+  title: Stworzone na dzień, który przeżywa się tylko raz
+  intro: Większość osób korzystających z {app} nie jest mówcami. Mają jedno przemówienie i chcą, żeby poszło dobrze.
+  items:
+  - name: Drużba i świadkowa
+    line: Dla tych z Państwa, którzy mnie nie znają…
+  - name: Rodzice młodej pary
+    line: Od dnia, w którym przyszliście na świat…
+  - name: Mowa pogrzebowa
+    line: Na pewno kazałaby każdemu z nas mówić krótko.
+  - name: Emerytura
+    line: Trzydzieści lat i tylko jedna zepsuta drukarka.
+  - name: Nagrody
+    line: Nie spodziewałem się, że tu stanę.
+  - name: Wykłady i kazania
+    line: Osiemnaście miesięcy temu zadaliśmy sobie proste pytanie.
+private:
+  kicker: Twoje
+  title: Twoje słowa nigdy nie opuszczają telefonu
+  text: Słuchanie odbywa się na urządzeniu, za pomocą rozpoznawania mowy Apple. Bez konta, bez wysyłania Twojej mowy ani głosu, a działa bez internetu, gdy język jest gotowy.
+  one: Bez konta
+  two: Bez reklam
+  three: Działa bez internetu
+check:
+  title: Szybka kontrola przed wstaniem
+  items:
+  - name: Mikrofon
+    line: Słyszy mówcę.
+  - name: Twoja przemowa
+    line: Zapisana tutaj, bez potrzeby połączenia z internetem.
+  - name: Bateria
+    line: Wystarczy na cały występ.
+  - name: Jedna rzecz dla Ciebie
+    line: Włącz „Tryb cichy” i „Nie przeszkadzaj”.
+  text: Ekran nie gaśnie, dopóki mówisz.
+pricing:
+  kicker: Cena
+  title: Zapłać raz, za jedną mowę
+  free_name: Darmowa
+  free_price: Bezpłatnie
+  free_points:
+  - Dodawaj, importuj i edytuj tyle mów, ile chcesz
+  - Wszystkie cztery układy
+  - Podąża za głosem przez pierwsze {words} słów każdej mowy
+  full_name: Pełna
+  full_price: '{price}'
+  full_once: jednorazowo
+  full_points:
+  - Podąża za głosem aż do ostatniego słowa
+  - iPhone, iPad i Mac, z jednym zakupem
+  - Udostępniana rodzinie w ramach Udostępniania w rodzinie
+  - Bez subskrypcji, nigdy
+  note: Ceny zależą od kraju; App Store pokaże Twoją.
+faq:
+  title: Pytania
+  items:
+  - q: Czy to teleprompter?
+    a: 'Tak, taki, który nie wymaga prędkości przewijania ani pilota. Jest stworzony dla jednej osoby wygłaszającej przemówienie: mowy świadka, toastu, przemówienia pogrzebowego, kazania albo wystąpienia w pracy. Zamiast kart masz własne słowa, z podświetlonym miejscem.'
+  - q: Czy naprawdę podąża za moim głosem?
+    a: Tak. Słucha na urządzeniu i dopasowuje to, co mówisz, do scenariusza, więc porusza się w Twoim tempie, czeka, gdy robisz pauzę, i odnajduje miejsce po improwizacji.
+  - q: Czy potrzebuję internetu?
+    a: 'Tylko na przygotowanie: urządzenie może raz pobrać język rozpoznawania mowy Apple. Potem działa bez zasięgu, co przydaje się w salach bez połączenia.'
+  - q: Jakie języki potrafi śledzić?
+    a: Aplikacja rozpoznaje, w jakim języku jest mowa, i proponuje te, które potrafi śledzić na urządzeniu. Język zmienisz na stronie mowy i sprawdzisz go bezpłatnym testem przed dniem wystąpienia.
+  - q: Co, jeśli w sali jest głośno?
+    a: Trzymaj telefon blisko albo przypnij do ubrania mały mikrofon. Jeśli aplikacja nie słyszy, słowa przesuwają się dalej w zwykłym tempie, dopóki nie usłyszy.
+  - q: Czy to subskrypcja?
+    a: Nie. Można wypróbować za darmo, a jedna płatność {price} odblokowuje wszystkie mowy na wszystkich urządzeniach.
+  - q: Dokąd trafia moja mowa?
+    a: Nigdzie. Mowy i głos zostają na urządzeniu. Jedyne, co opuszcza telefon, to wiadomość do pomocy technicznej, jeśli zdecydujesz się ją wysłać.
+  - q: Czy mogę użyć tego do wideo lub prezentacji?
+    a: Aplikacja jest stworzona do mówienia w sali. Nie nagrywa wideo ani nie tworzy napisów. Możesz nią czytać notatki do prezentacji z PowerPointa.
+final:
+  title: Idź i wygłoś ją
+  text: Ćwicz przy kuchennym stole, a potem wstań, wiedząc, że nie stracisz miejsca.
+footer:
+  more_by: Więcej od Williama Warby’ego
+  privacy: Prywatność
+  terms: Regulamin
+  support: Pomoc
+  copyright: © {year} {developer}
+  trademark: iPhone, iPad, Mac i App Store są znakami towarowymi firmy Apple Inc.
+support:
+  title: Pomoc
+  intro: Coś nie działa albo chcesz, żeby aplikacja potrafiła coś więcej? Daj znać. Każdą wiadomość czyta człowiek.
+  questions: Najczęstsze pytania
+  form_title: Wyślij wiadomość
+  kind: Czego dotyczy
+  kind_question: Pytanie
+  kind_bug: Problem
+  kind_idea: Pomysł
+  name: Imię
+  email: Adres e-mail
+  message: Wiadomość
+  message_hint: Co się stało i czego się spodziewano?
+  files: Zdjęcia lub pliki
+  files_add: Dodaj pliki
+  files_hint: 'Do 5 plików, łącznie 10 MB: zdjęcia, wideo, PDF lub zip.'
+  remove: Usuń
+  send: Wyślij
+  sending: Wysyłanie…
+  privacy_note: To, co wyślesz, wykorzystujemy wyłącznie do odpowiedzi.
+  sent_title: Wiadomość wysłana
+  sent_text: Dziękujemy. Odpowiemy e-mailem.
+  again: Wyślij kolejną
+  err_required: Wpisz imię, adres e-mail i wiadomość.
+  err_email: Ten adres e-mail wygląda na nieprawidłowy.
+  err_big: 'Pliki są za duże: maksymalnie 5 plików i 10 MB.'
+  err_type: Tego typu pliku nie można wysłać.
+  err_captcha: Nie udało się potwierdzić, że jesteś człowiekiem. Spróbuj ponownie.
+  err_rate: Przed chwilą wysłano zbyt wiele wiadomości. Poczekaj minutę.
+  err_failed: Wiadomości nie udało się wysłać. Spróbuj ponownie.
+  err_offline: Wiadomości nie udało się wysłać. Sprawdź połączenie i spróbuj ponownie.
+notfound:
+  title: Nie znaleziono strony
+  body: Ta strona zeszła z tekstu.
+  home: Wróć na początek
+privacy:
+  title: Prywatność
+  updated: 'Ostatnia aktualizacja: {date}'
+  lede: Mowa i głos zostają na urządzeniu. Nie ma konta ani reklam. Szczegóły poniżej.
+  sections:
+  - h: Kim jesteśmy
+    p:
+    - '{app} tworzy {developer}, niezależny twórca z Wielkiej Brytanii, który jest administratorem niewielkich danych opisanych tutaj. Aby się skontaktować, skorzystaj z formularza na stronie pomocy.'
+  - h: Aplikacja
+    p:
+    - Twoje mowy są przechowywane na urządzeniu. Aby śledzić głos, aplikacja korzysta z mikrofonu i rozpoznawania mowy Apple działającego na urządzeniu. To, co mówisz, nie jest wysyłane do nas ani przez nas przechowywane. Jeśli urządzenie potrzebuje języka mowy, pobiera go od Apple.
+    - Aparat jest używany tylko wtedy, gdy wybierzesz skanowanie stron, a zdjęcia tylko wtedy, gdy je wybierzesz. Skany i zdjęcia są odczytywane na urządzeniu.
+    - Zakupami zajmuje się Apple. Nigdy nie widzimy Twoich danych płatniczych.
+  - h: Wersje testowe
+    p:
+    - Wersje testowe aplikacji, na przykład instalowane przez TestFlight, mogą nagrywać Twój głos i to, jak przesuwał się tekst, aby ulepszać aplikację. Po nagraniu sam wybierasz, czy je wysłać, czy usunąć. Wersje z App Store nigdy nie nagrywają.
+  - h: Wiadomości do pomocy
+    p:
+    - Jeśli wyślesz wiadomość z aplikacji lub tej strony, otrzymujemy to, co napiszesz, Twoje imię i adres e-mail, jeśli je podasz, wszelkie załączone zdjęcia lub pliki, a z aplikacji także jej wersję, model urządzenia, system operacyjny i język; ze strony internetowej przeglądarkę i kraj. Wiadomość trafia do naszej skrzynki przez Cloudflare i Resend. Przechowujemy ją tak długo, jak potrzebujemy, by Ci pomóc, i usuwamy na żądanie.
+  - h: Ta strona
+    p:
+    - Strona jest hostowana na GitHub Pages, który ze względów bezpieczeństwa zapisuje adresy IP odwiedzających. Formularz kontaktowy używa Cloudflare Turnstile, aby powstrzymać spam. Jeśli coś na stronie się zepsuje, raport o błędzie trafia do Sentry bez danych osobowych.
+    - 'Odwiedziny liczymy we własnej statystyce bez plików cookie, na Cloudflare: które strony są czytane, z jakiego serwisu i kraju oraz na jakim rozmiarze ekranu. Na urządzeniu niczego nie zapisujemy i nic nie pozwala Cię zidentyfikować. Nie ustawiamy plików cookie.'
+    - Jeśli wybierzesz język z menu, przeglądarka zapamięta go na Twoim urządzeniu.
+  - h: Twoje prawa
+    p:
+    - 'Zgodnie z prawem o ochronie danych w Wielkiej Brytanii i UE możesz zażądać kopii informacji o sobie, poprosić o ich poprawienie lub usunięcie albo sprzeciwić się ich wykorzystaniu. Opieramy się na uzasadnionym interesie: odpowiadaniu na wiadomości, prowadzeniu strony i jej bezpieczeństwie. Możesz złożyć skargę do brytyjskiego Information Commissioner’s Office lub do lokalnego organu nadzorczego.'
+  - h: Zmiany
+    p:
+    - Jeśli coś się zmieni, zaktualizujemy tę stronę i datę powyżej.
+  optout: Nie licz moich odwiedzin
+  optout_done: Twoje odwiedziny nie są już liczone.
+terms:
+  title: Regulamin
+  updated: 'Ostatnia aktualizacja: {date}'
+  lede: Proste zasady korzystania z {app} i tej strony.
+  sections:
+  - h: Aplikacja
+    p:
+    - '{app} jest udostępniana na licencji zgodnej ze standardową umową licencyjną Apple dla użytkowników końcowych, która obowiązuje razem z tym regulaminem. Jeden zakup odblokowuje podążanie za głosem dla wszystkich mów na urządzeniach Apple zalogowanych na Twoje konto oraz na urządzeniach Twojej rodziny w ramach Udostępniania w rodzinie.'
+  - h: Korzystanie
+    p:
+    - Podążanie za głosem zależy od urządzenia, języka, mikrofonu i sali. Może zgubić miejsce. Ćwicz własną mowę przed dniem, sprawdź tekst po skanowaniu lub imporcie i miej wydruk wszystkiego, co ważne.
+    - Odpowiadasz za to, co mówisz, i za to, że masz prawo do używania dodanego tekstu.
+  - h: Zakupy i zwroty
+    p:
+    - Płatnościami i zwrotami zajmuje się Apple zgodnie z warunkami App Store. O zwrot możesz wystąpić do Apple pod adresem reportaproblem.apple.com.
+  - h: Odpowiedzialność
+    p:
+    - Dbamy o {app}, ale jest ona dostarczana w takim stanie, w jakim jest. W zakresie dozwolonym przez prawo nie odpowiadamy za straty spowodowane jej awarią w dniu wystąpienia. Nic tutaj nie ogranicza praw, które przysługują Ci jako konsumentowi.
+  - h: Ta strona
+    p:
+    - Tekst, zdjęcia i projekt są nasze; prosimy, nie kopiuj ich bez pytania. Nie odpowiadamy za linki do innych stron.
+  - h: Prawo
+    p:
+    - Do tego regulaminu stosuje się prawo Anglii i Walii. Jeśli mieszkasz gdzie indziej, zachowujesz ochronę, jaką daje Ci Twoje prawo.

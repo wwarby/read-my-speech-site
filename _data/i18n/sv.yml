@@ -1,0 +1,278 @@
+meta:
+  locale: sv_SE
+  title: '{app}: teleprompter som följer din röst'
+  description: Teleprompter som följer din röst i bröllopstalet, skålen eller minnestalet. På iPhone, iPad och Mac. Ett köp, ingen prenumeration.
+  og_title: Res dig, börja tala, tappa aldrig din plats
+  og_description: Ditt tal i telefonen, som rör sig med din röst. För bästa man och brudtärna, brudens och brudgummens föräldrar, minnestal, pensionsavsked och tal på jobbet.
+  og_image_alt: Ett tal i en telefon med ordet som sägs markerat
+  privacy_description: 'Vad {app} och den här webbplatsen gör med dina uppgifter. Kort version: ditt tal och din röst stannar i din enhet.'
+  terms_description: Villkoren för att använda {app} och den här webbplatsen.
+  support_description: Hjälp med {app}, svar på vanliga frågor och ett formulär för att kontakta oss.
+nav:
+  skip: Hoppa till innehållet
+  home: '{app} startsida'
+  how: Så fungerar det
+  layouts: Vyer
+  pricing: Pris
+  faq: Frågor
+  support: Support
+  language: Språk
+store:
+  soon: Kommer snart till App Store
+  download: Hämta i App Store
+  devices: För iPhone, iPad och Mac
+hero:
+  title: Res dig, börja tala, <em>tappa aldrig din plats.</em>
+  lede: '{app} lyssnar medan du håller ditt tal och håller orden i takt med din röst. Titta upp när du vill. När du tittar tillbaka är din plats upplyst.'
+  note: Gratis att prova. Ett köp på {price} låser upp allt. Ingen prenumeration.
+  see: Se hur den följer en röst
+demo:
+  label: En demonstration av talvyn
+  titles:
+  - Bästa mans tal
+  - Pensionsavsked
+  - Jubileumsskål
+  speech:
+  - Mina damer och herrar,
+  - för dem av er som inte känner mig,
+  - mitt namn är Tom,
+  - och jag har haft den stora äran
+  - att vara Daniels bästa vän
+  - i tjugotvå år.
+  - ''
+  - Jag träffade Daniel första gången
+  - första skoldagen.
+  - Han hade en tröja på sig
+  - tre storlekar för stor,
+  - och han berättade för mig
+  - helt övertygad
+  - att han skulle bli astronaut.
+  - ''
+  - Han är inte astronaut.
+  - Men han är den mest trogna vän
+  - man kan önska sig.
+  - ''
+  - Så res er, snälla,
+  - och lyft glasen.
+  - Skål för Daniel och Sofia!
+  adlib: “…och ärligt talat, ni borde ha sett den tröjan.”
+  mic_listening: Lyssnar fortfarande
+  mic_pace: Behåller din takt
+  mic_waiting: Väntar på dig
+  mic_off: Lyssnar på dig
+follow:
+  kicker: Den följer dig
+  title: Orden rör sig när du rör dig
+  intro: 'Ingen rullningshastighet att ställa in, ingen fjärrkontroll, ingen som håller i dina anteckningar. Prova: samma ögonblick händer i varje riktigt tal.'
+  read: Läs högt
+  read_text: Ordet du säger lyser upp och nästa rad kommer dig till mötes, i din takt, oavsett hur du säger det.
+  pause: Stanna för ett skratt
+  pause_text: Ett skratt, en klunk vatten, en klump i halsen. Orden står kvar exakt där de är tills du fortsätter.
+  adlib: Lämna manuset
+  adlib_text: Säg något som inte står skrivet. Orden står stilla, och när du går tillbaka till ditt tal hittar det dig.
+  noise: Rummet blir högljutt
+  noise_text: Om den inte kan höra dig över applåderna fortsätter orden i din vanliga takt och faller tillbaka till din plats när den hör dig igen.
+  note: Rör eller scrolla i orden och de slutar röra sig av sig själva tills den hör dig igen. Ett tangentbord eller en presentationsfjärr fungerar också.
+layouts:
+  kicker: Läs på ditt sätt
+  title: Fyra sätt att se samma ord
+  intro: Välj den du kan titta på och hitta din plats i direkt. Ändra textstorleken medan du tittar.
+  phrases: Fraser
+  phrases_text: En rad för varje andetag
+  thought: En tanke
+  thought_text: Bara det du säger just nu
+  cards: Kort
+  cards_text: Vänder sig själv, en tanke i taget
+  page: Hel sida
+  page_text: Vanliga stycken
+  size: Textstorlek
+sources:
+  kicker: Få in ditt tal
+  title: Oavsett var det finns nu
+  intro: Appen frågar var ditt tal finns, med vanliga ord, och öppnar rätt verktyg.
+  copied: Jag har kopierat det
+  copied_text: Klistra in det från anteckningar, ett meddelande eller var som helst.
+  file: I en fil
+  file_text: Word, PDF, PowerPoint-anteckningar för talare, webbsidor, e-böcker och mer.
+  email: I ett e-postmeddelande eller meddelande
+  email_text: Den visar de två eller tre tryck du behöver.
+  paper: På papper
+  paper_text: Skanna sidorna med kameran på din iPhone eller iPad och kontrollera resultatet.
+  photo: I ett foto
+  photo_text: Välj bilder av sidorna, i ordning.
+  write: Inte nedskrivet än
+  write_text: Skriv in det eller diktera det direkt här.
+occasions:
+  kicker: Ett tal som betyder något
+  title: Gjort för dagen du bara får en gång
+  intro: De flesta som använder {app} är inga talare. De har ett tal, och de vill att det ska gå bra.
+  items:
+  - name: Bästa man och brudtärna
+    line: För er som inte känner mig…
+  - name: Brudens och brudgummens föräldrar
+    line: Från den dag ni föddes…
+  - name: Minnestal
+    line: Hon hade sagt åt var och en av oss att hålla det kort.
+  - name: Pension
+    line: Trettio år, och bara en trasig skrivare.
+  - name: Priser
+    line: Jag hade inte väntat mig att stå här.
+  - name: Föredrag och predikningar
+    line: För arton månader sedan ställde vi en enkel fråga.
+private:
+  kicker: Ditt
+  title: Dina ord lämnar aldrig din telefon
+  text: Lyssnandet sker på din enhet, med Apples taligenkänning. Inget konto, ingen uppladdning av ditt tal eller din röst, och det fungerar offline när ditt språk är klart.
+  one: Inget konto
+  two: Inga annonser
+  three: Fungerar offline
+check:
+  title: En snabb kontroll innan du reser dig
+  items:
+  - name: Mikrofon
+    line: Den kan höra dig.
+  - name: Ditt tal
+    line: Sparat här, ingen internetanslutning behövs.
+  - name: Batteri
+    line: Tillräckligt för att ta dig igenom.
+  - name: En sak för dig
+    line: Slå på Tyst läge och Stör ej.
+  text: Skärmen förblir påslagen medan du talar.
+pricing:
+  kicker: Pris
+  title: Betala en gång, för det ena talet
+  free_name: Gratis
+  free_price: Gratis
+  free_points:
+  - Lägg till, importera och redigera så många tal du vill
+  - Alla fyra vyerna
+  - Det följer din röst de första {words} orden i varje tal
+  full_name: Allt
+  full_price: '{price}'
+  full_once: en gång
+  full_points:
+  - Det följer din röst ända till sista ordet
+  - iPhone, iPad och Mac, med ett enda köp
+  - Delas med din familj via Familjedelning
+  - Ingen prenumeration, någonsin
+  note: Priserna varierar mellan länder; App Store visar ditt pris.
+faq:
+  title: Frågor
+  items:
+  - q: Är det en teleprompter?
+    a: 'Ja, en som varken behöver någon rullningshastighet eller fjärrkontroll. Den är gjord för en person som håller ett tal: ett tal som bästa man eller brudtärna, en skål, ett minnestal, en predikan eller ett föredrag på jobbet. I stället för kort har du dina egna ord, med din plats upplyst.'
+  - q: Följer den verkligen min röst?
+    a: Ja. Den lyssnar på din enhet och matchar det du säger mot ditt manus, så att den rör sig i din takt, väntar när du pausar och hittar dig igen efter en improvisation.
+  - q: Behöver jag internet?
+    a: 'Bara för att förbereda dig: din enhet kan behöva ladda ner Apples talspråk en gång. Sedan fungerar det utan signal, vilket är praktiskt i bygdegårdar.'
+  - q: Vilka språk kan den följa?
+    a: Appen tar reda på vilket språk ditt tal är på och erbjuder de språk den kan följa på din enhet. Du kan ändra det på talets sida och prova det gratis innan dagen.
+  - q: Vad händer om rummet är bullrigt?
+    a: Håll telefonen nära, eller fäst en liten mikrofon på kläderna. Om den inte kan höra dig fortsätter orden i din vanliga takt tills den kan.
+  - q: Är det en prenumeration?
+    a: Nej. Du kan prova det gratis, och ett köp på {price} låser upp hela varje tal på alla dina enheter.
+  - q: Vart tar mitt tal vägen?
+    a: Ingenstans. Dina tal och din röst stannar i din enhet. Det enda som lämnar den är ett supportmeddelande, om du väljer att skicka ett.
+  - q: Kan jag använda det för en video eller presentation?
+    a: Det är gjort för att tala i ett rum. Det spelar inte in video och skapar inga textningar. Du kan läsa dina PowerPoint-anteckningar för talare med det.
+final:
+  title: Gå ut och håll det
+  text: Öva vid köksbordet och res dig sedan med vetskapen att du inte tappar din plats.
+footer:
+  more_by: Mer av William Warby
+  privacy: Integritet
+  terms: Villkor
+  support: Support
+  copyright: © {year} {developer}
+  trademark: iPhone, iPad, Mac och App Store är varumärken som tillhör Apple Inc.
+support:
+  title: Support
+  intro: Något fungerar inte, eller vill du att appen ska göra något annat? Berätta för oss. En person läser varje meddelande.
+  questions: Vanliga frågor
+  form_title: Skicka ett meddelande
+  kind: Vad det gäller
+  kind_question: Fråga
+  kind_bug: Problem
+  kind_idea: Idé
+  name: Ditt namn
+  email: Din e-postadress
+  message: Meddelande
+  message_hint: Vad hände, och vad hade du väntat dig?
+  files: Bilder eller filer
+  files_add: Lägg till filer
+  files_hint: 'Upp till 5 filer, 10 MB totalt: bilder, video, pdf eller zip.'
+  remove: Ta bort
+  send: Skicka
+  sending: Skickar…
+  privacy_note: Vi använder det du skickar enbart för att svara dig.
+  sent_title: Meddelandet skickat
+  sent_text: Tack. Vi svarar via e-post.
+  again: Skicka ett till
+  err_required: Fyll i ditt namn, din e-postadress och ditt meddelande.
+  err_email: Den e-postadressen ser inte rätt ut.
+  err_big: 'Filerna är för stora: högst 5 filer och 10 MB.'
+  err_type: Den typen av fil kan inte skickas.
+  err_captcha: Vi kunde inte kontrollera att du är en människa. Försök igen.
+  err_rate: För många meddelanden just nu. Vänta en minut.
+  err_failed: Det gick inte. Försök igen.
+  err_offline: Det gick inte. Kontrollera anslutningen och försök igen.
+notfound:
+  title: Sidan hittades inte
+  body: Den här sidan har kommit bort från manuset.
+  home: Tillbaka till start
+privacy:
+  title: Integritet
+  updated: Senast uppdaterad {date}
+  lede: Ditt tal och din röst stannar i din enhet. Det finns inget konto och inga annonser. Detaljerna följer.
+  sections:
+  - h: Vilka vi är
+    p:
+    - '{app} är gjord av {developer}, en oberoende utvecklare i Storbritannien, som är personuppgiftsansvarig för de få uppgifter som beskrivs här. För att komma i kontakt, använd formuläret på supportsidan.'
+  - h: Appen
+    p:
+    - Dina tal sparas på din enhet. För att följa din röst använder appen din mikrofon och Apples taligenkänning på enheten. Det du säger skickas inte till oss och lagras inte av oss. Om din enhet behöver ett talspråk laddar den ner det från Apple.
+    - Kameran används bara om du väljer att skanna sidor, och foton bara om du väljer dem. Skanningar och foton läses på din enhet.
+    - Köp hanteras av Apple. Vi ser aldrig dina betalningsuppgifter.
+  - h: Testversioner
+    p:
+    - Testversioner av appen, som de som installeras via TestFlight, kan spela in din röst och hur texten rörde sig, för att förbättra appen. Efter en inspelning väljer du om den ska skickas eller raderas. Versioner från App Store spelar aldrig in.
+  - h: Supportmeddelanden
+    p:
+    - Om du skickar ett meddelande från appen eller den här webbplatsen tar vi emot det du skriver, ditt namn och din e-postadress om du anger dem, eventuella bilder eller filer du bifogar, och från appen dess version, enhetsmodell, operativsystem och språk; från webbplatsen din webbläsare och ditt land. Meddelandet levereras till vår brevlåda via Cloudflare och Resend. Vi sparar det så länge vi behöver det för att hjälpa dig, och raderar det på begäran.
+  - h: Den här webbplatsen
+    p:
+    - Webbplatsen är värd på GitHub Pages, som loggar besökares IP-adresser av säkerhetsskäl. Kontaktformuläret använder Cloudflare Turnstile för att hålla borta skräppost. Om något på en sida går sönder skickas en felrapport till Sentry utan personuppgifter.
+    - 'Vi räknar besök med vår egen cookiefria statistik på Cloudflare: vilka sidor som läses, från vilken webbplats och vilket land, och på vilken skärmstorlek. Ingenting lagras på din enhet och inget identifierar dig. Vi använder inga cookies.'
+    - Om du väljer ett språk i menyn kommer din webbläsare ihåg det på din enhet.
+  - h: Dina rättigheter
+    p:
+    - Enligt dataskyddslagstiftningen i Storbritannien och EU kan du be om en kopia av uppgifter om dig, be oss rätta eller radera dem, eller invända mot hur de används. Vi grundar oss på vårt berättigade intresse att svara dig, driva webbplatsen och hålla den säker. Du kan klaga hos Information Commissioner's Office i Storbritannien eller hos din lokala tillsynsmyndighet.
+  - h: Ändringar
+    p:
+    - Om detta ändras uppdaterar vi den här sidan och datumet ovan.
+  optout: Räkna inte mina besök
+  optout_done: Dina besök räknas inte längre.
+terms:
+  title: Användarvillkor
+  updated: Senast uppdaterad {date}
+  lede: Enkla villkor för att använda {app} och den här webbplatsen.
+  sections:
+  - h: Appen
+    p:
+    - '{app} licensieras till dig under Apples standardlicensavtal för slutanvändare, som gäller tillsammans med de här villkoren. Ett köp låser upp röstföljning för varje tal på de Apple-enheter som är inloggade på ditt konto, och din familjs enheter genom Familjedelning.'
+  - h: Användning
+    p:
+    - Röstföljning beror på din enhet, ditt språk, din mikrofon och rummet. Den kan tappa sin plats. Öva med ditt eget tal före dagen, kontrollera texten efter skanning eller import och behåll en utskriven kopia av allt som är viktigt.
+    - Du ansvarar för det du säger och för att ha rätt att använda den text du lägger till.
+  - h: Köp och återbetalningar
+    p:
+    - Betalningar och återbetalningar hanteras av Apple enligt App Stores villkor. Du kan be Apple om återbetalning på reportaproblem.apple.com.
+  - h: Ansvar
+    p:
+    - Vi tar hand om {app}, men det tillhandahålls i befintligt skick. I den utsträckning lagen tillåter är vi inte ansvariga för förluster som orsakas av att det misslyckas på dagen. Inget här begränsar de rättigheter du har som konsument.
+  - h: Den här webbplatsen
+    p:
+    - Texten, bilderna och designen är våra; kopiera dem inte utan att fråga. Länkar till andra webbplatser är inte vårt ansvar.
+  - h: Lag
+    p:
+    - De här villkoren regleras av lagen i England och Wales. Om du bor någon annanstans behåller du de skydd som din egen lag ger dig.

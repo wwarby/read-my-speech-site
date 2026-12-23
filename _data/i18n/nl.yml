@@ -1,0 +1,278 @@
+meta:
+  locale: nl_NL
+  title: '{app}: teleprompter-app die je stem volgt'
+  description: Teleprompter die meebeweegt met je stem, voor je bruiloftsspeech, toost of lofrede. Op iPhone, iPad en Mac. Eenmalige betaling, geen abonnement.
+  og_title: Sta op, begin te spreken, verlies nooit je plek
+  og_description: Je speech op je telefoon, die meebeweegt met je stem. Voor getuigen, ouders van het bruidspaar, lofredes, pensioenafscheid en presentaties op het werk.
+  og_image_alt: Een speech op een telefoon met het woord dat wordt uitgesproken, verlicht
+  privacy_description: 'Wat {app} en deze website met je gegevens doen. Kort gezegd: je speech en je stem blijven op je apparaat.'
+  terms_description: De voorwaarden voor het gebruik van {app} en deze website.
+  support_description: Hulp bij {app}, antwoorden op veelgestelde vragen en een formulier om contact op te nemen.
+nav:
+  skip: Naar de inhoud
+  home: '{app} startpagina'
+  how: Hoe het werkt
+  layouts: Weergaven
+  pricing: Prijs
+  faq: Vragen
+  support: Support
+  language: Taal
+store:
+  soon: Binnenkort in de App Store
+  download: Download in de App Store
+  devices: Voor iPhone, iPad en Mac
+hero:
+  title: Sta op, begin te praten, <em>verlies nooit je plek.</em>
+  lede: '{app} luistert terwijl je je speech houdt en houdt de woorden in de pas met je stem. Kijk gerust even op. Als je terugkijkt, staat je plek verlicht.'
+  note: Gratis uit te proberen. Eén betaling van {price} ontgrendelt alles. Geen abonnement.
+  see: Zie hoe het je stem volgt
+demo:
+  label: Een demonstratie van het sprekersscherm
+  titles:
+  - Speech van de getuige
+  - Afscheidsspeech bij pensioen
+  - Jubileumtoast
+  speech:
+  - Dames en heren,
+  - voor wie mij niet kent,
+  - mijn naam is Tom,
+  - en ik heb het grote voorrecht gehad
+  - de beste vriend van Daniël te zijn
+  - al tweeëntwintig jaar.
+  - ''
+  - Ik heb Daniël voor het eerst ontmoet
+  - op onze eerste schooldag.
+  - Hij droeg een trui
+  - drie maten te groot,
+  - en hij vertelde me
+  - met volledig vertrouwen
+  - dat hij astronaut ging worden.
+  - ''
+  - Hij is geen astronaut.
+  - Maar hij is de meest trouwe vriend
+  - die je je kunt wensen.
+  - ''
+  - Dus sta alsjeblieft op
+  - en til je glas.
+  - Op Daniël en Sophie!
+  adlib: “…en eerlijk, je had die trui moeten zien.”
+  mic_listening: Luistert nog steeds
+  mic_pace: Je tempo blijft behouden
+  mic_waiting: Wacht op jou
+  mic_off: Luistert naar je
+follow:
+  kicker: Het volgt jou
+  title: De woorden bewegen mee als jij beweegt
+  intro: 'Geen scrollsnelheid instellen, geen afstandsbediening, niemand die je aantekeningen vasthoudt. Probeer het: dezelfde momenten komen voor in elke echte speech.'
+  read: Lees hardop
+  read_text: Het woord dat je zegt licht op, en de volgende regel komt je tegemoet, in jouw tempo, hoe je het ook zegt.
+  pause: Stop voor een lach
+  pause_text: Een lach, een slokje water, een brok in de keel. De woorden blijven precies staan tot je verdergaat.
+  adlib: Wijk af van het script
+  adlib_text: Zeg iets wat niet op papier staat. De woorden blijven stilstaan, en als je terugkomt bij je speech, vindt het je weer.
+  noise: De zaal wordt luid
+  noise_text: Als het je niet kan horen boven het applaus, lopen de woorden door in je gewone tempo en vallen ze weer op hun plek zodra het je opnieuw hoort.
+  note: Raak de woorden aan of scrol erdoorheen, dan stoppen ze niet meer vanzelf tot het je weer hoort. Een toetsenbord of presentatieklikker werkt ook.
+layouts:
+  kicker: Lees het op jouw manier
+  title: Vier manieren om dezelfde woorden te zien
+  intro: Kies de weergave waarin je in één oogopslag je plek vindt. Pas de tekstgrootte aan terwijl je kijkt.
+  phrases: Zinnen
+  phrases_text: Een regel per ademhaling
+  thought: Eén gedachte
+  thought_text: Alleen wat je nu zegt
+  cards: Kaarten
+  cards_text: Gaat zelf verder, één gedachte tegelijk
+  page: Volledige pagina
+  page_text: Gewone alinea’s
+  size: Tekstgrootte
+sources:
+  kicker: Je speech binnenhalen
+  title: Waar het nu ook staat
+  intro: De app vraagt waar je speech staat, in gewone woorden, en opent het juiste hulpmiddel.
+  copied: Ik heb het gekopieerd
+  copied_text: Plak het uit notities, een bericht of waar dan ook.
+  file: In een bestand
+  file_text: Word, pdf, sprekersnotities uit PowerPoint, webpagina's, e-books en meer.
+  email: In een e-mail of bericht
+  email_text: Er wordt getoond welke twee of drie tikken je nodig hebt.
+  paper: Op papier
+  paper_text: Scan de pagina's met de camera van je iPhone of iPad en controleer het resultaat.
+  photo: Op een foto
+  photo_text: Kies foto's van de pagina's, in de juiste volgorde.
+  write: Nog niet opgeschreven
+  write_text: Typ het of dicteer het meteen hier.
+occasions:
+  kicker: Eén speech die telt
+  title: Gemaakt voor de dag die je maar één keer krijgt
+  intro: De meeste mensen die {app} gebruiken, zijn geen sprekers. Ze hebben één speech en willen dat die goed gaat.
+  items:
+  - name: Getuige en bruidsmeisje
+    line: Voor wie mij niet kent…
+  - name: Ouders van het bruidspaar
+    line: Vanaf de dag dat jullie geboren werden…
+  - name: Lofrede
+    line: Ze zou ons allemaal hebben gevraagd het kort te houden.
+  - name: Pensioen
+    line: Dertig jaar, en maar één kapotte printer.
+  - name: Prijzen
+    line: Ik had niet verwacht hier te staan.
+  - name: Lezingen en preken
+    line: Anderhalf jaar geleden stelden we een simpele vraag.
+private:
+  kicker: Van jou
+  title: Je woorden verlaten nooit je telefoon
+  text: Het luisteren gebeurt op je apparaat, met Apples spraakherkenning. Geen account, geen upload van je speech of je stem, en het werkt offline zodra je taal klaar is.
+  one: Geen account
+  two: Geen advertenties
+  three: Werkt offline
+check:
+  title: Een korte controle voordat je opstaat
+  items:
+  - name: Microfoon
+    line: Hij kan je horen.
+  - name: Je toespraak
+    line: Hier opgeslagen, geen internet nodig.
+  - name: Batterij
+    line: Genoeg om je erdoorheen te loodsen.
+  - name: Eén ding voor jou
+    line: Zet Stille modus en Niet storen aan.
+  text: Het scherm blijft wakker terwijl je spreekt.
+pricing:
+  kicker: Prijs
+  title: Eén keer betalen, voor die ene speech
+  free_name: Gratis
+  free_price: Gratis
+  free_points:
+  - Voeg zoveel speeches toe, importeer en bewerk ze als je wilt
+  - Alle vier de weergaven
+  - Volgt je stem voor de eerste {words} woorden van elke speech
+  full_name: Alles
+  full_price: '{price}'
+  full_once: eenmalig
+  full_points:
+  - Volgt je stem tot het allerlaatste woord
+  - iPhone, iPad en Mac, met één aankoop
+  - Gedeeld met je gezin via Gezinsdelen
+  - Nooit een abonnement
+  note: Prijzen verschillen per land; de App Store toont die van jou.
+faq:
+  title: Vragen
+  items:
+  - q: Is het een teleprompter?
+    a: 'Ja, een die geen scrollsnelheid en geen afstandsbediening nodig heeft. Het is gemaakt voor één persoon die een speech houdt: een speech van de getuige of het bruidsmeisje, een toost, een lofrede, een preek of een presentatie op het werk. In plaats van spiekbriefjes heb je je eigen woorden, met je plek verlicht.'
+  - q: Volgt het echt mijn stem?
+    a: Ja. Het luistert op je apparaat en vergelijkt wat je zegt met je tekst, zodat het in jouw tempo meebeweegt, wacht als je pauzeert en je weer vindt na een improvisatie.
+  - q: Heb ik internet nodig?
+    a: 'Alleen om je voor te bereiden: je apparaat moet misschien eenmalig Apples spraaktaal downloaden. Daarna werkt het zonder signaal, wat handig is in dorpshuizen.'
+  - q: Welke talen kan het volgen?
+    a: De app bepaalt in welke taal je speech is en biedt de talen aan die hij op je apparaat kan volgen. Je kunt de taal wijzigen op de pagina van de speech en controleren met een gratis proefrun vóór de dag zelf.
+  - q: Wat als de zaal lawaaierig is?
+    a: Houd de telefoon dicht bij je, of speld een kleine microfoon op je kleding. Als het je niet kan horen, lopen de woorden door in je gewone tempo tot het je wel hoort.
+  - q: Is het een abonnement?
+    a: Nee. Je kunt het gratis uitproberen, en één betaling van {price} ontgrendelt elke speech helemaal op al je apparaten.
+  - q: Waar gaat mijn speech naartoe?
+    a: Nergens. Je speeches en je stem blijven op je apparaat. Het enige dat weggaat is een supportbericht, als je ervoor kiest er een te sturen.
+  - q: Kan ik het gebruiken voor een video of presentatie?
+    a: Het is gemaakt om in een zaal te spreken. Het neemt geen video op en maakt geen ondertitels. Je kunt er je sprekersnotities uit PowerPoint mee lezen.
+final:
+  title: Ga het brengen
+  text: Oefen aan de keukentafel en sta dan op, wetende dat je je plek niet kwijtraakt.
+footer:
+  more_by: Meer van William Warby
+  privacy: Privacy
+  terms: Voorwaarden
+  support: Support
+  copyright: © {year} {developer}
+  trademark: iPhone, iPad, Mac en App Store zijn handelsmerken van Apple Inc.
+support:
+  title: Support
+  intro: Werkt iets niet, of zou je willen dat de app iets anders deed? Laat het ons weten. Een mens leest elk bericht.
+  questions: Veelgestelde vragen
+  form_title: Stuur een bericht
+  kind: Waar gaat het over
+  kind_question: Vraag
+  kind_bug: Probleem
+  kind_idea: Idee
+  name: Je naam
+  email: Je e-mailadres
+  message: Bericht
+  message_hint: Wat is er gebeurd, en wat had je verwacht?
+  files: Foto's of bestanden
+  files_add: Bestanden toevoegen
+  files_hint: 'Maximaal 5 bestanden, 10 MB in totaal: foto''s, video, pdf of zip.'
+  remove: Verwijderen
+  send: Versturen
+  sending: Bezig met versturen…
+  privacy_note: We gebruiken wat je stuurt alleen om je te antwoorden.
+  sent_title: Bericht verzonden
+  sent_text: Bedankt. We antwoorden per e-mail.
+  again: Nog een bericht sturen
+  err_required: Vul je naam, e-mailadres en bericht in.
+  err_email: Dat e-mailadres ziet er niet goed uit.
+  err_big: 'De bestanden zijn te groot: maximaal 5 bestanden en 10 MB.'
+  err_type: Dat type bestand kan niet worden verstuurd.
+  err_captcha: We konden niet controleren of je een mens bent. Probeer het opnieuw.
+  err_rate: Er zijn op dit moment te veel berichten. Wacht even een minuut.
+  err_failed: Het is niet gelukt. Probeer het opnieuw.
+  err_offline: Het is niet gelukt. Controleer je verbinding en probeer het opnieuw.
+notfound:
+  title: Pagina niet gevonden
+  body: Deze pagina is van het script afgedwaald.
+  home: Terug naar het begin
+privacy:
+  title: Privacy
+  updated: 'Laatst bijgewerkt: {date}'
+  lede: Je speech en je stem blijven op je apparaat. Er is geen account en er zijn geen advertenties. De details volgen.
+  sections:
+  - h: Wie we zijn
+    p:
+    - '{app} is gemaakt door {developer}, een onafhankelijke ontwikkelaar in het Verenigd Koninkrijk, die verantwoordelijk is voor de hier beschreven gegevens. Om contact op te nemen, gebruik je het formulier op de supportpagina.'
+  - h: De app
+    p:
+    - Je speeches worden op je apparaat bewaard. Om je stem te volgen gebruikt de app je microfoon en Apples spraakherkenning op het apparaat. Wat je zegt wordt niet naar ons gestuurd en niet door ons opgeslagen. Als je apparaat een spraaktaal nodig heeft, downloadt het die van Apple.
+    - De camera wordt alleen gebruikt als je ervoor kiest pagina's te scannen, en foto's alleen als je die kiest. Scans en foto's worden op je apparaat gelezen.
+    - Aankopen worden door Apple afgehandeld. Wij zien je betaalgegevens nooit.
+  - h: Testversies
+    p:
+    - Testversies van de app, zoals die via TestFlight zijn geïnstalleerd, kunnen je stem en de manier waarop de tekst bewoog opnemen, om de app te verbeteren. Na een opname kies je of je die verstuurt of verwijdert. Versies uit de App Store nemen nooit op.
+  - h: Supportberichten
+    p:
+    - Als je een bericht stuurt vanuit de app of deze website, ontvangen wij wat je schrijft, je naam en e-mailadres als je die opgeeft, eventuele foto's of bestanden die je bijvoegt, en, vanuit de app, de versie, het apparaatmodel, het besturingssysteem en de taal; vanaf de website je browser en land. Het bericht wordt via Cloudflare en Resend in onze mailbox afgeleverd. We bewaren het zolang we het nodig hebben om je te helpen, en verwijderen het op verzoek.
+  - h: Deze website
+    p:
+    - De site wordt gehost op GitHub Pages, dat om veiligheidsredenen IP-adressen van bezoekers logt. Het contactformulier gebruikt Cloudflare Turnstile om spam tegen te houden. Als er iets op een pagina misgaat, gaat een foutrapport naar Sentry zonder persoonsgegevens.
+    - 'We tellen bezoeken met onze eigen cookievrije statistieken op Cloudflare: welke pagina''s worden gelezen, vanaf welke site en in welk land, en op welk schermformaat. Er wordt niets op je apparaat opgeslagen en niets identificeert je. We plaatsen geen cookies.'
+    - Als je een taal kiest in het menu, onthoudt je browser die op je apparaat.
+  - h: Je rechten
+    p:
+    - Onder de gegevensbeschermingswetgeving van het Verenigd Koninkrijk en de EU kun je een kopie vragen van gegevens over jou, vragen ze te corrigeren of te verwijderen, of bezwaar maken tegen het gebruik ervan. We steunen op ons gerechtvaardigd belang om je te antwoorden, de site te runnen en veilig te houden. Je kunt klagen bij de Information Commissioner's Office in het Verenigd Koninkrijk of bij je lokale toezichthouder.
+  - h: Wijzigingen
+    p:
+    - Als dit verandert, werken we deze pagina en de datum hierboven bij.
+  optout: Tel mijn bezoeken niet mee
+  optout_done: Je bezoeken worden niet meer geteld.
+terms:
+  title: Gebruiksvoorwaarden
+  updated: 'Laatst bijgewerkt: {date}'
+  lede: Heldere voorwaarden voor het gebruik van {app} en deze website.
+  sections:
+  - h: De app
+    p:
+    - '{app} is aan jou in licentie gegeven onder Apples standaard licentieovereenkomst voor eindgebruikers, die naast deze voorwaarden geldt. Eén aankoop ontgrendelt het volgen van je stem voor elke speech op de Apple-apparaten die bij je account zijn aangemeld, en die van je gezin via Gezinsdelen.'
+  - h: Gebruik
+    p:
+    - Het volgen van je stem hangt af van je apparaat, je taal, je microfoon en de zaal. Het kan zijn plek kwijtraken. Oefen met je eigen speech vóór de dag, controleer de tekst na scannen of importeren, en bewaar een afgedrukte kopie van alles wat belangrijk is.
+    - Je bent verantwoordelijk voor wat je zegt en voor het recht om de tekst die je toevoegt te gebruiken.
+  - h: Aankopen en terugbetalingen
+    p:
+    - Betalingen en terugbetalingen worden door Apple afgehandeld onder de voorwaarden van de App Store. Je kunt bij Apple een terugbetaling aanvragen via reportaproblem.apple.com.
+  - h: Aansprakelijkheid
+    p:
+    - We zorgen goed voor {app}, maar het wordt geleverd zoals het is. Voor zover de wet toestaat, zijn we niet aansprakelijk voor verliezen die ontstaan doordat het op de dag zelf faalt. Niets hierin beperkt rechten die je als consument hebt.
+  - h: Deze website
+    p:
+    - De tekst, afbeeldingen en het ontwerp zijn van ons; kopieer ze alsjeblieft niet zonder te vragen. Links naar andere sites zijn niet onze verantwoordelijkheid.
+  - h: Recht
+    p:
+    - Op deze voorwaarden is het recht van Engeland en Wales van toepassing. Als je elders woont, behoud je de bescherming die je eigen recht je geeft.

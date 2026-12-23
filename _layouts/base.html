@@ -1,0 +1,88 @@
+---
+layout: null
+---
+{%- include i18n.html -%}
+{%- capture html -%}
+<!doctype html>
+<html lang="{{ lang.hreflang }}" dir="{{ lang.dir }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>{{ page_title }}</title>
+  <meta name="description" content="{{ page_desc }}">
+  <meta name="robots" content="{% if page.noindex %}noindex{% else %}index, follow, max-image-preview:large{% endif %}">
+  <meta name="author" content="{developer}">
+  <meta name="theme-color" content="#F8F4EC" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#16130F" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="light dark">
+  {%- unless page.noindex %}{% include lang-detect.html %}
+  <link rel="canonical" href="{{ site.url }}{{ base }}/{{ page.path_suffix }}">
+  {%- for l in site.data.languages -%}{%- if l.enabled %}
+  <link rel="alternate" hreflang="{{ l.hreflang }}" href="{{ site.url }}{% if l.slug != '' %}/{{ l.slug }}{% endif %}/{{ page.path_suffix }}">
+  {%- endif -%}{%- endfor %}
+  <link rel="alternate" hreflang="x-default" href="{{ site.url }}/{{ page.path_suffix }}">
+  {%- endunless %}
+  {%- if site.store.live %}
+  <meta name="apple-itunes-app" content="app-id={{ site.store.app_id }}">
+  {%- endif %}
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/assets/img/favicon-96.png" type="image/png" sizes="96x96">
+  <link rel="icon" href="/favicon.ico" sizes="32x32">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="{app}">
+  <meta property="og:locale" content="{{ t.meta.locale }}">
+  <meta property="og:title" content="{% if page.key == 'home' %}{{ t.meta.og_title }}{% else %}{{ page_title }}{% endif %}">
+  <meta property="og:description" content="{% if page.key == 'home' %}{{ t.meta.og_description }}{% else %}{{ page_desc }}{% endif %}">
+  <meta property="og:url" content="{{ site.url }}{{ base }}/{{ page.path_suffix }}">
+  <meta property="og:image" content="{{ site.url }}/assets/img/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="{{ t.meta.og_image_alt }}">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="/assets/css/site.css?v={{ site.time | date: '%s' }}">
+  {%- if page.key == 'home' %}{% include structured-data.html %}{% endif %}
+</head>
+<body class="page-{{ page.key }}">
+  <a class="skip" href="#main">{{ t.nav.skip }}</a>
+  <header class="nav">
+    <div class="wrap nav__inner">
+      <a class="brand" href="{{ base }}/" aria-label="{{ t.nav.home }}"><img src="/assets/img/favicon.svg" alt="" width="32" height="32"><span>{app}</span></a>
+      <nav class="nav__links">
+        {%- if page.key == 'home' %}
+        <a href="#how">{{ t.nav.how }}</a><a href="#layouts">{{ t.nav.layouts }}</a><a href="#pricing">{{ t.nav.pricing }}</a><a href="#faq">{{ t.nav.faq }}</a>
+        {%- endif %}
+        <a href="{{ base }}/support/">{{ t.nav.support }}</a>
+      </nav>
+      {% include lang-menu.html %}
+    </div>
+  </header>
+  <main id="main">
+{{ content }}
+  </main>
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <a class="brand" href="{{ base }}/"><img src="/assets/img/favicon.svg" alt="" width="32" height="32"><span>{app}</span></a>
+      <nav class="footer__links">
+        <a href="{{ base }}/support/">{{ t.footer.support }}</a>
+        <a href="{{ base }}/privacy/">{{ t.footer.privacy }}</a>
+        <a href="{{ base }}/terms/">{{ t.footer.terms }}</a>
+        <a href="{{ site.app.developer_url }}">{{ t.footer.more_by }}</a>
+      </nav>
+      <p class="footer__legal">{{ t.footer.copyright | replace: ph_year, year }}<br>{{ t.footer.trademark }}</p>
+    </div>
+  </footer>
+  {%- include sentry.html %}
+  <script defer src="https://i.wwarby.com/s.js" data-site="read-my-speech-site"></script>
+  <script src="/assets/js/site.js?v={{ site.time | date: '%s' }}" defer></script>
+  {%- if page.key == 'home' %}
+  <script type="application/json" id="demo">{"speech": {{ t.demo.speech | jsonify }}, "adlib": {{ t.demo.adlib | jsonify }}, "listening": {{ t.demo.mic_listening | jsonify }}, "pace": {{ t.demo.mic_pace | jsonify }}, "waiting": {{ t.demo.mic_waiting | jsonify }}, "off": {{ t.demo.mic_off | jsonify }}}</script>
+  <script src="/assets/js/stage.js?v={{ site.time | date: '%s' }}" defer></script>
+  {%- endif %}
+  {%- if page.key == 'support' %}
+  <script src="/assets/js/contact.js?v={{ site.time | date: '%s' }}" defer></script>
+  {%- endif %}
+</body>
+</html>
+{%- endcapture -%}
+{{ html | replace: ph_app, site.app.name | replace: ph_price, site.app.price | replace: ph_words, site.app.free_words | replace: ph_dev, site.app.developer }}
