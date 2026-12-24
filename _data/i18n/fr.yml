@@ -26,7 +26,7 @@ hero:
   lede: '{app} vous écoute pendant votre discours et garde les mots en phase avec votre voix. Levez les yeux quand vous voulez. Quand vous revenez au texte, votre place est éclairée.'
   note: Essai gratuit. Un paiement de {price} débloque tout. Sans abonnement.
   see: Voyez-le suivre une voix
-  languages: L’app suit les discours en anglais, français, allemand, espagnol, italien, portugais, japonais, coréen, chinois mandarin et hindi.
+  languages: Suit les discours en 20 langues.
 demo:
   label: Une démonstration de l’écran de parole
   titles:
@@ -168,7 +168,7 @@ faq:
   - q: Faut-il Internet ?
     a: 'Seulement pour la préparation : votre appareil peut avoir besoin de télécharger une fois la langue de reconnaissance vocale d’Apple. Ensuite, il fonctionne sans réseau, pratique dans les salles des fêtes de village.'
   - q: Quelles langues peut-il suivre ?
-    a: L’app suit les discours en anglais, français, allemand, espagnol, italien, portugais, japonais, coréen, chinois mandarin et hindi. L’app détermine la langue de votre discours et propose celles qu’elle peut suivre sur votre appareil. Vous pouvez la changer sur la page du discours, et la vérifier avec un essai gratuit avant le jour J.
+    a: 'Langues des discours : {languages}. L’app détermine la langue de votre discours et propose celles qu’elle peut suivre sur votre appareil. Vous pouvez la changer sur la page du discours, et la vérifier avec un essai gratuit avant le jour J.'
   - q: Et si la salle est bruyante ?
     a: Gardez le téléphone près de vous, ou accrochez un petit micro à vos vêtements. S’il ne vous entend pas, les mots avancent à votre rythme habituel jusqu’à ce qu’il vous entende.
   - q: Est-ce un abonnement ?

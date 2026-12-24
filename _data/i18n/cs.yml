@@ -26,7 +26,7 @@ hero:
   lede: '{app} poslouchá, když přednášíte svůj projev, a drží slova v rytmu vašeho hlasu. Dívejte se, kam chcete. Až se podíváte zpět, vaše místo bude rozsvícené.'
   note: Vyzkoušejte zdarma. Jedna platba {price} odemkne vše. Bez předplatného.
   see: Podívejte se, jak sleduje hlas
-  languages: Sleduje projevy v angličtině, francouzštině, němčině, španělštině, italštině, portugalštině, japonštině, korejštině, mandarínské čínštině a hindštině.
+  languages: Sleduje projevy ve 20 jazycích.
 demo:
   label: Ukázka obrazovky pro přednes
   titles:
@@ -167,7 +167,7 @@ faq:
   - q: Potřebuji internet?
     a: 'Jen na přípravu: zařízení si možná jednou stáhne jazyk rozpoznávání řeči od Applu. Poté funguje bez signálu, což se hodí v sálech bez pokrytí.'
   - q: Jaké jazyky umí sledovat?
-    a: Sleduje projevy v angličtině, francouzštině, němčině, španělštině, italštině, portugalštině, japonštině, korejštině, mandarínské čínštině a hindštině. Aplikace zjistí, v jakém jazyce je váš projev, a nabídne jazyky, které dokáže na zařízení sledovat. Jazyk můžete změnit na stránce projevu a ověřit ho zdarma zkušebním během před dnem.
+    a: 'Jazyky projevů: {languages}. Aplikace zjistí, v jakém jazyce je váš projev, a nabídne jazyky, které dokáže na zařízení sledovat. Jazyk můžete změnit na stránce projevu a ověřit ho zdarma zkušebním během před dnem.'
   - q: Co když je v místnosti hluk?
     a: Držte telefon blízko nebo si na oblečení připněte malý mikrofon. Pokud vás neslyší, slova se posunou dál vaším obvyklým tempem, dokud vás neuslyší.
   - q: Je to předplatné?

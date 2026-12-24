@@ -26,7 +26,7 @@ hero:
   lede: O {app} ouve enquanto faz o seu discurso e mantém as palavras em sintonia com a sua voz. Olhe para cima quando quiser. Quando voltar a olhar, o seu lugar estará iluminado.
   note: Experimente grátis. Um pagamento de {price} desbloqueia tudo. Sem subscrição.
   see: Veja-o acompanhar uma voz
-  languages: Acompanha discursos em inglês, francês, alemão, espanhol, italiano, português, japonês, coreano, chinês mandarim e hindi.
+  languages: Acompanha discursos em 20 idiomas.
 demo:
   label: Uma demonstração do ecrã de discurso
   titles:
@@ -167,7 +167,7 @@ faq:
   - q: Preciso de internet?
     a: 'Só para ficar pronto: o seu dispositivo pode precisar de transferir uma vez o idioma de voz da Apple. Depois disso, funciona sem sinal, o que é útil em salões paroquiais.'
   - q: Que idiomas consegue acompanhar?
-    a: Acompanha discursos em inglês, francês, alemão, espanhol, italiano, português, japonês, coreano, chinês mandarim e hindi. A aplicação descobre em que idioma está o seu discurso e oferece os que consegue acompanhar no seu dispositivo. Pode alterá-lo na página do discurso e experimentá-lo gratuitamente antes do dia.
+    a: 'Idiomas dos discursos: {languages}. A aplicação descobre em que idioma está o seu discurso e oferece os que consegue acompanhar no seu dispositivo. Pode alterá-lo na página do discurso e experimentá-lo gratuitamente antes do dia.'
   - q: E se a sala estiver barulhenta?
     a: Mantenha o telemóvel perto ou prenda um microfone pequeno à roupa. Se não o ouvir, as palavras avançam ao seu ritmo habitual até conseguir.
   - q: É uma subscrição?

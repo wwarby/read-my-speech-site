@@ -26,7 +26,7 @@ hero:
   lede: '{app} vă ascultă cât timp țineți discursul și păstrează cuvintele în ritm cu vocea dumneavoastră. Priviți în sus oricând doriți. Când reveniți la text, locul dumneavoastră este luminat.'
   note: Gratuit de încercat. O plată de {price} le deblochează pe toate. Fără abonament.
   see: Vedeți cum urmărește o voce
-  languages: Urmărește discursuri în engleză, franceză, germană, spaniolă, italiană, portugheză, japoneză, coreeană, chineză mandarină și hindi.
+  languages: Urmărește discursuri în 20 de limbi.
 demo:
   label: O demonstrație a ecranului de vorbire
   titles:
@@ -167,7 +167,7 @@ faq:
   - q: Am nevoie de internet?
     a: 'Doar pentru pregătire: dispozitivul poate avea nevoie să descarce o dată limba de recunoaștere vocală Apple. După aceea, funcționează fără semnal, ceea ce e util în sălile din sate.'
   - q: Ce limbi poate urmări?
-    a: Urmărește discursuri în engleză, franceză, germană, spaniolă, italiană, portugheză, japoneză, coreeană, chineză mandarină și hindi. Aplicația stabilește în ce limbă este discursul dumneavoastră și oferă limbile pe care le poate urmări pe dispozitiv. Puteți schimba limba pe pagina discursului și o puteți verifica gratuit înainte de ziua cea mare.
+    a: 'Limbile discursurilor: {languages}. Aplicația stabilește în ce limbă este discursul dumneavoastră și oferă limbile pe care le poate urmări pe dispozitiv. Puteți schimba limba pe pagina discursului și o puteți verifica gratuit înainte de ziua cea mare.'
   - q: Ce se întâmplă dacă sala e gălăgioasă?
     a: Țineți telefonul aproape sau prindeți de haine un microfon mic. Dacă nu vă aude, cuvintele merg mai departe în ritmul obișnuit până când vă aude.
   - q: Este un abonament?

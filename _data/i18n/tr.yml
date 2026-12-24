@@ -26,7 +26,7 @@ hero:
   lede: '{app} konuşmanızı yaparken dinler ve kelimeleri sesinizle uyumlu tutar. İstediğiniz zaman yukarı bakın. Tekrar baktığınızda yeriniz aydınlanmış olur.'
   note: Denemek ücretsiz. {price} tutarındaki tek ödemeyle hepsi açılır. Abonelik yok.
   see: Bir sesi nasıl takip ettiğini görün
-  languages: İngilizce, Fransızca, Almanca, İspanyolca, İtalyanca, Portekizce, Japonca, Korece, Mandarin Çincesi ve Hintçe konuşmaları takip eder.
+  languages: 20 dildeki konuşmaları takip eder.
 demo:
   label: Konuşma ekranının bir gösterimi
   titles:
@@ -166,7 +166,7 @@ faq:
   - q: İnternete ihtiyacım var mı?
     a: 'Yalnızca hazırlanmak için: cihazınızın Apple''ın konuşma dilini bir kez indirmesi gerekebilir. Bundan sonra sinyal olmadan çalışır, bu da salonlarda işe yarar.'
   - q: Hangi dilleri takip edebilir?
-    a: İngilizce, Fransızca, Almanca, İspanyolca, İtalyanca, Portekizce, Japonca, Korece, Mandarin Çincesi ve Hintçe konuşmaları takip eder. Uygulama konuşmanızın hangi dilde olduğunu anlar ve cihazınızda takip edebildiği dilleri önerir. Bunu konuşmanın sayfasından değiştirebilir, gün gelmeden ücretsiz bir denemeyle kontrol edebilirsiniz.
+    a: 'Konuşma dilleri: {languages}. Uygulama konuşmanızın hangi dilde olduğunu anlar ve cihazınızda takip edebildiği dilleri önerir. Bunu konuşmanın sayfasından değiştirebilir, gün gelmeden ücretsiz bir denemeyle kontrol edebilirsiniz.'
   - q: Salon gürültülüyse ne olur?
     a: Telefonu yakın tutun ya da kıyafetinize küçük bir mikrofon takın. Sizi duyamazsa kelimeler, duyana kadar olağan hızınızda ilerler.
   - q: Bu bir abonelik mi?

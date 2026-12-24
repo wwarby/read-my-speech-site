@@ -26,7 +26,7 @@ hero:
   lede: '{app} mendengarkan saat Anda berpidato dan menjaga kata-kata tetap selaras dengan suara Anda. Angkat pandangan kapan saja. Saat Anda menoleh kembali, tempat Anda menyala.'
   note: Gratis dicoba. Sekali bayar {price} untuk membuka semuanya. Tanpa langganan.
   see: Lihat cara kerjanya mengikuti suara
-  languages: Aplikasi ini mengikuti pidato dalam bahasa Inggris, Prancis, Jerman, Spanyol, Italia, Portugis, Jepang, Korea, Mandarin, dan Hindi.
+  languages: Mengikuti pidato dalam 20 bahasa.
 demo:
   label: Contoh layar saat berbicara
   titles:
@@ -167,7 +167,7 @@ faq:
   - q: Apakah perlu internet?
     a: 'Hanya untuk bersiap: perangkat Anda mungkin perlu mengunduh bahasa pengenalan ucapan Apple sekali saja. Setelah itu, ia bekerja tanpa sinyal, yang sangat berguna di balai desa.'
   - q: Bahasa apa saja yang bisa diikuti?
-    a: Aplikasi ini mengikuti pidato dalam bahasa Inggris, Prancis, Jerman, Spanyol, Italia, Portugis, Jepang, Korea, Mandarin, dan Hindi. Aplikasi mengenali bahasa pidato Anda dan menawarkan bahasa yang bisa diikuti di perangkat Anda. Anda bisa mengubahnya di halaman pidato, dan memeriksanya dengan percobaan gratis sebelum hari H.
+    a: 'Bahasa pidato: {languages}. Aplikasi mengenali bahasa pidato Anda dan menawarkan bahasa yang bisa diikuti di perangkat Anda. Anda bisa mengubahnya di halaman pidato, dan memeriksanya dengan percobaan gratis sebelum hari H.'
   - q: Bagaimana jika ruangannya bising?
     a: Dekatkan ponsel, atau jepit mikrofon kecil di pakaian Anda. Jika tidak bisa mendengar Anda, kata-kata akan terus berjalan dengan kecepatan biasa sampai terdengar.
   - q: Apakah ini langganan?

@@ -26,7 +26,7 @@ hero:
   lede: '{app} počúva, kým prednášate svoj prejav, a drží slová v súlade s vaším hlasom. Pozrite sa hore, kedykoľvek chcete. Keď sa vrátite k textu, vaše miesto je osvetlené.'
   note: Vyskúšajte zadarmo. Jedna platba {price} odomkne všetko. Bez predplatného.
   see: Pozrite si, ako sleduje hlas
-  languages: Sleduje prejavy v angličtine, francúzštine, nemčine, španielčine, taliančine, portugalčine, japončine, kórejčine, mandarínskej čínštine a hindčine.
+  languages: Sleduje prejavy v 20 jazykoch.
 demo:
   label: Ukážka obrazovky pre rečnícky prejav
   titles:
@@ -166,7 +166,7 @@ faq:
   - q: Potrebujem internet?
     a: 'Len na prípravu: vaše zariadenie si možno raz stiahne jazyk rozpoznávania reči od Apple. Potom funguje aj bez signálu, čo sa zíde v kultúrnych domoch na dedinách.'
   - q: Ktoré jazyky dokáže sledovať?
-    a: Sleduje prejavy v angličtine, francúzštine, nemčine, španielčine, taliančine, portugalčine, japončine, kórejčine, mandarínskej čínštine a hindčine. Aplikácia zistí, v akom jazyku je váš prejav, a ponúkne tie, ktoré dokáže na vašom zariadení sledovať. Jazyk môžete zmeniť na stránke prejavu a vyskúšať ho zadarmo ešte pred veľkým dňom.
+    a: 'Jazyky prejavov: {languages}. Aplikácia zistí, v akom jazyku je váš prejav, a ponúkne tie, ktoré dokáže na vašom zariadení sledovať. Jazyk môžete zmeniť na stránke prejavu a vyskúšať ho zadarmo ešte pred veľkým dňom.'
   - q: Čo ak je v miestnosti hluk?
     a: Držte telefón blízko alebo si na oblečenie pripnite malý mikrofón. Ak vás nepočuje, slová pokračujú vaším obvyklým tempom, kým vás nezačuje.
   - q: Je to predplatné?

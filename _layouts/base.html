@@ -85,4 +85,4 @@ layout: null
 </body>
 </html>
 {%- endcapture -%}
-{{ html | replace: ph_app, site.app.name | replace: ph_price, site.app.price | replace: ph_words, site.app.free_words | replace: ph_dev, site.app.developer }}
+{{ html | replace: ph_app, site.app.name | replace: ph_price, site.app.price | replace: ph_words, site.app.free_words | replace: ph_dev, site.app.developer | replace: ph_langs, site.data.speech_languages[page.lang] }}

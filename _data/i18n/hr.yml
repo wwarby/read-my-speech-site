@@ -26,7 +26,7 @@ hero:
   lede: '{app} sluša dok držite govor i drži riječi u skladu s vašim glasom. Pogledajte gore kad god želite. Kad se vratite tekstu, vaše je mjesto osvijetljeno.'
   note: Isprobajte besplatno. Jedna kupnja od {price} otključava sve. Bez pretplate.
   see: Pogledajte kako prati glas
-  languages: Prati govore na engleskom, francuskom, njemačkom, španjolskom, talijanskom, portugalskom, japanskom, korejskom, mandarinskom kineskom i hindskom.
+  languages: Prati govore na 20 jezika.
 demo:
   label: Prikaz zaslona za govor
   titles:
@@ -167,7 +167,7 @@ faq:
   - q: Treba li mi internet?
     a: 'Samo za pripremu: uređaj možda jednom treba preuzeti Appleov jezik za prepoznavanje govora. Poslije radi bez signala, što je zgodno u domovima kulture.'
   - q: Koje jezike može pratiti?
-    a: Prati govore na engleskom, francuskom, njemačkom, španjolskom, talijanskom, portugalskom, japanskom, korejskom, mandarinskom kineskom i hindskom. Aplikacija prepoznaje na kojem je jeziku vaš govor i nudi one koje može pratiti na vašem uređaju. Jezik možete promijeniti na stranici govora i isprobati ga besplatno prije velikog dana.
+    a: 'Jezici govora: {languages}. Aplikacija prepoznaje na kojem je jeziku vaš govor i nudi one koje može pratiti na vašem uređaju. Jezik možete promijeniti na stranici govora i isprobati ga besplatno prije velikog dana.'
   - q: Što ako je prostorija bučna?
     a: Držite telefon blizu ili na odjeću prikačite mali mikrofon. Ako vas ne čuje, riječi idu dalje vašom uobičajenom brzinom dok vas ne čuje.
   - q: Je li ovo pretplata?

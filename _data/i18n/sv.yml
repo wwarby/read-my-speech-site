@@ -26,7 +26,7 @@ hero:
   lede: '{app} lyssnar medan du håller ditt tal och håller orden i takt med din röst. Titta upp när du vill. När du tittar tillbaka är din plats upplyst.'
   note: Gratis att prova. Ett köp på {price} låser upp allt. Ingen prenumeration.
   see: Se hur den följer en röst
-  languages: Den följer tal på engelska, franska, tyska, spanska, italienska, portugisiska, japanska, koreanska, mandarin och hindi.
+  languages: Följer tal på 20 språk.
 demo:
   label: En demonstration av talvyn
   titles:
@@ -167,7 +167,7 @@ faq:
   - q: Behöver jag internet?
     a: 'Bara för att förbereda dig: din enhet kan behöva ladda ner Apples talspråk en gång. Sedan fungerar det utan signal, vilket är praktiskt i bygdegårdar.'
   - q: Vilka språk kan den följa?
-    a: Den följer tal på engelska, franska, tyska, spanska, italienska, portugisiska, japanska, koreanska, mandarin och hindi. Appen tar reda på vilket språk ditt tal är på och erbjuder de språk den kan följa på din enhet. Du kan ändra det på talets sida och prova det gratis innan dagen.
+    a: 'Språk för tal: {languages}. Appen tar reda på vilket språk ditt tal är på och erbjuder de språk den kan följa på din enhet. Du kan ändra det på talets sida och prova det gratis innan dagen.'
   - q: Vad händer om rummet är bullrigt?
     a: Håll telefonen nära, eller fäst en liten mikrofon på kläderna. Om den inte kan höra dig fortsätter orden i din vanliga takt tills den kan.
   - q: Är det en prenumeration?
