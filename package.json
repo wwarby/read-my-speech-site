@@ -1,0 +1,14 @@
+{
+  "name": "read-my-speech-site",
+  "private": true,
+  "scripts": {
+    "build": "JEKYLL_NO_BUNDLER_REQUIRE=true jekyll build -q",
+    "test": "npm run build && playwright test",
+    "test:chromium": "npm run build && playwright test --project=static --project=chromium --project=android",
+    "test:live": "BASE_URL=https://read-my-speech.wwarby.com playwright test --grep-invert @build"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.66.1"
+  }
+}

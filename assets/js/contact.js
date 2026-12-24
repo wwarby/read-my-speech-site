@@ -4,6 +4,7 @@ const form = document.querySelector("#contact-form");
 const sent = document.querySelector("#contact-sent");
 const errorBox = form.querySelector(".form__error");
 const button = form.querySelector("[type=submit]");
+button.disabled = false; // off in the page itself: without this script nothing could be sent
 const picker = document.querySelector("#contact-files");
 const list = document.querySelector("#file-list");
 const EXTENSIONS = /\.(jpe?g|png|gif|webp|heic|heif|mp4|mov|m4v|webm|pdf|txt|log|json|zip)$/i;
@@ -63,7 +64,11 @@ async function token() {
   await load();
   window.turnstile.reset(widget);
   return new Promise((resolve, reject) => {
-    waiting = { resolve, reject };
+    const late = setTimeout(() => reject(new Error("captcha")), 60_000); // the check can go quiet for good
+    waiting = {
+      resolve: (value) => { clearTimeout(late); resolve(value); },
+      reject: (error) => { clearTimeout(late); reject(error); },
+    };
     window.turnstile.execute("#turnstile");
   });
 }
@@ -85,7 +90,7 @@ form.addEventListener("submit", async (event) => {
     data.set("page", location.href);
     for (const file of files) data.append("attachment", file, file.name);
     let response;
-    try { response = await fetch(form.dataset.endpoint, { method: "POST", body: data }); } catch { return show("offline"); }
+    try { response = await fetch(form.dataset.endpoint, { method: "POST", body: data, signal: AbortSignal.timeout(120_000) }); } catch { return show("offline"); }
     const result = await response.json().catch(() => ({ ok: false }));
     if (!result.ok) return show({ captcha: "captcha", too_big: "big", rate: "rate", invalid: "required" }[result.error] ?? "failed");
     window.usage?.track("support_sent", { kind: data.get("kind") });

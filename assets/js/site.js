@@ -1,5 +1,8 @@
 // Language menu (a choice is remembered and wins over detection) and the analytics opt-out button.
 for (const menu of document.querySelectorAll("[data-lang-menu]")) {
+  // Back and forward can restore the page with the other language still picked.
+  const here = menu.querySelector("[selected]")?.value;
+  addEventListener("pageshow", () => setTimeout(() => (menu.value = here)));
   menu.addEventListener("change", () => {
     try { localStorage.setItem("lang", menu.selectedOptions[0].dataset.code); } catch {}
     location.assign(menu.value);

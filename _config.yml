@@ -35,7 +35,7 @@ default_lang: en
 # Date shown on the privacy policy and terms.
 legal_updated: 2026-12-23
 
-exclude: [README.md, Gemfile, Gemfile.lock, scripts, vendor]
+exclude: [README.md, Gemfile, Gemfile.lock, scripts, vendor, tests, node_modules, package.json, package-lock.json, playwright.config.js, test-results, playwright-report]
 defaults:
   - scope: { path: "" }
     values: { lang: en }

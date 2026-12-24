@@ -13,10 +13,11 @@
     if (/bot|crawl|spider|slurp|preview|facebookexternalhit|embedly|lighthouse/i.test(navigator.userAgent)) return;
     var saved = localStorage.getItem('lang');
     if (saved && saved === here) return;
-    var store = window.localStorage;
     function pick(tag) {
       tag = String(tag || '').toLowerCase().replace('_', '-');
       var p = tag.split('-'), base = p[0], region = p[1] || '';
+      // zh-Hant-HK and zh-Hant-MO read Hong Kong's Chinese, not Taiwan's.
+      if (base === 'zh' && /-(hk|mo)$/.test(tag) && !/hans/.test(tag)) tag = 'zh-hk';
       var alias = {
         'zh-cn': 'zh-Hans', 'zh-sg': 'zh-Hans', 'zh-hans': 'zh-Hans', 'zh-my': 'zh-Hans',
         'zh-tw': 'zh-Hant', 'zh-hant': 'zh-Hant', 'zh-hk': 'zh-HK', 'zh-mo': 'zh-HK', 'yue': 'zh-HK',
@@ -44,7 +45,7 @@
     }
     if (target && target !== here) {
       var slug = slugs[langs.indexOf(target)];
-      location.replace((slug ? '/' + slug : '') + '/' + suffix + location.hash);
+      location.replace((slug ? '/' + slug : '') + '/' + suffix + location.search + location.hash);
     }
   } catch (e) { /* stay on this page */ }
 })();
