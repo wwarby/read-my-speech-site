@@ -276,5 +276,3 @@ h1, h2, h3, .quote, .moment, .choice, .btn, .soon { hyphens: auto; overflow-wrap
 @media (max-width: 699px) { .shots--wide { display: none; } .shots--iphone { display: grid; } }
 @media (min-width: 700px) and (max-width: 1099px), (min-width: 700px) and (pointer: coarse) { .shots--wide { display: none; } .shots--ipad { display: grid; gap: 20px; } }
 @media (min-width: 1000px) { .shots--ipad { grid-template-columns: repeat(4, 1fr); } }
-/* Sections far below the first screen are laid out when they come near. */
-main > section:nth-of-type(n+4) { content-visibility: auto; contain-intrinsic-size: auto 900px; }

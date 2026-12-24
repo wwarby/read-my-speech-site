@@ -21,7 +21,8 @@ module.exports = defineConfig({
   projects: [
     { name: "static", testMatch: /build\.spec/ },
     on("chromium", "Desktop Chrome"),
-    on("firefox", "Desktop Firefox"),
+    // Firefox is slow to start: many at once time out.
+    { ...on("firefox", "Desktop Firefox"), workers: 2, timeout: 90_000 },
     on("webkit", "Desktop Safari"),
     on("android", "Pixel 7"),
     on("iphone", "iPhone 15"),

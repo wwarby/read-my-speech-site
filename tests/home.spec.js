@@ -138,7 +138,11 @@ test("header links reach their sections", async ({ page }) => {
     const link = page.locator(`.nav__links a[href="#${id}"]`);
     if (!(await link.isVisible())) continue;
     await link.click();
-    await expect(page.locator(`#${id}`)).toBeInViewport();
+    // The section's top must arrive at the top of the window, not merely be somewhere in sight.
+    await expect.poll(() => page.evaluate((i) => {
+      const top = document.getElementById(i).getBoundingClientRect().top;
+      return Math.abs(top) < 5 || (top > 0 && innerHeight + scrollY >= document.documentElement.scrollHeight - 2);
+    }, id), { message: id }).toBe(true);
   }
 });
 
@@ -160,7 +164,7 @@ test("a wrong address shows the not-found page", async ({ page, problems }) => {
   await expect(page.locator("h1")).toBeVisible();
   await page.locator("a.btn").click();
   await expect(page).toHaveURL(/\/$/);
-  problems.splice(0, problems.length, ...problems.filter((p) => !p.includes("nothing-here")));
+  problems.splice(0, problems.length, ...problems.filter((p) => !/nothing-here|status of 404|status=404/.test(p)));
 });
 
 test("privacy page can turn counting off", async ({ page }) => {

@@ -26,7 +26,8 @@ const test = base.test.extend({
     context.on("page", (page) => watch(page));
     function watch(page) {
       page.on("pageerror", (error) => problems.push(`${page.url()} threw ${error.message}`));
-      page.on("console", (message) => { if (message.type() === "error") problems.push(`${page.url()} logged ${message.text()}`); });
+      page.on("console", (message) => { // Firefox logs a font whose download was cut off by leaving the page.
+        if (message.type() === "error" && !/downloadable font: .*status=2152398850/.test(message.text())) problems.push(`${page.url()} logged ${message.text()}`); });
       page.on("response", (response) => {
         if (response.status() >= 400 && new URL(response.url()).host === own) problems.push(`${response.status()} ${response.url()}`);
       });
